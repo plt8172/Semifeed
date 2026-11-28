@@ -1,0 +1,35 @@
+{
+  "id": "3f1f24ee48",
+  "link": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
+  "source": "EE Times",
+  "category": "메모리",
+  "published_at": "2026-11-28T04:17+09:00",
+  "headline": "D램값 치솟자 버려진 서버 메모리, AI 서버로 되살린다",
+  "bullets": [
+    "펭귄 솔루션즈·마벨, 폐서버의 DDR4를 확장 카드로 재사용",
+    "카드 하나에 DDR4 8개, 512GB에서 최대 1TB까지 증설",
+    "메타는 이미 수백만 대 서버에서 옛 메모리 재활용 중"
+  ],
+  "caption": "D램값 치솟자 버려진 서버 메모리, AI 서버로 되살린다\n\n미국 서버 업체 펭귄 솔루션즈가 반도체 회사 마벨과 손잡고, 수명을 다해 퇴역한 서버에서 빼낸 DDR4 메모리를 AI 서버에 다시 쓰는 확장 카드를 내놨습니다. DDR4는 DDR5보다 한 세대 앞선 D램 규격으로, 최신 서버의 DDR5 자리에 바로 꽂을 수 없어 카드에 모아 PCIe 슬롯에 연결하는 방식을 씁니다. 이때 쓰이는 CXL은 CPU와 메모리를 고속으로 잇는 표준으로, 서버에 메모리를 덧붙여 늘릴 수 있게 해 줍니다. 카드 하나에는 DDR4 모듈 8개가 들어가 512GB, 구성에 따라 최대 1TB까지 메모리를 늘릴 수 있습니다. 펭귄 측은 오래전부터 거론된 아이디어였지만 DDR5 값이 치솟으면서 시장 분위기가 바뀌었다고 설명했습니다. 메타는 이미 수백만 대 서버에서 옛 DDR4를 재활용하고 있으며, 일반 기업들도 AI가 D램을 빨아들이는 상황에서 메모리를 구할 새로운 방법을 찾게 된 셈입니다. 다만 회수한 메모리가 모두 검사를 통과하는 것은 아니어서, 실제로 얼마나 재사용할 수 있을지는 아직 분명하지 않습니다.\n\n출처: EE Times\nhttps://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/\n\n#반도체 #semiconductor #메모리 #D램 #DDR4 #CXL #데이터센터",
+  "photo_queries": [
+    "server motherboard dimm slots",
+    "electronic waste recycling",
+    "server hardware maintenance"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "428538",
+    "query": "server motherboard dimm slots",
+    "file": "3f1f24ee48.photo.jpg",
+    "download_url": "https://pixabay.com/get/g230c760ffd0ef603d5f1dd6d55cf13802685367bc37aa662a0b39f8ab73064b6d14180330884e7379277177b2c26615ac445e7633a124a4ff7a58f09b46e42be_1280.jpg",
+    "page_url": "https://pixabay.com/photos/service-computers-repair-428538/",
+    "photographer": "jarmoluk",
+    "photographer_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "alt": "service, computers, repair, electronics, computer, hardware, computer specialist, components, technology, equipment, repair, repair, computer, hardware, hardware, hardware, hardware, hardware",
+    "width": 2000,
+    "height": 1324,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: jarmoluk / Pixabay"
+  }
+}

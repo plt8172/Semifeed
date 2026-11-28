@@ -1,0 +1,35 @@
+{
+  "id": "47c2f00d39",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66026",
+  "source": "디일렉",
+  "category": "AI·설계",
+  "published_at": "2026-11-27T16:34+09:00",
+  "headline": "파네시아 \"한국 강점인 메모리 중심으로 AI 센터 짜야\"",
+  "bullets": [
+    "파네시아 정명수 대표, K-AI 얼라이언스 패널서 구조 제시",
+    "메모리 중심으로 CPU·AI 가속기 잇는 소버린 AI 센터 구상",
+    "CXL로 랙 단위 시스템 메모리 유연하게 확장 가능 설명"
+  ],
+  "caption": "파네시아 \"한국 강점인 메모리 중심으로 AI 센터 짜야\"\n\n국내 반도체 스타트업 파네시아의 정명수 대표가 서울에서 열린 'K-AI 얼라이언스 서울 밋업 2026'에서 메모리를 중심에 둔 차세대 AI 데이터센터 구조를 제시했습니다. 정 대표는 AI 인프라 경쟁이 칩 하나의 성능보다 시스템 전체의 성능과 비용, 전력 효율을 함께 높이는 쪽으로 옮겨 가고 있다고 설명했습니다. 그래서 한국이 경쟁력을 가진 메모리를 중심에 놓고 CPU와 AI 가속기 같은 연산 장치를 연결하는 방식을, 나라가 자체적으로 운영하는 소버린 AI 데이터센터의 한 방향으로 내놨습니다. 핵심 기술인 CXL은 CPU와 메모리, 가속기를 고속으로 이어 메모리를 필요한 만큼 나눠 쓰고 늘릴 수 있게 하는 연결 표준입니다. 엔비디아 NVL72처럼 서버 랙 전체를 하나의 컴퓨터처럼 묶는 시스템이 늘어나는 가운데, CXL로 메모리를 유연하게 확장할 수 있다는 것이 파네시아의 설명입니다. 파네시아는 지난 3월 SK텔레콤과 CXL 기반 AI 데이터센터 구조를 함께 개발하기로 협약을 맺고, 스위치와 컨트롤러 같은 연결용 반도체를 개발하고 있습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66026\n\n#반도체 #semiconductor #CXL #메모리 #AI데이터센터 #소버린AI #파네시아",
+  "photo_queries": [
+    "pcie expansion card",
+    "server rack network cables",
+    "computer hardware assembly"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "550544",
+    "query": "pcie expansion card",
+    "file": "47c2f00d39.photo.jpg",
+    "download_url": "https://pixabay.com/get/g419500485650f889ccad912b01b5953e978f232bfccc9f33c47fc75a63991aab659d507fc0598ca30fb704f6f7fbb1e09524ca3158c8d152a25edef2976549b4_1280.jpg",
+    "page_url": "https://pixabay.com/photos/network-card-component-circuit-chip-550544/",
+    "photographer": "blickpixel",
+    "photographer_url": "https://pixabay.com/users/blickpixel-52945/",
+    "alt": "network card, component, circuit, chip, computer, riser board, pc, electric, circuit board, data processing, connections, electrical engineering, management, technology, processor, electronics, cpu, network card, network card, network card, network card, network card, cpu",
+    "width": 5472,
+    "height": 3402,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: blickpixel / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "8efb77a3fc",
+  "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
+  "source": "EE Times",
+  "category": "장비·소재",
+  "published_at": "2026-11-27T23:22+09:00",
+  "headline": "美, 칩 수율 좌우하는 검사 장비까지 中 수출 막나",
+  "bullets": [
+    "美 MATCH 법안, 동맹국과 핵심 반도체 장비 통제 공조 추진",
+    "노광장비 넘어 계측·검사 장비까지 대상 될 수 있어",
+    "네덜란드는 법안 저지 나서, 이스라엘 장비사도 영향권"
+  ],
+  "caption": "美, 칩 수율 좌우하는 검사 장비까지 中 수출 막나\n\n미국 의회에 발의된 MATCH 법안이 중국으로 가는 반도체 장비 통제를 노광장비 너머까지 넓힐 수 있다는 분석이 나왔습니다. 이 법안은 핵심 제조 장비를 지정하고 동맹국과 수출 통제를 맞추도록 하며, 외교로 해결되지 않으면 미국이 다른 나라에서 만든 장비에도 단독으로 제한을 걸 수 있게 하는 내용입니다. 지금 논란의 중심은 네덜란드 ASML의 노광장비로, 칩에 회로를 새기는 이 장비를 두고 네덜란드 외교장관은 법안 통과를 막으려 하고 있다고 밝혔습니다. 인텔 출신 투자자인 기고자는 회로를 새기는 것과 팔 수 있는 칩을 많이 만드는 것은 다른 문제라며, 불량을 찾아내 수율을 끌어올리는 계측·검사 장비도 전략 자산이라고 강조했습니다. 법안이 이런 장비까지 겨냥하면 이스라엘의 노바, 캠텍 같은 장비사도 영향을 받을 수 있으며, 캠텍은 2025년 매출의 약 49%를 중국에서 올렸습니다. 다만 중국 공장들이 자국 장비를 실제 생산 라인에서 키우면 통제로 번 시간이 줄어들 수 있다는 지적도 함께 나왔습니다.\n\n출처: EE Times\nhttps://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/\n\n#반도체 #semiconductor #반도체장비 #수출통제 #미중갈등 #수율 #ASML",
+  "photo_queries": [
+    "semiconductor inspection microscope",
+    "cleanroom fab equipment",
+    "silicon chip closeup macro"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7130603",
+    "query": "silicon chip closeup macro",
+    "file": "8efb77a3fc.photo.jpg",
+    "download_url": "https://pixabay.com/get/g52882096a9c4ca81bf903807fbd8c2b3e1d2ba13c08f518ae45c3170a3a22e502a617647e893609af48abe0a15d5ef522cff2203e307551bad0fde01872bdb40_1280.jpg",
+    "page_url": "https://pixabay.com/photos/future-science-and-technology-7130603/",
+    "photographer": "poto_qin",
+    "photographer_url": "https://pixabay.com/users/poto_qin-26729951/",
+    "alt": "future, science and technology, mystery, chip, decadent, ancient, internet, chip, chip, chip, chip, chip",
+    "width": 3600,
+    "height": 2400,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: poto_qin / Pixabay"
+  }
+}

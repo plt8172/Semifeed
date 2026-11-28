@@ -1,0 +1,35 @@
+{
+  "id": "dba539b82b",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66037",
+  "source": "디일렉",
+  "category": "정책·공급망",
+  "published_at": "2026-11-28T18:48+09:00",
+  "headline": "수출 금지된 엔비디아 AI 서버, 中 데이터센터서 발견",
+  "bullets": [
+    "블룸버그, 中 금융 서류로 상하이 데이터센터 블랙웰 확인",
+    "설치한 中 기업 2곳, 서버 담보로 약 193억원 등 대출",
+    "두 회사 모두 美 수출통제 명단 오른 메가스피드 사업망"
+  ],
+  "caption": "수출 금지된 엔비디아 AI 서버, 中 데이터센터서 발견\n\n미국이 중국 수출을 막은 엔비디아의 최신 AI 반도체 블랙웰을 탑재한 서버가 중국 상하이의 한 데이터센터에 설치된 사실이 드러났습니다. 블룸버그 통신은 중국 규제당국에 제출된 금융거래 서류를 분석해, 중국 기업 상하이숴야오와 상하이커잔이 블랙웰 서버를 보유하고 있다고 보도했습니다. 상하이숴야오는 GB300 NVL72 서버 등을 담보로 현지 은행에서 9600만위안(약 193억원)을 빌렸고, 상하이커잔도 9000만위안을 조달하는 과정에서 GB200 서버 보유 사실이 드러났습니다. GB300 NVL72는 GPU 72개와 CPU 36개를 한 랙에 묶은 AI 서버로 높이 2m, 무게 1.5톤이 넘을 수 있어, 젠슨 황 엔비디아 CEO는 이런 서버는 몰래 들여가기 어렵다고 말해 왔습니다. 두 회사는 중국 정보기관 연계 의혹을 받는 앨리스 황의 사업망과 연결돼 있으며, 그가 세운 메가스피드는 지난 23일 미국 수출통제 명단에 올랐습니다. 서버가 어떤 경로로 중국에 들어갔는지는 밝혀지지 않았고, 황 CEO는 다음 달 미국 의회 조사와 청문회에 출석할 예정입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66037\n\n#반도체 #semiconductor #엔비디아 #AI반도체 #수출통제 #미중갈등 #데이터센터",
+  "photo_queries": [
+    "gpu server blades",
+    "freight container ship",
+    "server room cooling"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1080730",
+    "query": "gpu server blades",
+    "file": "dba539b82b.photo.jpg",
+    "download_url": "https://pixabay.com/get/g62f686d9ffff2651db60536ea6b4af03cda8fce1fa046e3320ccd071a13a8fd3f0dbbcd4107ebcd0179c25e38c16f78e1fbf7260e2c6d1af6e611cf716b9e0cb_1280.jpg",
+    "page_url": "https://pixabay.com/photos/web-design-web-developement-website-1080730/",
+    "photographer": "valaymtw",
+    "photographer_url": "https://pixabay.com/users/valaymtw-1712121/",
+    "alt": "web design, web developement, website, gray website, gray design, gray web, web design, website, website, website, website, website",
+    "width": 1920,
+    "height": 1200,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: valaymtw / Pixabay"
+  }
+}
