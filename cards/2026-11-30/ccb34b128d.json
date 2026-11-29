@@ -1,0 +1,35 @@
+{
+  "id": "ccb34b128d",
+  "link": "https://www.etnews.com/20261127000256",
+  "source": "전자신문",
+  "category": "전자·부품",
+  "published_at": "2026-11-29T16:00+09:00",
+  "headline": "로봇이 미세한 힘까지 느낀다, 엡손 센서로 정밀 조립 자동화",
+  "bullets": [
+    "엡손, 크리스탈 압전 기술 쓴 로봇용 포스센서 공략",
+    "접촉 때 생기는 미세한 힘 변화를 읽어 동작에 반영",
+    "숙련공이 하던 정밀 공정까지 자동화 범위 넓혀"
+  ],
+  "caption": "로봇이 미세한 힘까지 느낀다, 엡손 센서로 정밀 조립 자동화\n\n일본 전자기업 엡손이 자체 크리스탈 압전 기술을 적용한 로봇용 포스센서를 앞세워, 그동안 숙련된 사람이 맡아 온 정밀 공정으로 자동화 영역을 넓히고 있습니다. 포스센서는 로봇이 작업물에 닿을 때 생기는 힘과 회전하려는 힘(모멘트)을 재는 부품입니다. 압전 소재는 누르는 힘을 받으면 전기 신호를 내는 성질이 있어, 아주 작은 힘의 변화도 데이터로 바꿀 수 있습니다. 로봇은 이 데이터를 동작에 반영해 부품을 끼우거나 맞추는 섬세한 작업을 할 수 있게 됩니다. 최근 제조 현장에서는 카메라로 보는 시각 정보에 더해 힘·압력 같은 물리 정보까지 다루는 '피지컬 AI'가 핵심 흐름으로 떠오르고 있습니다. 로봇이 눈뿐 아니라 손끝의 감각까지 갖추는 것이 공장 자동화의 다음 단계라는 의미입니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261127000256\n\n#반도체 #semiconductor #전자부품 #센서 #로봇 #피지컬AI #공장자동화",
+  "photo_queries": [
+    "industrial robot arm assembly",
+    "robotic gripper precision",
+    "factory automation line"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1273183",
+    "query": "robotic gripper precision",
+    "file": "ccb34b128d.photo.jpg",
+    "download_url": "https://pixabay.com/get/g73bee378730d17a2b22773fb180bace3ef3a7fb2e54b26fb514e16e538d9c9b8f7858b95f4e455cad8e62e88fcb5b2ac32a726f511b60b8f233aff86abca91f7_1280.jpg",
+    "page_url": "https://pixabay.com/photos/prostetic-proteza-3d-print-druk-1273183/",
+    "photographer": "splotramienny",
+    "photographer_url": "https://pixabay.com/users/splotramienny-1858014/",
+    "alt": "prostetic, proteza, 3d, print, druk, ręka, me, printing, 3d printer, 3d printing, plastic, 3d printer, 3d printing, 3d printing, 3d printing, 3d printing, 3d printing",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: splotramienny / Pixabay"
+  }
+}

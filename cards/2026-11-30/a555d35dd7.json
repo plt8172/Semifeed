@@ -1,0 +1,35 @@
+{
+  "id": "a555d35dd7",
+  "link": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2026-11-27T20:32+09:00",
+  "headline": "가트너 \"유럽, AI 경쟁에서 미국·아시아 못 따라잡는다\"",
+  "bullets": [
+    "가트너, 2027년 유럽 IT 지출 9.9% 증가 전망",
+    "세계 평균 15%보다 낮고, 데이터센터 시스템은 29.7%↑",
+    "AI 모델·칩 주도권은 미국·아시아, 기술 자립 한계"
+  ],
+  "caption": "가트너 \"유럽, AI 경쟁에서 미국·아시아 못 따라잡는다\"\n\n시장조사기관 가트너는 2027년 유럽의 IT 지출이 1조5700억달러로 올해보다 9.9% 늘어나, 세계 평균 증가율 15%에 못 미칠 것이라고 전망했습니다. 유럽에서 가장 빠르게 늘어나는 분야는 데이터센터 시스템(29.7%)과 서버·저장장치를 빌려 쓰는 클라우드 인프라(26.7%)입니다. 그러나 가트너의 존 데이비드 러브록 부사장은 AI 데이터센터와 대형 언어 모델, AI를 만드는 기술이 모두 유럽 밖에 집중돼 있어 유럽이 AI 공급 경쟁에서는 따라잡을 방법이 없다고 말했습니다. 유럽연합(EU)은 미국 빅테크 의존을 줄이려고 자국 기술을 우대하는 규칙을 도입했지만, 기업들이 더 비싸고 덜 좋은 제품을 '자립'만을 이유로 사지는 않을 것이라는 지적입니다. 가트너는 세계 기술 공급망이 너무 촘촘히 얽혀 있어 유럽이 완전히 독자적인 기술 체계를 갖추기는 어렵다고 봤습니다. 다만 AI를 직접 만드는 경쟁에서는 뒤처져도, 기업들이 AI를 가져다 쓰는 데까지 뒤처질 필요는 없다고 덧붙였습니다.\n\n출처: The Register\nhttps://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120\n\n#반도체 #semiconductor #AI #데이터센터 #공급망 #기술주권 #유럽",
+  "photo_queries": [
+    "european city skyline night",
+    "server hall cooling pipes",
+    "power substation transformer"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7715886",
+    "query": "european city skyline night",
+    "file": "a555d35dd7.photo.jpg",
+    "download_url": "https://pixabay.com/get/g46dd1bb1149b4baf19523d07b561177dc2f969cf43e4de0001415e5eb599f15b513202ae351494db2c81a0c533c8078538d5937b81dae9156d5d0ebb34d545e7_1280.jpg",
+    "page_url": "https://pixabay.com/photos/bridge-buildings-skyline-night-7715886/",
+    "photographer": "PixaKSO",
+    "photographer_url": "https://pixabay.com/users/PixaKSO-30000270/",
+    "alt": "bridge, buildings, skyline, night, city, long exposure, hdr, frankfurt",
+    "width": 3000,
+    "height": 2000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: PixaKSO / Pixabay"
+  }
+}

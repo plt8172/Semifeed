@@ -1,0 +1,35 @@
+{
+  "id": "55b4802fbe",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66039",
+  "source": "디일렉",
+  "category": "AI·설계",
+  "published_at": "2026-11-29T20:29+09:00",
+  "headline": "SK, AI 기업 연합 54곳에서 100곳으로 늘린다",
+  "bullets": [
+    "SK AI위원회, K-AI 얼라이언스 회원사 확대 추진",
+    "목표는 기업가치 100조원 규모의 AI 생태계",
+    "리벨리온·하이퍼엑셀 등 AI 반도체 기업도 참여"
+  ],
+  "caption": "SK, AI 기업 연합 54곳에서 100곳으로 늘린다\n\nSK가 국내 AI 기업 연합체인 K-AI 얼라이언스의 회원사를 현재 54곳에서 100곳까지 늘리고, 기업가치 100조원 규모의 생태계를 만들겠다는 목표를 내놨습니다. K-AI 얼라이언스는 2023년 2월 SK텔레콤 주도로 7곳으로 출범했으며, AI 반도체·인프라·모델·서비스 등으로 참여 분야가 넓어지며 몸집을 키워 왔습니다. 지난 27일 서울에서 열린 모임에는 AI 반도체를 설계하는 리벨리온·하이퍼엑셀 등 회원사와 SK텔레콤, SK하이닉스 임직원이 참석했습니다. 유영상 SK AI위원장은 글로벌 빅테크가 인프라부터 서비스까지 혼자 경쟁력을 갖추는 상황에서, 국내는 각 분야 강점을 가진 기업이 힘을 모아야 한다고 강조했습니다. 또 데이터센터 등 인프라에 몰린 AI 투자가 수익과 재투자로 이어지는 선순환을 만들어야 하며, 앞으로 1~2년이 중요한 분기점이라고 말했습니다. 얼라이언스는 이날 벤처캐피탈 두 곳과 국내 AI 스타트업의 해외 진출을 돕는 업무협약도 맺었습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66039\n\n#반도체 #semiconductor #AI반도체 #SK #SK하이닉스 #리벨리온 #AI생태계",
+  "photo_queries": [
+    "ai processor chip closeup",
+    "startup team laptop coding",
+    "network switch blinking lights"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3679893",
+    "query": "ai processor chip closeup",
+    "file": "55b4802fbe.photo.jpg",
+    "download_url": "https://pixabay.com/get/g6428b06e9c60cd7e72694a633abf4a2e1cd889e18fffa3ad9ab3d6e76723a0e332074a86eba5bb433b0fcd72fd7fbb6ff03892e813afc08aa2853cbcefc9de8b_1280.jpg",
+    "page_url": "https://pixabay.com/photos/quantum-computer-processor-computer-3679893/",
+    "photographer": "TheDigitalArtist",
+    "photographer_url": "https://pixabay.com/users/TheDigitalArtist-202249/",
+    "alt": "quantum computer, processor, computer, technology, quantum computer, quantum computer, quantum computer, quantum computer, quantum computer",
+    "width": 3500,
+    "height": 1969,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: TheDigitalArtist / Pixabay"
+  }
+}
