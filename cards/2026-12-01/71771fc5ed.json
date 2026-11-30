@@ -1,0 +1,35 @@
+{
+  "id": "71771fc5ed",
+  "link": "https://www.theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515",
+  "source": "The Register",
+  "category": "AI·설계",
+  "published_at": "2026-12-01T08:07+09:00",
+  "headline": "애플·퀄컴 CPU 만든 설계자들, 새 회사로 2억달러 유치",
+  "bullets": [
+    "누바코어, 코튜 주도로 2억달러 넘는 시리즈A 투자 유치",
+    "명령어 체계보다 코어 설계를 먼저 하는 방식 택해",
+    "Arm 전략 투자 예정, 첫 제품까지는 수년 걸릴 듯"
+  ],
+  "caption": "애플·퀄컴 CPU 만든 설계자들, 새 회사로 2억달러 유치\n\n애플 M 시리즈 칩과 퀄컴 오라이온 CPU 개발에 참여했던 설계자들이 세운 스타트업 누바코어가 코튜 주도로 2억달러가 넘는 시리즈A 투자를 유치했고, Arm도 전략적 투자를 할 예정입니다. CPU 업계에서는 보통 x86(인텔·AMD)이나 Arm 같은 명령어 체계(ISA), 즉 칩이 알아듣는 기본 명령의 규칙을 먼저 정하고 설계를 시작합니다. 하지만 제라드 윌리엄스 CEO는 어느 체계를 쓰든 코어의 90~95%는 비슷하다며, 코어를 먼저 설계하고 명령어 체계는 나중에 고르는 방식을 택했습니다. 여러 브랜드 자동차가 같은 차체와 구동계를 나눠 쓰는 것처럼, 고객이 원하는 체계에 맞춰 바꿀 수 있는 코어를 만들겠다는 것입니다. 다만 최종 칩은 결국 x86이나 Arm 중 하나가 되며, 회사는 아직 어느 쪽인지 밝히지 않았습니다. 새 코어를 만드는 데 보통 2~3년, 완성된 플랫폼 검증에 다시 2~3년이 걸리는 만큼 첫 제품은 몇 년 뒤에나 나올 전망이며, 투자금은 주로 엔지니어 채용과 설계용 컴퓨팅 자원에 쓰일 예정입니다.\n\n출처: The Register\nhttps://www.theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515\n\n#반도체 #semiconductor #CPU #칩설계 #Arm #스타트업 #시스템반도체",
+  "photo_queries": [
+    "cpu die closeup",
+    "processor socket motherboard",
+    "chip layout blueprint"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "876099",
+    "query": "cpu die closeup",
+    "file": "71771fc5ed.photo.jpg",
+    "download_url": "https://pixabay.com/get/g987f510e77ada9e235d9e6c1845ecab113a51b1cc0718fde82ad7758072a8b65b7f2c051422e66c37aa7f03e9f7fcaeeaaacc2e51fcc330c8718f89bd5d9348a_1280.jpg",
+    "page_url": "https://pixabay.com/photos/integrated-circuit-device-chip-876099/",
+    "photographer": "WikimediaImages",
+    "photographer_url": "https://pixabay.com/users/WikimediaImages-1185597/",
+    "alt": "integrated circuit, device, chip, technology, electronic, computer, hardware, component, engineering, brown computer, brown technology, brown laptop, integrated circuit, integrated circuit, integrated circuit, integrated circuit, integrated circuit",
+    "width": 5869,
+    "height": 5798,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: WikimediaImages / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "20a25fcdbf",
+  "link": "https://www.trendforce.com/presscenter/news/20261130-13330.html",
+  "source": "TrendForce",
+  "category": "전자·부품",
+  "published_at": "2026-11-30T15:45+09:00",
+  "headline": "전자기기 필수 부품값, AI 수요에 내년 초까지 오른다",
+  "bullets": [
+    "MLCC 내년 1분기 계약가 상승 전망, AI용 부족 상반기까지",
+    "소비자 기기용 주문은 4분기 20~25% 줄었지만 값은 올라",
+    "日·韓 업체 2027년 증설 거의 없어, 美 클라우드 장기계약"
+  ],
+  "caption": "전자기기 필수 부품값, AI 수요에 내년 초까지 오른다\n\n시장조사업체 트렌드포스는 전자기기 필수 부품인 MLCC의 2027년 1분기 계약 가격이 계속 오를 것으로 내다봤습니다. MLCC(적층세라믹콘덴서)는 전기를 잠시 저장했다 내보내 회로의 전압을 안정시키는 작은 부품으로, 스마트폰·노트북부터 AI 서버까지 거의 모든 전자기기에 두루 들어갑니다. AI 추론과 AI 에이전트 수요로 서버용 MLCC 주문은 탄탄한 반면, 일본·한국 제조사들이 생산 능력을 AI용 제품에 먼저 돌리면서 소비자 기기용 제품 공급에서 물러나는 속도가 수요 감소보다 빨라졌습니다. 그 결과 4분기 소비자 기기용 MLCC 주문은 직전 분기보다 20~25% 줄었는데도 일부 일본 업체는 처음으로 가격 인상에 나섰습니다. AI 서버용 부족은 GPU 기판을 넘어 CPU 전원 회로와 네트워크 장비용 특수 제품까지 번졌고 2027년 상반기까지 이어질 전망입니다. 일본·한국 업체가 2027년에 새 설비를 거의 늘리지 않을 것으로 보이자, 미국 클라우드 기업들은 이미 2027년 장기 공급 계약을 맺었고 일부는 제조사에 직접 주문하고 있습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261130-13330.html\n\n#반도체 #semiconductor #MLCC #전자부품 #AI서버 #부품가격 #공급망",
+  "photo_queries": [
+    "ceramic capacitors closeup",
+    "smd component reel",
+    "smt pick and place machine"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1539113",
+    "query": "smd component reel",
+    "file": "20a25fcdbf.photo.jpg",
+    "download_url": "https://pixabay.com/get/gb644c6b5414fdda2963c6acdf57a991b69a54e181fd3054a52b7cbb757f10927a1871f213dd9cf2996c5846d23434e38703bebd12e8ea90d72b03e78b0c91aff_1280.jpg",
+    "page_url": "https://pixabay.com/photos/printed-circuit-board-print-plate-1539113/",
+    "photographer": "Thomas1311",
+    "photographer_url": "https://pixabay.com/users/Thomas1311-89226/",
+    "alt": "printed circuit board, print plate, via, macro, macro shot, close up, holes, macro photography, technology, computer, multilayer, smd, resistances, capacitors, ic, microcontroller, chip, microchip electrical engineering, circuit board, electronics, components, electricity, conductor tracks, processor, microcontroller, microcontroller, microcontroller, microcontroller, microcontroller, chip",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Thomas1311 / Pixabay"
+  }
+}

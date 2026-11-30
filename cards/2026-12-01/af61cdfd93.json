@@ -1,0 +1,36 @@
+{
+  "id": "af61cdfd93",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66092",
+  "source": "디일렉",
+  "category": "메모리",
+  "published_at": "2026-11-30T17:31+09:00",
+  "headline": "공학한림원 \"韓 메모리 우위, 길어야 2~3년 남았다\"",
+  "bullets": [
+    "공학한림원 반도체특위, 메모리 주도권 골든타임 2~3년 진단",
+    "대응 늦으면 삼성·SK D램 점유율 2028년 55~60%로",
+    "주 52시간 예외·공공 파운드리 등 8대 전략 제시"
+  ],
+  "caption": "공학한림원 \"韓 메모리 우위, 길어야 2~3년 남았다\"\n\n한국공학한림원 반도체특별위원회가 30일 포럼을 열고 한국이 메모리 반도체 주도권을 지킬 수 있는 시간이 길어야 2~3년밖에 남지 않았다고 경고했습니다. 국내 반도체 수출의 약 87%가 메모리일 만큼 한 분야에 기대고 있는데, 그 메모리에서 추격이 빨라지고 있다는 진단입니다. D램에서는 중국 CXMT와의 기술 격차가 10년 이상에서 올해 2~3년으로 좁혀졌고, 대응이 늦으면 삼성전자와 SK하이닉스의 합산 점유율이 약 66%에서 2028년 55~60%로 낮아질 수 있다고 봤습니다. 저장장치용 메모리인 낸드에서는 중국 YMTC와의 격차가 사실상 사라졌다는 평가가 나왔습니다. AI 칩 옆에 붙는 고성능 메모리인 HBM에서는 엔비디아가 자체 설계한 맞춤형 제품을 내놓으며 메모리 회사의 설계 주도권이 약해질 수 있다는 우려도 제기됐습니다. 점유율이 줄면 가격 협상력과 기술 표준을 정하는 힘도 함께 흔들리기 때문에, 특위는 연구 인력의 주 52시간제 예외, 국내 기업 간 협력, 공공 파운드리 구축 등을 대응책으로 제시했습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66092\n\n#반도체 #semiconductor #메모리 #D램 #낸드 #HBM #한국반도체",
+  "photo_queries": [
+    "memory chip package closeup",
+    "semiconductor cleanroom interior",
+    "semiconductor factory building"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "581597",
+    "query": "semiconductor",
+    "file": "af61cdfd93.photo.jpg",
+    "download_url": "https://pixabay.com/get/g5383dcee4079a092b450bd6c0a250a33ffe737a5fb56def0c4b5abffddd8aafa310c9238ef43ea5dea6991beb703105a4c162f9d082aac53198daa62d4a811d9_1280.jpg",
+    "page_url": "https://pixabay.com/photos/mother-board-electronics-computer-581597/",
+    "photographer": "Magnascan",
+    "photographer_url": "https://pixabay.com/users/Magnascan-653134/",
+    "alt": "mother board, electronics, computer, board, components, chips, technology, main board, digital, circuit, hardware, computing, processor, laptop, equipment, modern, microchip, integrated circuit, gray computer, gray technology, gray laptop, gray digital, gray board, electronics, electronics, electronics, chips, circuit, circuit, hardware, hardware, hardware, hardware, hardware, processor, processor, microchip, microchip, microchip, microchip, integrated circuit, integrated circuit, integrated circuit, integrated circuit",
+    "width": 3264,
+    "height": 2448,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Magnascan / Pixabay",
+    "category": "science"
+  }
+}

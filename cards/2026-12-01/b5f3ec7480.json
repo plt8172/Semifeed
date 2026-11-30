@@ -1,0 +1,35 @@
+{
+  "id": "b5f3ec7480",
+  "link": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2026-12-01T04:58+09:00",
+  "headline": "엔비디아, AI 칩 밀수 막으려 해외 GPU 위치 추적 의무화",
+  "bullets": [
+    "美 밖 AI 클라우드 업체에 GPU 신원·위치 확인 서비스 의무화",
+    "현재 10만여 개 적용, 정밀 확인은 블랙웰 이후 세대만",
+    "고객 현장 점검 늘리고 최고준법책임자 등 직책 신설"
+  ],
+  "caption": "엔비디아, AI 칩 밀수 막으려 해외 GPU 위치 추적 의무화\n\n엔비디아가 미국 밖에서 GPU를 빌려주는 AI 클라우드 업체에게 'Fleet Intelligence'라는 관리 서비스 사용을 의무화하겠다고 밝혔습니다. GPU는 AI 학습과 추론에 쓰이는 핵심 칩으로, 미국은 고성능 제품의 중국 수출을 통제하고 있어 이를 몰래 들여가는 밀수가 계속 문제가 돼 왔습니다. 이 서비스는 칩에 추적 장치를 다는 방식이 아니라, 작동 중인 GPU에서 기기 고유 인증서로 서명된 정보를 받아 엔비디아 서버에서 진짜 그 칩이 맞는지, 어디에 있는지를 확인하는 방식입니다. 지금까지는 10만여 개 GPU에만 적용됐지만, 의무화로 적용 범위가 크게 늘어날 전망이며 정밀한 확인 기능은 블랙웰·루빈 등 최신 세대에서만 쓸 수 있습니다. 엔비디아는 고객 현장 점검도 늘리고 최고준법책임자, 최고보안책임자 등 CEO에게 직접 보고하는 직책을 새로 뽑기로 했습니다. 젠슨 황 CEO를 둘러싼 스캔들이 GPU 밀수 수사와 엮이며 논란이 된 지 몇 주 만에 나온 조치로, 기존 장비까지 적용되는지와 비용을 누가 내는지는 아직 밝혀지지 않았습니다.\n\n출처: The Register\nhttps://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464\n\n#반도체 #semiconductor #엔비디아 #GPU #수출통제 #미중갈등 #AI반도체",
+  "photo_queries": [
+    "graphics card heatsink fans",
+    "cargo container inspection",
+    "datacenter aisle security camera"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7267551",
+    "query": "datacenter aisle security camera",
+    "file": "b5f3ec7480.photo.jpg",
+    "download_url": "https://pixabay.com/get/gbc8efc9364477417462b52db14b76ee0ab330cf92d3d5155f7b414f6059659d22448c95ab2844015bc8e21c7f75a3c1b27bd0e3bd4afb8a4c3196263eb2cce73_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cctv-surveillance-camera-cctv-7267551/",
+    "photographer": "WebTechExperts",
+    "photographer_url": "https://pixabay.com/users/WebTechExperts-10518280/",
+    "alt": "cctv surveillance camera, cctv, security, camera, surveillance, privacy, monitoring, spy, control, wall, guard, protection, technology, cctv, cctv, cctv, cctv, cctv, security, security, security, security, surveillance, privacy, privacy",
+    "width": 3000,
+    "height": 2000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: WebTechExperts / Pixabay"
+  }
+}
