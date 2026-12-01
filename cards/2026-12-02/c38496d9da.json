@@ -1,0 +1,35 @@
+{
+  "id": "c38496d9da",
+  "link": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+  "source": "TrendForce",
+  "category": "메모리",
+  "published_at": "2026-12-01T15:32+09:00",
+  "headline": "D램 업계, 석 달 매출 1926억달러…24.5% 늘었다",
+  "bullets": [
+    "3분기 세계 D램 매출 1926억달러, 직전 분기보다 24.5%↑",
+    "美 클라우드 기업, 장기계약 맺은 뒤 서버 메모리 추가 주문",
+    "SK하이닉스 43.4% 늘어 점유율 28.7%, 삼성은 1위 유지"
+  ],
+  "caption": "D램 업계, 석 달 매출 1926억달러…24.5% 늘었다\n\n시장조사업체 트렌드포스에 따르면 올해 3분기 세계 D램 산업 매출은 1926억달러를 넘어 직전 분기보다 24.5% 늘었습니다. D램은 컴퓨터가 작업하는 동안 데이터를 잠시 올려 두는 메모리로, PC·스마트폰부터 AI 서버까지 모든 컴퓨터에 들어갑니다. 매출이 늘어난 가장 큰 이유는 일반 D램 계약 가격 상승인데, 미국 클라우드 기업들이 여러 해짜리 장기 공급 계약을 마친 뒤 서버용 메모리 모듈(RDIMM)을 추가로 주문한 것이 가격을 끌어올렸습니다. 회사별로는 삼성전자가 HBM4 출하를 늘리며 매출 728억달러로 1위를 지켰지만 점유율은 37.8%로 조금 내려갔고, SK하이닉스는 매출이 43.4% 늘어 약 553억달러, 점유율 28.7%를 기록했습니다. 마이크론은 397억5000만달러로 3위였습니다. 트렌드포스는 4분기에도 일반 D램 계약 가격이 10~15%, HBM을 포함한 전체로는 15~20% 오를 것으로 봤습니다. 다만 구매 물량의 절반 가까이는 장기계약의 가격 상한을 적용받고, PC·스마트폰 제조사들이 오른 메모리값을 감당할 여력도 한계에 가까워지고 있다고 짚었습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261201-13333.html\n\n#반도체 #semiconductor #D램 #메모리 #SK하이닉스 #삼성전자 #메모리가격",
+  "photo_queries": [
+    "ram memory sticks",
+    "server memory installation",
+    "silicon wafer semiconductor"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "20072",
+    "query": "ram memory sticks",
+    "file": "c38496d9da.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd18c42544743539d68b1b75582382d8d6e3c3e0be2cfe94a062979ed9f272bc1a0c3f3f123a670916710449e47b90e2e_1280.jpg",
+    "page_url": "https://pixabay.com/photos/chips-card-chip-computer-data-20072/",
+    "photographer": "PublicDomainPictures",
+    "photographer_url": "https://pixabay.com/users/PublicDomainPictures-14/",
+    "alt": "chips, card, chip, computer, data, digital, electrical, electronic, green, hardware, macro, module, part, ram, random, access, memory, tech, technology, ram, ram, ram, ram, ram",
+    "width": 5616,
+    "height": 3744,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: PublicDomainPictures / Pixabay"
+  }
+}

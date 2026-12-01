@@ -1,5 +1,6 @@
 {
   "links": {
+    "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26": "2026-12-02T08:37:05+09:00",
     "https://blogs.nvidia.com/blog/memory-full-stack-codesign": "2026-11-08T20:48:19+09:00",
     "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin": "2026-11-19T08:37:46+09:00",
     "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks": "2026-11-08T08:49:30+09:00",
@@ -12,10 +13,6 @@
     "https://eetimes.com/siemens-adds-soc-verification-and-software-debug-with-two-planned-deals": "2026-11-27T08:36:45+09:00",
     "https://eetimes.com/silicon-motherboard-enables-double-sided-integration-of-ics-and-passive-components": "2026-11-17T08:37:11+09:00",
     "https://eetimes.com/the-enigma-of-softbanks-1-trillion-sk-hynix-buyout-attempt": "2026-11-25T08:37:28+09:00",
-    "https://etnews.com/20261030000262": "2026-11-01T16:48:09+09:00",
-    "https://etnews.com/20261030000267": "2026-11-01T16:48:09+09:00",
-    "https://etnews.com/20261030000273": "2026-11-01T20:48:55+09:00",
-    "https://etnews.com/20261101000090": "2026-11-01T20:48:55+09:00",
     "https://etnews.com/20261101000098": "2026-11-02T08:48:58+09:00",
     "https://etnews.com/20261102000327": "2026-11-02T16:53:23+09:00",
     "https://etnews.com/20261102000334": "2026-11-03T16:50:13+09:00",
@@ -43,6 +40,7 @@
     "https://semiengineering.com/ai-accelerators-drive-changes-in-power-delivery-networks": "2026-11-22T08:37:42+09:00",
     "https://semiengineering.com/chip-industry-week-in-review-163": "2026-11-07T20:50:13+09:00",
     "https://semiengineering.com/chip-industry-week-in-review-165": "2026-11-23T08:37:03+09:00",
+    "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix": "2026-12-02T08:37:05+09:00",
     "https://semiengineering.com/fast-sub-volt-hzo-ferroelectric-capacitors-for-dram-like-memory-snu": "2026-11-04T08:50:01+09:00",
     "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes": "2026-11-25T08:37:28+09:00",
     "https://semiengineering.com/physical-ai-pushes-the-limits-of-hardware": "2026-11-08T08:49:30+09:00",
@@ -50,11 +48,8 @@
     "https://semiengineering.com/reducing-high-bandwidth-flash-latency-in-gpu-systems-georgia-tech-nvidia-stanford": "2026-11-19T08:37:46+09:00",
     "https://semiengineering.com/rethinking-memory-for-ai-inference": "2026-11-13T08:36:30+09:00",
     "https://semiengineering.com/shrinking-hybrid-bonding-pitches-push-inspection-limits": "2026-11-11T08:39:33+09:00",
-    "https://semiengineering.com/the-eu-cyber-resilience-act-reaches-chip-and-ip-suppliers": "2026-11-01T08:49:26+09:00",
     "https://semiengineering.com/what-is-driving-silicon-wafer-demand-recovery": "2026-11-21T08:37:28+09:00",
     "https://spectrum.ieee.org/optical-computing-ai": "2026-11-18T08:39:01+09:00",
-    "https://thelec.kr/news/articleView.html?idxno=64629": "2026-11-01T11:48:36+09:00",
-    "https://thelec.kr/news/articleView.html?idxno=64630": "2026-11-01T11:48:36+09:00",
     "https://thelec.kr/news/articleView.html?idxno=64648": "2026-11-02T11:48:43+09:00",
     "https://thelec.kr/news/articleView.html?idxno=64658": "2026-11-02T11:48:43+09:00",
     "https://thelec.kr/news/articleView.html?idxno=64685": "2026-11-03T08:56:39+09:00",
@@ -124,7 +119,7 @@
     "https://thelec.kr/news/articleView.html?idxno=66037": "2026-11-29T08:37:50+09:00",
     "https://thelec.kr/news/articleView.html?idxno=66039": "2026-11-30T08:37:09+09:00",
     "https://thelec.kr/news/articleView.html?idxno=66092": "2026-12-01T08:36:35+09:00",
-    "https://theregister.com/ai-and-ml/2026/10/31/googles-ai-satellite-sends-a-very-expensive-haiku-to-earth/5306818": "2026-11-01T08:49:26+09:00",
+    "https://thelec.kr/news/articleView.html?idxno=66157": "2026-12-02T08:37:05+09:00",
     "https://theregister.com/ai-and-ml/2026/11/13/chinese-ai-labs-are-training-models-on-nvidias-blackwell-despite-export-controls-says-ex-openai-engineer/5309891": "2026-11-15T08:37:12+09:00",
     "https://theregister.com/ai-and-ml/2026/11/23/amazon-scoops-up-ai-accelerator-tech-to-keep-chips-busy-at-all-times/5311754": "2026-11-24T08:37:08+09:00",
     "https://theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120": "2026-11-30T08:37:09+09:00",
@@ -188,6 +183,7 @@
     "https://tomshardware.com/tech-industry/data-centers/spacex-plans-to-build-more-data-center-compute-than-googles-entire-lifetime-capacity-in-just-1-5-years-analysts-say-target-is-realistic-spacex-to-build-staggering-10-gigawatts-of-compute-in-2027-alone": "2026-11-05T20:50:49+09:00",
     "https://tomshardware.com/tech-industry/data-centers/trump-wants-to-ban-us-companies-from-building-overseas-data-centers-as-bans-slow-development-also-considers-putting-a-tremendous-tax-in-lieu-of-prohibition": "2026-11-22T08:37:42+09:00",
     "https://tomshardware.com/tech-industry/policy/chinese-ai-lab-moonshot-reportedly-looked-at-european-data-centers-to-access-nvidia-chips-report-claims-kimi-maker-primarily-interested-in-inferencing-capacity-but-also-asked-about-training-clusters": "2026-11-06T11:49:30+09:00",
+    "https://tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china": "2026-12-02T08:37:05+09:00",
     "https://tomshardware.com/tech-industry/policy/microsoft-lobbies-against-potential-ban-on-chinese-optical-networking-gear-for-ai-data-centers-as-fcc-mulls-restricting-imports-industry-group-says-move-could-grind-data-center-rollout-to-a-halt": "2026-11-11T08:39:33+09:00",
     "https://tomshardware.com/tech-industry/policy/nvidia-cracks-down-on-overseas-cloud-ai-gpu-rentals-for-china-partners-face-51-percent-non-chinese-quota-as-black-market-b300-rack-prices-surge-to-usd2-8-million": "2026-11-10T08:49:41+09:00",
     "https://tomshardware.com/tech-industry/semiconductors/elon-musks-terafab-targets-1-million-wafers-a-month-after-2032-planned-700-000-monthly-memory-wafers-could-rival-samsungs-entire-estimated-dram-production-capacity": "2026-11-11T08:39:33+09:00",
@@ -205,6 +201,7 @@
     "https://trendforce.com/presscenter/news/20261119-13314.html": "2026-11-20T08:39:55+09:00",
     "https://trendforce.com/presscenter/news/20261125-13321.html": "2026-11-26T08:37:14+09:00",
     "https://trendforce.com/presscenter/news/20261127-13327.html": "2026-11-28T08:37:49+09:00",
-    "https://trendforce.com/presscenter/news/20261130-13330.html": "2026-12-01T08:36:35+09:00"
+    "https://trendforce.com/presscenter/news/20261130-13330.html": "2026-12-01T08:36:35+09:00",
+    "https://trendforce.com/presscenter/news/20261201-13333.html": "2026-12-02T08:37:05+09:00"
   }
 }

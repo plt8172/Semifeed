@@ -1,0 +1,35 @@
+{
+  "id": "bc4d748016",
+  "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+  "source": "NVIDIA Blog",
+  "category": "AI·설계",
+  "published_at": "2026-12-02T07:12+09:00",
+  "headline": "엔비디아, 스페이스X와 만든 AI 서버 내년 우주로 보낸다",
+  "bullets": [
+    "AI 서버 한 랙을 스페이스X와 함께 우주용으로 다시 설계",
+    "무거운 케이블 대신 기판 하나로 잇고 방사선 견디는 소재 써",
+    "태양광 쓰는 궤도 데이터센터에서 위성 자료 바로 처리 목표"
+  ],
+  "caption": "엔비디아, 스페이스X와 만든 AI 서버 내년 우주로 보낸다\n\n엔비디아의 이언 벅 부사장은 미국 워싱턴 D.C.에서 열린 GTC 행사에서 자사 최신 AI 서버 '베라 루빈 NVL72'를 스페이스X와 함께 우주용으로 다시 설계한 '카이버 갤럭시'를 공개하고, 2027년 궤도에 올린다는 계획을 밝혔습니다. 랙은 여러 대의 서버를 한데 묶은 큰 장비 단위인데, 로켓에 싣기 위해 무거운 케이블 묶음을 회로기판 하나로 바꾸고 우주 방사선을 견디는 소재를 썼지만 성능은 그대로라고 회사는 설명했습니다. 엔비디아가 우주를 택한 이유는 전력입니다. 궤도에서는 태양광을 제한 없이 쓸 수 있고 공간 제약도 적어, 지상 사용자를 위한 AI 연산을 더하면서 위성이 찍은 자료를 그 자리에서 처리할 수 있다는 것입니다. 회사는 이렇게 하면 산불 조기 발견처럼 시간이 급한 일이 빨라진다고 했습니다. 같은 자리에서 벅 부사장은 폭스콘이 미국 휴스턴에서 엔비디아의 조립형 데이터센터 컨테이너를 처음 생산한다는 소식도 전했습니다. 지상 데이터센터의 전력난이 커지면서 AI 인프라를 어디에 둘지가 반도체 업계의 새 과제가 되고 있습니다.\n\n출처: NVIDIA Blog\nhttps://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/\n\n#반도체 #semiconductor #엔비디아 #AI반도체 #우주데이터센터 #스페이스X #데이터센터",
+  "photo_queries": [
+    "satellite orbit earth",
+    "rocket launch night",
+    "solar panel array field"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "67718",
+    "query": "satellite orbit earth",
+    "file": "bc4d748016.photo.jpg",
+    "download_url": "https://pixabay.com/get/gc8fa39ef6e5b3cd45af38e3313592142d637ce744760187d60b2c5834e4c2a325c72bdbfae24d6277ab9701d573d10c7_1280.jpg",
+    "page_url": "https://pixabay.com/photos/satellite-spacecraft-space-67718/",
+    "photographer": "WikiImages",
+    "photographer_url": "https://pixabay.com/users/WikiImages-1897/",
+    "alt": "satellite, spacecraft, space, outer space, soyuz, spaceship, space station, orbital station, orbital space station, satellite, satellite, satellite, satellite, satellite, space, spaceship",
+    "width": 2274,
+    "height": 1506,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: WikiImages / Pixabay"
+  }
+}

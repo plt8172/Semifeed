@@ -1,0 +1,35 @@
+{
+  "id": "25de0b0690",
+  "link": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+  "source": "Semiconductor Engineering",
+  "category": "패키징",
+  "published_at": "2026-12-01T06:57+09:00",
+  "headline": "SK하이닉스·imec, AI 칩 위에 메모리 바로 쌓는 연구",
+  "bullets": [
+    "GPU 바로 위에 고대역폭 메모리(HBM)를 3D로 쌓는 구조 분석",
+    "칩을 수직으로 잇는 미세 통로(TSV)·직접 접합 설계 범위 계산",
+    "연산 속도를 못 따라가는 메모리 전송 속도 문제 풀 목표"
+  ],
+  "caption": "SK하이닉스·imec, AI 칩 위에 메모리 바로 쌓는 연구\n\n벨기에 반도체 연구소 imec과 SK하이닉스 미국 법인 연구진이 GPU 위에 HBM을 직접 쌓아 올리는 3D 구조에 관한 논문을 발표했습니다. HBM(고대역폭 메모리)은 D램 여러 장을 수직으로 쌓아 데이터를 한꺼번에 많이 주고받게 만든 메모리로, 지금은 AI 칩 옆에 나란히 놓고 연결하는 방식(2.5D)이 주로 쓰입니다. 연구진은 GPU의 계산 능력은 빠르게 커지는데 메모리가 데이터를 넘겨주는 속도는 그만큼 따라가지 못해, 이 나란히 놓는 방식이 앞으로 고성능 시스템의 핵심 병목이 됐다고 지적했습니다. 그래서 메모리를 칩 바로 위에 올리고, 칩을 수직으로 관통하는 미세한 전극 통로인 TSV를 촘촘히 배치하거나 칩끼리 직접 붙이는 하이브리드 본딩을 쓰는 방법을 분석했습니다. 기판 두께, TSV의 깊이 대비 폭 비율, 주변 회로를 비워 둬야 하는 영역 등을 함께 따져 실제로 구현할 수 있는 설계 범위를 수치로 정리한 것이 이번 연구의 핵심입니다. 아직 연구 단계이지만, AI 칩의 성능을 메모리가 좌우하는 시대에 칩과 메모리를 어떻게 붙일지가 다음 경쟁 지점이 되고 있음을 보여 줍니다.\n\n출처: Semiconductor Engineering\nhttps://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/\n\n#반도체 #semiconductor #HBM #패키징 #SK하이닉스 #3D적층 #AI반도체",
+  "photo_queries": [
+    "integrated circuit macro",
+    "wafer bonding equipment",
+    "electron microscope lab"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3007664",
+    "query": "integrated circuit macro",
+    "file": "25de0b0690.photo.jpg",
+    "download_url": "https://pixabay.com/get/gc6066007caea492bd34357d54bf311dabd4e66fe11c52dde6d09edd8dc075805655542c2ccee7c4ed92595ec2616d5db52bb6bea0a85c52835eef60f9d080270_1280.jpg",
+    "page_url": "https://pixabay.com/photos/electronics-integrated-circuit-3007664/",
+    "photographer": "brookhaven",
+    "photographer_url": "https://pixabay.com/users/brookhaven-7126425/",
+    "alt": "electronics, integrated circuit, technology, chip, computer, processor, microchip, component, semiconductor, macro, blue computer, blue technology, blue laptop, processor, semiconductor, semiconductor, semiconductor, semiconductor, semiconductor",
+    "width": 3000,
+    "height": 1903,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: brookhaven / Pixabay"
+  }
+}

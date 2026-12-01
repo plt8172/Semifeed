@@ -1,0 +1,35 @@
+{
+  "id": "dfda62b94e",
+  "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-02T00:42+09:00",
+  "headline": "젠슨 황, 美 의회에 \"AI 칩 中 밀수 관여 안 했다\"",
+  "bullets": [
+    "하원 중국특위 비공개 출석 앞두고 5쪽 분량 입장문 공개",
+    "\"수출 통제법 모두 지켰고, 中 유출 의심 고객엔 안 팔아\"",
+    "3일엔 상원 은행위원회 공개 증언 예정, 논란 이어질 듯"
+  ],
+  "caption": "젠슨 황, 美 의회에 \"AI 칩 中 밀수 관여 안 했다\"\n\n엔비디아 젠슨 황 CEO가 미국 하원 중국특별위원회의 비공개 청문에 들어가기 전 5쪽 분량의 입장문을 냈습니다. 그는 엔비디아가 모든 수출 통제·국가안보 법을 지켰고, 칩을 중국으로 빼돌리거나 빼돌릴 것으로 보이는 고객에게 규제 대상 칩을 판 적이 없다고 밝혔습니다. 이번 청문은 뉴욕타임스가 지난 10월 메가스피드라는 회사의 임원 앨리스 황을 중국 정보기관 협력자로 지목하며, 젠슨 황이 첩보 공작의 표적이었다고 보도한 뒤 열리게 됐습니다. 젠슨 황은 그가 스파이라고 생각하지 않았고 엔비디아의 민감한 정보를 건넨 적도 없으며, 자신이 아는 한 메가스피드도 칩을 중국으로 빼돌리지 않았다고 했습니다. 미국은 2022년부터 첨단 AI 칩의 중국 수출을 막아 왔지만, 밀수를 거친 AI 칩이 여전히 중국에서 비싼 값에 거래되고 있다는 지적이 이어지고 있습니다. 젠슨 황은 3일 상원 은행위원회에서 공개 증언도 할 예정이어서, 엔비디아의 수출 통제 준수 여부를 둘러싼 논란은 당분간 이어질 전망입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china\n\n#반도체 #semiconductor #엔비디아 #수출통제 #AI칩 #미중갈등 #공급망",
+  "photo_queries": [
+    "graphics card gpu closeup",
+    "capitol building washington",
+    "shipping port cranes"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3499505",
+    "query": "graphics card gpu closeup",
+    "file": "dfda62b94e.photo.jpg",
+    "download_url": "https://pixabay.com/get/g3e8d82990a89fa4e4d44e6159fc1e528059740fa4d7b2d25085dc7181a74bc2b3e676eec049c35d44ed5098f3ffca2940aa2cdf6b232a0263ac4a4bc9bd71eee_1280.jpg",
+    "page_url": "https://pixabay.com/photos/hardware-graphic-card-chipset-3499505/",
+    "photographer": "marijana1",
+    "photographer_url": "https://pixabay.com/users/marijana1-8558212/",
+    "alt": "hardware, graphic card, chipset, silicone, technology, electronics, computer, video card, semiconductor, graphic card, chipset, chipset, chipset, chipset, chipset, video card, semiconductor, semiconductor, semiconductor",
+    "width": 4460,
+    "height": 2796,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: marijana1 / Pixabay"
+  }
+}
