@@ -1,0 +1,35 @@
+{
+  "id": "a2d2e27369",
+  "link": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+  "source": "TrendForce",
+  "category": "메모리",
+  "published_at": "2026-12-02T16:37+09:00",
+  "headline": "AI 서버 덕에 저장장치용 메모리 매출 25% 늘었다",
+  "bullets": [
+    "낸드 상위 5개사 3분기 매출 862억달러 넘어, 전분기보다 25.2% 증가",
+    "키옥시아가 40% 늘며 3위 탈환, 1위 삼성전자는 280억달러 기록",
+    "AI 추론용 기업 SSD 수요가 소비자용 부진을 메워, 4분기도 상승 전망"
+  ],
+  "caption": "AI 서버 덕에 저장장치용 메모리 매출 25% 늘었다\n\n시장조사업체 트렌드포스에 따르면 낸드플래시 상위 5개 기업의 올해 3분기 매출 합계가 862억5000만달러를 넘어 전분기보다 25.2% 늘었습니다. 낸드플래시는 전원이 꺼져도 데이터가 남는 저장장치용 메모리로, 스마트폰 저장공간과 SSD에 들어갑니다. 성장의 원동력은 AI였습니다. AI가 답을 만들 때 중간 계산 결과(KV 캐시)와 검색용 데이터를 빠르게 꺼내 쓰기 위해 데이터센터들이 고속·대용량 기업용 SSD를 대거 사들였고, 이 수요가 소비자용 제품 부진을 메웠습니다. 회사별로는 삼성전자가 280억달러로 1위를 지켰지만 경쟁사들이 더 빨리 크면서 점유율은 27.9%로 조금 낮아졌고, 키옥시아는 매출이 40% 늘며 3위를 되찾았습니다. 메모리 업체들이 생산능력을 D램과 HBM으로 돌리고 2027년 낸드 생산량의 절반가량을 이미 장기계약으로 배정한 만큼, 트렌드포스는 4분기에도 평균 가격이 소폭 올라 매출이 늘 것으로 봤습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261202-13336.html\n\n#반도체 #semiconductor #낸드플래시 #SSD #메모리 #AI서버 #NAND",
+  "photo_queries": [
+    "ssd storage drive",
+    "server drive bays",
+    "semiconductor cleanroom"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1587673",
+    "query": "server drive bays",
+    "file": "a2d2e27369.photo.jpg",
+    "download_url": "https://pixabay.com/get/g4075af24627865030c21d30b1ae40786929d4c23ba9523e5cecb2e2f266a2cbe72b2cb0ad72c5edbb8a187072b0b8b45d860ebba49b0dd423c00015001b483af_1280.jpg",
+    "page_url": "https://pixabay.com/photos/technology-servers-server-1587673/",
+    "photographer": "heladodementa",
+    "photographer_url": "https://pixabay.com/users/heladodementa-3086023/",
+    "alt": "technology, servers, server, servers, server, server, server, server, server",
+    "width": 2560,
+    "height": 1920,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: heladodementa / Pixabay"
+  }
+}

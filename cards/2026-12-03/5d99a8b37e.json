@@ -1,0 +1,35 @@
+{
+  "id": "5d99a8b37e",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66238",
+  "source": "디일렉",
+  "category": "기업·실적",
+  "published_at": "2026-12-02T17:46+09:00",
+  "headline": "마벨, AI 칩 덕에 석 달 매출 31억달러…52% 늘었다",
+  "bullets": [
+    "3분기 매출 31억5500만달러, 1년 전보다 52% 늘어 분기 최대",
+    "데이터센터 매출 26억5000만달러로 75% 증가, 전체의 84% 차지",
+    "내년 매출 전망 220억달러 이상으로 상향, 주문형 반도체 두 배 성장 예상"
+  ],
+  "caption": "마벨, AI 칩 덕에 석 달 매출 31억달러…52% 늘었다\n\n미국 반도체 설계 기업 마벨이 2027 회계연도 3분기에 매출 31억5500만달러를 올려 분기 기준 역대 최대 기록을 세웠습니다. 1년 전보다 52% 늘어난 수치로, AI 데이터센터용 반도체가 전체 매출의 84%를 차지했습니다. 마벨의 핵심 사업은 주문형 반도체입니다. 구글·아마존 같은 대형 클라우드 기업이 AI 운영 비용과 전력 소비를 줄이려고 자기 서비스에 꼭 맞는 AI 칩을 직접 만들려 할 때, 마벨이 설계 기술과 설계 자산을 제공해 함께 만들어 주는 방식입니다. 빛으로 데이터를 주고받는 광통신용 반도체도 성장하고 있어, 마벨은 광통신 부품 기업 루멘텀 인수 완료 시점을 내년 말로 앞당겼습니다. 순이익은 지난해 차량용 이더넷 사업 매각 이익이 빠진 영향으로 64% 줄었습니다. 마벨은 내년 매출 전망을 220억달러 이상으로 올렸고, 맷 머피 CEO는 AI 수요가 꺾일 것이라는 우려와 달리 반대 상황을 보고 있다고 말했습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66238\n\n#반도체 #semiconductor #마벨 #Marvell #주문형반도체 #ASIC #AI반도체 #광통신",
+  "photo_queries": [
+    "processor chip package",
+    "optical transceiver module",
+    "network switch cables"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5881453",
+    "query": "processor chip package",
+    "file": "5d99a8b37e.photo.jpg",
+    "download_url": "https://pixabay.com/get/g5ff427bcb25caa7a15c8522b5e7876e59b93926cffd4d26d9a1ae621f3bc0f8509efb2cebaa1d17cff53e27d9c0eb4c310e36dedc9557a26b83ae0f2ece53b5b_1280.jpg",
+    "page_url": "https://pixabay.com/photos/microchip-chip-processor-integrated-5881453/",
+    "photographer": "dexmac",
+    "photographer_url": "https://pixabay.com/users/dexmac-12233086/",
+    "alt": "microchip, chip, processor, integrated, electronics, computer technology, technology, computer, microchip, microchip, microchip, microchip, microchip",
+    "width": 5626,
+    "height": 3745,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: dexmac / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "f0f040ff21",
+  "link": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
+  "source": "Tom's Hardware",
+  "category": "기업·실적",
+  "published_at": "2026-12-03T06:00+09:00",
+  "headline": "AMD \"메모리 대란에 내년 PC용 칩 판매 줄어든다\"",
+  "bullets": [
+    "AMD CTO \"메모리 위기로 내년 소비자용 제품 전 라인업 판매 감소\"",
+    "PC 수요가 줄면 그만큼 서버에 쓸 메모리가 늘어난다는 시각 밝혀",
+    "데이터센터 CPU '베니스'에 새 설계 먼저 적용, 2017년 이후 처음"
+  ],
+  "caption": "AMD \"메모리 대란에 내년 PC용 칩 판매 줄어든다\"\n\nAMD의 마크 페이퍼마스터 최고기술책임자(CTO)가 UBS 기술 콘퍼런스에서 메모리 가격 급등 때문에 내년 소비자용 시장에서 AMD 제품 전 라인업의 판매가 줄어들 것이라고 말했습니다. 그는 분기 대비 감소와 함께 판매 대수 자체도 내년에 줄 것으로 내다봤습니다. 최근 AI 데이터센터가 메모리를 대량으로 사들이면서 메모리 값이 크게 올랐고, 이 때문에 PC를 만드는 비용이 올라가 소비자 수요가 위축되고 있습니다. 페이퍼마스터는 PC 시장이 줄어들면 그만큼 남는 메모리를 서버 쪽으로 돌릴 수 있다고 설명했습니다. AMD는 여전히 소비자 시장에 전념하겠다고 밝혔지만, 최대 256코어를 갖춘 서버용 CPU '베니스'에 새 설계를 먼저 적용했습니다. 2017년 이후 처음으로 새 설계를 소비자용보다 데이터센터에 먼저 내놓은 것으로, AI 투자 흐름에 맞춰 무게중심이 서버로 옮겨 가고 있음을 보여 줍니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage\n\n#반도체 #semiconductor #AMD #메모리 #D램 #PC시장 #서버CPU",
+  "photo_queries": [
+    "desktop computer build",
+    "dram memory module",
+    "server cpu socket"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4418212",
+    "query": "server cpu socket",
+    "file": "f0f040ff21.photo.jpg",
+    "download_url": "https://pixabay.com/get/g29c4ccdb9eac24e1329b3e9fbd9a12846a8fc7ad3c3e60ef26d637dcee05693d2b18640dbb8a380bd518fc48ad530cc689896ed1036e54fd5c3270477adb0c74_1280.jpg",
+    "page_url": "https://pixabay.com/photos/computer-motherboard-pc-4418212/",
+    "photographer": "Gray_Rhee",
+    "photographer_url": "https://pixabay.com/users/Gray_Rhee-11143452/",
+    "alt": "computer, motherboard, pc, mother board, main board, hardware, micro chip, processor, motherboard, motherboard, motherboard, mother board, mother board, mother board, mother board, mother board",
+    "width": 4752,
+    "height": 3168,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Gray_Rhee / Pixabay"
+  }
+}
