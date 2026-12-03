@@ -1,0 +1,35 @@
+{
+  "id": "5324ab1a72",
+  "link": "https://www.theregister.com/off-prem/2026/12/03/europes-bit-barn-builders-face-six-year-wait-for-grid-connections/5314274",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2026-12-04T02:15+09:00",
+  "headline": "유럽 데이터센터, 전기 연결까지 평균 6년 넘게 기다린다",
+  "bullets": [
+    "100MW 이상 데이터센터, 전력망 연결 대기 평균 6년 넘어",
+    "제때 전기 받을 거란 개발사 13%뿐…사업 축소·취소 잇따라",
+    "5년 안에 신규 용량 42%는 자체 발전 쓸 전망"
+  ],
+  "caption": "유럽 데이터센터, 전기 연결까지 평균 6년 넘게 기다린다\n\n유럽에서 대형 데이터센터를 지으려는 회사들이 전력망에 연결되기까지 평균 6년 넘게 기다려야 하는 것으로 나타났습니다. 전력 설비 업체 AVK가 독일·영국·네덜란드·프랑스·아일랜드의 업계 임원 152명을 조사한 결과, 100MW 이상 사업의 전력망 연결 대기 기간이 평균 6년을 넘었고, 연결 약속을 받은 개발사 중에서도 제때 전기가 들어올 것이라 확신하는 곳은 13%뿐이었습니다. AI 서버는 전기를 많이 쓰기 때문에, 이제는 땅이나 친환경보다 전기를 얼마나 빨리 받을 수 있느냐가 부지 선정의 첫 번째 조건이 됐습니다. 영국에서는 마이크로소프트가 전력 공급이 2030년대 초중반까지 어려울 수 있다는 이유로 한 데이터센터 사용 계약을 취소한 것으로 알려졌습니다. AVK는 5년 안에 새 데이터센터 용량의 42%가 가스 엔진이나 연료전지 같은 자체 발전을 쓸 것으로 내다봤습니다. AI 칩이 아무리 많아도 전기가 없으면 돌릴 수 없다는 점에서, 전력망 투자가 AI 경쟁의 새로운 병목이 되고 있습니다.\n\n출처: The Register\nhttps://www.theregister.com/off-prem/2026/12/03/europes-bit-barn-builders-face-six-year-wait-for-grid-connections/5314274\n\n#반도체 #semiconductor #데이터센터 #전력망 #AI인프라 #유럽 #에너지",
+  "photo_queries": [
+    "high voltage substation",
+    "power transmission towers",
+    "electrical switchgear room"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1317799",
+    "query": "high voltage substation",
+    "file": "5324ab1a72.photo.jpg",
+    "download_url": "https://pixabay.com/get/g2e72fa145e3019152135bcc2e2f5dd2a9e646d62ea224c0ac76e17f97cf6c47c5a1f132610f9abd839891788997b7f14ed12f9262a26890d295d086becfce7fa_1280.jpg",
+    "page_url": "https://pixabay.com/photos/high-voltage-derailleur-power-supply-1317799/",
+    "photographer": "hpgruesen",
+    "photographer_url": "https://pixabay.com/users/hpgruesen-2204343/",
+    "alt": "high voltage, derailleur, power supply, substation, transformer, 380kv, highest voltage, electricity network, busbars, conductor tracks, switch, hydraulics, masts, insulators, danger of death, electricity, technology, energy, power line, dangerous, caution, overhead lines, transformers, power lines, power pole, power supply, substation, substation, substation, substation, substation, transformer, transformer, transformer, power line, transformers, transformers, power lines",
+    "width": 4525,
+    "height": 3181,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: hpgruesen / Pixabay"
+  }
+}

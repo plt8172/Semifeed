@@ -1,0 +1,35 @@
+{
+  "id": "799bbb7496",
+  "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-03T23:30+09:00",
+  "headline": "美 하원 \"엔비디아, 인수 승인 받으려 中과 비밀 약속\"",
+  "bullets": [
+    "美 하원 중국특위 위원장 \"엔비디아 법무책임자가 직접 밝혀\"",
+    "2020년 멜라녹스 인수 승인 조건으로 기술 미국 이전 않기로",
+    "젠슨 황, 개인 노트북·폰 中 반입 인정…안보 인식 도마에"
+  ],
+  "caption": "美 하원 \"엔비디아, 인수 승인 받으려 中과 비밀 약속\"\n\n미국 하원 중국특별위원회의 존 물레나 위원장이 엔비디아가 중국 당국과 비밀 약속을 맺었다고 밝혔습니다. 엔비디아 법무책임자 팀 테터가 의회 조사에서, 2020년 이스라엘 네트워크 장비 회사 멜라녹스를 70억달러에 인수할 때 중국 승인을 받는 조건으로 핵심 기술을 미국으로 옮기지 않기로 했다고 말했다는 것입니다. 큰 회사끼리 합치려면 주요 시장 국가의 승인이 필요한데, 당시 중국 시장감독총국은 7가지 조건을 걸었고 그중 2개는 공개되지 않았습니다. 이번에 드러난 약속이 그 비공개 조건인지, 어떤 기술이 해당하는지, 지금도 유효한지는 밝혀지지 않았습니다. 위원회는 젠슨 황 CEO가 개인 노트북과 스마트폰을 중국에 가져간 점, 중국에 수출된 H200 칩이 어디에 쓰이는지 사후 확인이 없었던 점도 문제 삼았습니다. 미중 갈등 속에서 엔비디아의 수출 통제 준수 여부를 둘러싼 의회 압박이 커지고 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more\n\n#반도체 #semiconductor #엔비디아 #수출통제 #미중갈등 #AI칩 #멜라녹스",
+  "photo_queries": [
+    "network interface card",
+    "container port cranes",
+    "electronics assembly line"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "568043",
+    "query": "network interface card",
+    "file": "799bbb7496.photo.jpg",
+    "download_url": "https://pixabay.com/get/g83d427e1503d8c9a9bbea44590ff61a1c93fb813f5108ebf22647c72c04f941c739415bb64d2113c0692b656fe45c53a75fb35d01d2ee06c9decb66804de0780_1280.jpg",
+    "page_url": "https://pixabay.com/photos/network-card-map-pci-riser-board-568043/",
+    "photographer": "blickpixel",
+    "photographer_url": "https://pixabay.com/users/blickpixel-52945/",
+    "alt": "network card, map, pci, riser board, chip, circuit board, management, computer, electronics, lines, data processing, component, technology, macro, hardware, datailaufnahme, it, connections, green, elko, network card, network card, network card, network card, network card",
+    "width": 5472,
+    "height": 3648,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: blickpixel / Pixabay"
+  }
+}

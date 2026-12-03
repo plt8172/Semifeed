@@ -1,0 +1,35 @@
+{
+  "id": "8b5c671d2f",
+  "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "source": "NVIDIA Blog",
+  "category": "AI·설계",
+  "published_at": "2026-12-02T03:00+09:00",
+  "headline": "아마존, 엔비디아 최신 칩 AI 서버 대여 시작…성능 2.3배",
+  "bullets": [
+    "AWS, 엔비디아 '베라 루빈' 기반 P7 서버 정식 출시",
+    "이전 세대(P6e-GB300) 서버보다 GPU 연산 성능 2.3배",
+    "양사, 2027~2028년 엔비디아 GPU 200만 개 추가 배치 계획"
+  ],
+  "caption": "아마존, 엔비디아 최신 칩 AI 서버 대여 시작…성능 2.3배\n\n아마존의 클라우드 서비스 AWS가 엔비디아의 최신 AI 컴퓨팅 플랫폼 '베라 루빈'을 넣은 서버를 정식으로 빌려주기 시작했습니다. 클라우드는 기업이 서버를 직접 사지 않고 인터넷으로 빌려 쓰는 서비스로, AI 개발사 상당수가 이런 방식으로 GPU를 씁니다. 새 P7 울트라서버는 이전 세대 P6e-GB300보다 GPU 연산 성능이 2.3배 높아, 수조 개 매개변수를 가진 초대형 AI 모델을 학습시키거나 서비스하는 데 쓰입니다. 일반 P7 인스턴스도 이전 세대보다 2.6배 빨라졌습니다. 두 회사는 올해 앞서 2027~2028년에 엔비디아 GPU 200만 개를 AWS에 추가로 배치하겠다는 계획을 밝힌 바 있으며, 엔비디아의 베라 CPU 서버도 AWS에 들여오기로 했습니다. 가장 큰 클라우드 회사가 엔비디아 최신 칩을 대량으로 들이면서 AI 칩 수요가 계속 이어지고 있음을 보여 줍니다.\n\n출처: NVIDIA Blog\nhttps://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/\n\n#반도체 #semiconductor #엔비디아 #AWS #AI반도체 #GPU #클라우드 #베라루빈",
+  "photo_queries": [
+    "gpu server rack",
+    "cloud data center hall",
+    "server cooling fans"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2592782",
+    "query": "server cooling fans",
+    "file": "8b5c671d2f.photo.jpg",
+    "download_url": "https://pixabay.com/get/gf7e8a16da1136824edf1a347404eab54cd7143a119cf6636e3c9a3837904dc2e51e27890b62c43cc18df004a5ab2b91fc7999a4ac1aac6b5cc32e4536c5ad453_1280.jpg",
+    "page_url": "https://pixabay.com/photos/technology-components-design-2592782/",
+    "photographer": "StockSnap",
+    "photographer_url": "https://pixabay.com/users/StockSnap-894430/",
+    "alt": "technology, components, design, architecture, wires, fan, cpu, holes",
+    "width": 6016,
+    "height": 4016,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: StockSnap / Pixabay"
+  }
+}

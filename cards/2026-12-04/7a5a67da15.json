@@ -1,0 +1,35 @@
+{
+  "id": "7a5a67da15",
+  "link": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
+  "source": "The Register",
+  "category": "AI·설계",
+  "published_at": "2026-12-04T05:27+09:00",
+  "headline": "프랑스·네덜란드 칩만 쓴 유럽산 AI 서버 첫 출하",
+  "bullets": [
+    "시펄 CPU·액셀레라 AI 칩 결합, 미국 기술 의존 줄이려는 시도",
+    "AI 칩 성능은 6년 전 엔비디아 A100급, 전력은 10분의 1",
+    "첫 납품은 1주 안에, 유럽·해외 판매는 2027년부터"
+  ],
+  "caption": "프랑스·네덜란드 칩만 쓴 유럽산 AI 서버 첫 출하\n\n프랑스 CPU 설계 회사 시펄(SiPearl)과 네덜란드 AI 칩 스타트업 액셀레라(Axelera AI)가 유럽 기술로만 만든 AI 서버를 공개하고 첫 납품을 시작한다고 밝혔습니다. CPU는 컴퓨터의 두뇌 역할을 하는 범용 칩이고, AI 가속기는 AI 계산을 빠르게 처리하도록 따로 만든 칩입니다. 지금 AI 인프라는 대부분 미국 회사가 설계했고, 미국이 여러 차례 중국과 중동 등에 고성능 칩 수출을 예고 없이 막으면서 유럽에서도 미국 의존을 줄여야 한다는 목소리가 커졌습니다. 다만 성능은 아직 뒤처집니다. 액셀레라의 유로파 칩은 6년 전 나온 엔비디아 A100과 비슷한 수준이지만 전력은 45와트로 10분의 1에 그칩니다. 두 회사는 첫 서버를 1주 안에 납품하고 2027년부터 유럽과 해외에 판매를 넓힐 계획이며, 성능을 크게 높인 차세대 칩도 준비하고 있습니다.\n\n출처: The Register\nhttps://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408\n\n#반도체 #semiconductor #AI반도체 #CPU #유럽 #기술주권 #AI서버",
+  "photo_queries": [
+    "server motherboard closeup",
+    "pcie expansion card",
+    "computer hardware lab"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1284227",
+    "query": "server motherboard closeup",
+    "file": "7a5a67da15.photo.jpg",
+    "download_url": "https://pixabay.com/get/gdd1f65a52c8182e5f8ebddbdf6fc06af5315a76abaadc9d41cdedab03bb70a34549294aca172e5a070f3df0881dc29639e9b1be93cb3dc2bed1dcd355df87801_1280.jpg",
+    "page_url": "https://pixabay.com/photos/usb-technology-computer-microchip-1284227/",
+    "photographer": "Pexels",
+    "photographer_url": "https://pixabay.com/users/Pexels-2286921/",
+    "alt": "usb, technology, computer, microchip, motherboard, pc, raspberry, circuit board, chip, it, raspberry pi, capacitors, information technology, electrician, ports, usb, microchip, microchip, motherboard, motherboard, chip, raspberry pi, raspberry pi, raspberry pi, raspberry pi, raspberry pi, information technology, information technology, electrician",
+    "width": 5616,
+    "height": 3744,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Pexels / Pixabay"
+  }
+}
