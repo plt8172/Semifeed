@@ -1,0 +1,35 @@
+{
+  "id": "481999d551",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66369",
+  "source": "디일렉",
+  "category": "정책·공급망",
+  "published_at": "2026-12-04T22:37+09:00",
+  "headline": "젠슨 황, 美 청문회서 \"中과 비공개 합의 있었다\" 인정",
+  "bullets": [
+    "엔비디아, 2020년 멜라녹스 70억달러에 인수하며 中 승인 받아",
+    "황 CEO \"비밀 아닌 비공개 합의\"…AI 칩 中 밀반입도 인정",
+    "美 의회, 엔비디아 넘어 정부 수출통제 관리 실태도 조사"
+  ],
+  "caption": "젠슨 황, 美 청문회서 \"中과 비공개 합의 있었다\" 인정\n\n엔비디아 젠슨 황 최고경영자(CEO)가 3일(현지시간) 미국 상원 은행위원회 청문회에서, 이스라엘 네트워크 반도체 기업 멜라녹스를 인수할 때 중국 측과 합의를 맺은 사실을 인정했습니다. 짐 뱅크스 상원의원이 '비밀 합의'에 대해 묻자 황 CEO는 \"비밀 합의가 아니라 비공개 합의였다\"고 답했습니다. 엔비디아는 2020년 4월 중국 경쟁당국의 승인을 받아 멜라녹스를 70억달러에 인수했는데, 당시 중국이 제시한 승인 조건 7개 중 2개는 공개되지 않았고 핵심 기술을 미국으로 옮기지 않는다는 내용이 포함됐는지는 아직 확인되지 않았습니다. 멜라녹스는 AI 서버의 그래픽처리장치(GPU)끼리 데이터를 빠르게 주고받게 하는 '인피니밴드' 기술을 가진 회사로, 엔비디아가 AI 데이터센터 시장을 장악하는 데 핵심 역할을 했습니다. 황 CEO는 이날 엔비디아 AI 칩이 중국으로 밀반입되고 있다는 사실도 인정했지만, 우회 수출 가능성을 알면서 팔았다는 의혹은 부인했습니다. 미국 의회는 엔비디아뿐 아니라 정부의 AI 반도체 수출통제 관리 실태까지 조사를 넓힐 방침입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66369\n\n#반도체 #semiconductor #엔비디아 #수출통제 #미중갈등 #AI반도체 #멜라녹스",
+  "photo_queries": [
+    "network switch ports",
+    "patch panel cables",
+    "congress building dome"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1359518",
+    "query": "network switch ports",
+    "file": "481999d551.photo.jpg",
+    "download_url": "https://pixabay.com/get/g1024c5efa1089bc8f481223a934a7c83dc2d79bdc74a9ae6e7ec1830e81e14a8925d242bae8e2f18450f5c2c32ab185e59e7f91075692ea6d9b01ddb82d12a0d_1280.jpg",
+    "page_url": "https://pixabay.com/photos/it-switch-network-data-processing-1359518/",
+    "photographer": "webandi",
+    "photographer_url": "https://pixabay.com/users/webandi-1460261/",
+    "alt": "it, switch, network, data processing, connection, data, patch cord, lan, internet, technology, electronics, hardware, chip, ethernet, network technology, network cable, connections, distributor, digitization, switch, switch, switch, switch, switch, network, lan, lan, lan, chip, ethernet, ethernet, ethernet",
+    "width": 4737,
+    "height": 3158,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: webandi / Pixabay"
+  }
+}

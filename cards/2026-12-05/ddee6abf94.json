@@ -1,0 +1,35 @@
+{
+  "id": "ddee6abf94",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66405",
+  "source": "디일렉",
+  "category": "기업·실적",
+  "published_at": "2026-12-04T22:32+09:00",
+  "headline": "칩 검사 부품 만드는 ISC, 1년간 1억2805만달러 수출",
+  "bullets": [
+    "ISC, 무역의 날 '1억불 수출의 탑' 수상…김정렬 대표 동탑훈장",
+    "작년 7월~올해 6월 수출 1억2805만달러…실리콘 러버 소켓 주력",
+    "AI 데이터센터 GPU·서버 CPU·ASIC 검사용으로 제품군 확대"
+  ],
+  "caption": "칩 검사 부품 만드는 ISC, 1년간 1억2805만달러 수출\n\n반도체 테스트 부품 업체 아이에스시(ISC)가 4일 서울 코엑스에서 열린 제63회 무역의 날 기념식에서 '1억불 수출의 탑'을 받았고, 김정렬 대표는 동탑산업훈장을 받았습니다. ISC의 수출액은 지난해 7월부터 올해 6월까지 1억2805만달러로 집계됐습니다. ISC가 만드는 실리콘 러버 소켓은 완성된 반도체 칩이 제대로 작동하는지 검사할 때 칩과 검사 장비를 전기적으로 연결해 주는 부품입니다. 회사는 글로벌 고객사의 반도체 개발 초기 단계부터 참여해 AI 데이터센터용 그래픽처리장치(GPU), 서버용 중앙처리장치(CPU), 특정 용도에 맞춰 설계한 주문형 반도체(ASIC)까지 제품군을 넓혀 왔습니다. 미국·중국·대만·일본 등 주요 반도체 시장에서 공급을 늘리고 있으며, 2007년 500만불 탑을 시작으로 2018년 7000만불 탑에 이어 이번에 1억불 탑에 올랐습니다. 김 대표는 기술 혁신과 AI 반도체 중심의 사업 구조 전환이 낳은 결과라고 설명했습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66405\n\n#반도체 #semiconductor #반도체테스트 #ISC #수출의탑 #AI반도체 #소부장",
+  "photo_queries": [
+    "electronic test probe",
+    "chip pins closeup",
+    "semiconductor test equipment"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1354292",
+    "query": "electronic test probe",
+    "file": "ddee6abf94.photo.jpg",
+    "download_url": "https://pixabay.com/get/g37fba14d0c749c399f8a38ddfd258587bf50e96e6a4090f103ab5c381d881bec5be8b9d9a927bfa2f8cc082bdff3a08fffc0a00655002619a2a9de7e2da3b0d4_1280.jpg",
+    "page_url": "https://pixabay.com/photos/tektronix-scope-oscilloscope-2245a-1354292/",
+    "photographer": "2427999",
+    "photographer_url": "https://pixabay.com/users/2427999-2427999/",
+    "alt": "tektronix, scope, oscilloscope, 2245a, measure, electronic, equipment, front, panel, controls, knob, button, trace, crt, oscilloscope, oscilloscope, oscilloscope, oscilloscope, oscilloscope, crt, crt",
+    "width": 5121,
+    "height": 2439,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 2427999 / Pixabay"
+  }
+}

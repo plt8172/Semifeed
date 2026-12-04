@@ -1,0 +1,36 @@
+{
+  "id": "bab0485ee4",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
+  "source": "Tom's Hardware",
+  "category": "파운드리",
+  "published_at": "2026-12-05T00:30+09:00",
+  "headline": "인텔 칩 위탁생산 고객들, 생산 자리 잡으려 지분 투자 검토",
+  "bullets": [
+    "인텔 CFO, 일부 파운드리 고객사가 지분 투자 검토 중이라고 밝혀",
+    "앞으로의 생산능력을 미리 확보하려는 목적…선결제도 거론",
+    "인텔 \"돈을 조달할 필요는 없다\"…생산설비 투자는 늘릴 계획"
+  ],
+  "caption": "인텔 칩 위탁생산 고객들, 생산 자리 잡으려 지분 투자 검토\n\n인텔의 최고재무책임자(CFO)가 인텔 파운드리의 일부 고객사들이 인텔에 지분 투자를 하는 방안을 검토하고 있다고 밝혔습니다. 파운드리는 다른 회사가 설계한 반도체를 대신 만들어 주는 위탁생산 사업으로, 대만 TSMC가 대표적이며 인텔도 이 사업에 뛰어들어 고객을 모으고 있습니다. 고객사들이 지분 투자를 고민하는 이유는 앞으로 인텔 공장에서 칩을 만들 생산능력을 미리 확보하기 위해서입니다. 지분 투자 외에 생산 대금을 미리 내는 선결제 방식도 함께 거론됐습니다. 인텔은 \"돈을 조달할 필요는 없다\"는 입장을 밝히면서도, 새 생산능력을 위한 설비투자는 눈에 띄게 늘릴 계획입니다. 어느 고객사가 얼마를 투자할지는 공개되지 않았습니다. AI 칩 수요로 첨단 공장 자리가 귀해지면서, 칩을 만드는 공장과 칩을 맡기는 회사 사이의 관계가 단순한 거래를 넘어 투자로까지 이어질 수 있다는 점에서 눈여겨볼 소식입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered\n\n#반도체 #semiconductor #인텔 #파운드리 #위탁생산 #반도체공장 #설비투자",
+  "photo_queries": [
+    "semiconductor cleanroom workers",
+    "lithography machine",
+    "factory building exterior"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4491980",
+    "query": "printed circuit board",
+    "file": "bab0485ee4.photo.jpg",
+    "download_url": "https://pixabay.com/get/g278ddc57667f20057f1c57ab367235888a2bfee2326198a2f186fd2624779e62aa16a2d79c7c2c69e64a8aeb24d698b1387fa76c64dfd9afb3941f11688d7180_1280.jpg",
+    "page_url": "https://pixabay.com/photos/computer-green-technology-chip-4491980/",
+    "photographer": "papazachariasa",
+    "photographer_url": "https://pixabay.com/users/papazachariasa-12696704/",
+    "alt": "computer, green, technology, chip, data, pc, hardware, calculator, circuit, digital, memory, electronics, motherboard, macro, close up, chip, data, circuit, motherboard, motherboard, motherboard, motherboard, motherboard",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: papazachariasa / Pixabay",
+    "category": "computer"
+  }
+}
