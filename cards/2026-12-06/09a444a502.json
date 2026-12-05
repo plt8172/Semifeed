@@ -1,0 +1,35 @@
+{
+  "id": "09a444a502",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66414",
+  "source": "디일렉",
+  "category": "패키징",
+  "published_at": "2026-12-04T17:00+09:00",
+  "headline": "인텔, 가로세로 12cm 초대형 AI 칩 생산 시작",
+  "bullets": [
+    "가로·세로 약 12cm 초대형 AI 반도체 패키지 초도 생산 돌입",
+    "업계 주력은 8cm 수준…들어갈 HBM은 메모리 3사 제품 모두 검증",
+    "TSMC가 주도하는 첨단 패키징 시장에서 인텔이 추격 나서"
+  ],
+  "caption": "인텔, 가로세로 12cm 초대형 AI 칩 생산 시작\n\n인텔이 가로·세로 각각 약 12cm 크기의 초대형 AI 반도체 패키지를 처음으로 생산하기 시작했습니다. 패키지는 여러 개의 칩을 하나로 묶어 기판 위에 올린 완성품으로, 이번 제품은 가운데 연산 칩 주변에 입출력 칩과 HBM을 배치하고 20개가 넘는 실리콘 브리지로 이들을 연결합니다. HBM은 D램을 여러 층 쌓아 데이터를 빠르게 주고받게 만든 AI용 고성능 메모리입니다. 이석희 인텔 수석부사장은 업계 주력 패키지가 가로·세로 8cm 수준이라며, 이 정도 규모의 생산을 시작한 곳은 인텔뿐이라고 밝혔습니다. AI 칩 성능을 높이려고 한 패키지에 넣는 칩이 늘면서 이를 묶는 첨단 패키징 기술이 중요해졌고, 이 시장은 그동안 대만 TSMC가 주도해 왔습니다. 인텔은 들어갈 HBM을 메모리 제조사 3곳 제품 모두로 검증했고, 말레이시아 생산시설에 약 27억달러를 투입할 계획이어서 TSMC에 몰린 수요를 나눠 가져올 수 있을지 주목됩니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66414\n\n#반도체 #semiconductor #인텔 #첨단패키징 #AI반도체 #HBM #EMIB #파운드리",
+  "photo_queries": [
+    "processor die closeup",
+    "chip substrate gold contacts",
+    "semiconductor assembly machine"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4985643",
+    "query": "chip substrate gold contacts",
+    "file": "09a444a502.photo.jpg",
+    "download_url": "https://pixabay.com/get/g2f54d21ee6598ff783f92a39188aa5be333d1de197932940037c7c7b3884ffd434dc6d37a7e86eaf54f30618c6c58b71d9dc3d40b7a3781c420b59c921aaa2d6_1280.jpg",
+    "page_url": "https://pixabay.com/photos/ryzen-processor-multi-core-cpu-4985643/",
+    "photographer": "newarta",
+    "photographer_url": "https://pixabay.com/users/newarta-4978945/",
+    "alt": "ryzen, processor, multi core, cpu, component, technology, main board, microchip, hi tech, system, ryzen, ryzen, ryzen, ryzen, ryzen, processor, processor, cpu, cpu, cpu, cpu, microchip, microchip, microchip, microchip, hi tech, hi tech",
+    "width": 5152,
+    "height": 3435,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: newarta / Pixabay"
+  }
+}

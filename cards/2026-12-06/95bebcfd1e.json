@@ -1,0 +1,35 @@
+{
+  "id": "95bebcfd1e",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66378",
+  "source": "디일렉",
+  "category": "패키징",
+  "published_at": "2026-12-04T16:08+09:00",
+  "headline": "AI 칩 포장 공정 품귀, 내년에도 계속된다",
+  "bullets": [
+    "테크인사이츠 \"AI 반도체 첨단 패키징 공급 부족 내년에도 지속\"",
+    "패키지 커지며 웨이퍼 한 장에서 만들 수 있는 수량이 줄어",
+    "대안인 사각 패널 방식(PLP)은 2029년 이후에야 본격 양산 예상"
+  ],
+  "caption": "AI 칩 포장 공정 품귀, 내년에도 계속된다\n\n시장조사업체 테크인사이츠가 AI 반도체의 첨단 패키징 공급 부족이 내년에도 이어질 것이라고 내다봤습니다. 패키징은 완성된 칩들을 묶고 연결해 실제로 쓸 수 있는 부품으로 만드는 공정으로, AI 칩은 GPU와 고성능 메모리(HBM)를 인터포저라는 연결판 위에 함께 올리는 방식을 주로 씁니다. 문제는 한 패키지에 넣는 칩이 늘면서 이 연결판이 점점 커진다는 점입니다. 초기 AI 칩의 연결판은 반도체 회로를 한 번에 찍을 수 있는 면적의 약 2배였지만, 엔비디아 루빈은 약 3.4배, AMD MI400 시리즈는 약 5.5배에 이를 전망입니다. 원형 웨이퍼 한 장에서 만들 수 있는 수가 줄어 설비를 늘려도 생산량은 생각만큼 늘지 않습니다. 대안으로 사각형 패널 위에서 패키징하는 PLP가 꼽히지만, 패널 규격 표준이 아직 없어 본격 양산은 2029년 이후로 예상됩니다. AI 칩 공급이 칩 생산뿐 아니라 마지막 포장 공정에서도 막힐 수 있다는 뜻입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66378\n\n#반도체 #semiconductor #첨단패키징 #AI반도체 #PLP #HBM #테크인사이츠 #TSMC",
+  "photo_queries": [
+    "round silicon wafer chips",
+    "semiconductor cleanroom equipment",
+    "integrated circuit macro"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "8394607",
+    "query": "integrated circuit macro",
+    "file": "95bebcfd1e.photo.jpg",
+    "download_url": "https://pixabay.com/get/g843df69bc83693bee2155ae3ac18b2bd9c8d0ce2370eb2fc8d1907c5c604273100dbced1622f3428b5a6ab83381c1744e0d9e2c7b5a12180bc55db3964f87cfe_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-board-computer-component-8394607/",
+    "photographer": "Joa70",
+    "photographer_url": "https://pixabay.com/users/Joa70-16807463/",
+    "alt": "circuit board, computer, component, error, defect, perspective, macro, miniature, share, technology, computer virus, viruses, attack",
+    "width": 3888,
+    "height": 2592,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Joa70 / Pixabay"
+  }
+}

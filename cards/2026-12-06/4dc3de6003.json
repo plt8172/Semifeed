@@ -1,0 +1,35 @@
+{
+  "id": "4dc3de6003",
+  "link": "https://www.etnews.com/20261205000119",
+  "source": "전자신문",
+  "category": "파운드리",
+  "published_at": "2026-12-05T19:48+09:00",
+  "headline": "주가 50% 오른 TSMC, 외국인 지분은 20년 만에 최저",
+  "bullets": [
+    "TSMC 주가 올해 약 50% 상승했지만 외국인 보유 비중은 68%",
+    "블룸버그 집계로 2005년 이후 약 20년 만의 최저 수준",
+    "美 대중국 수출 규제·AI 투자 열기 둔화가 외국인 유입 제약"
+  ],
+  "caption": "주가 50% 오른 TSMC, 외국인 지분은 20년 만에 최저\n\n세계 최대 반도체 위탁생산(파운드리) 기업인 대만 TSMC의 주가가 올해 약 50% 올랐지만, 외국인 투자자의 보유 비중은 오히려 20년 만에 가장 낮은 수준으로 내려갔습니다. 블룸버그통신에 따르면 TSMC의 외국인 보유 지분율은 68%로, 2005년 이후 가장 낮습니다. 파운드리는 다른 회사가 설계한 칩을 대신 만들어 주는 사업으로, 엔비디아 같은 AI 칩 회사들도 TSMC 공장에서 칩을 생산합니다. AI 반도체 수요 덕분에 TSMC의 실적 전망은 좋아지고 있지만, 미국의 대중국 수출 규제와 세계적인 AI 투자 열기 둔화가 외국인 자금이 더 들어오는 것을 막고 있다는 분석입니다. 수출 규제는 미국이 첨단 반도체와 장비가 중국으로 넘어가지 못하게 막는 조치로, 반도체 기업들의 사업 범위에 불확실성을 더하는 요인입니다. 실적 기대와 정책 위험이 함께 작용하는 반도체 업계의 상황을 보여 주는 소식입니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261205000119\n\n#반도체 #semiconductor #TSMC #파운드리 #대만반도체 #수출규제 #외국인투자",
+  "photo_queries": [
+    "taiwan city skyline night",
+    "chip fabrication plant",
+    "silicon wafer semiconductor closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "973311",
+    "query": "silicon wafer semiconductor closeup",
+    "file": "4dc3de6003.photo.jpg",
+    "download_url": "https://pixabay.com/get/g0134e64063a42eb37145ff7081a81d0ed176aab1682bef72e97f12b060e0cc004c2ae04893c72c92728de207757a68ed624cb956cad0afcbf8f0f10d63961a77_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-board-electronic-circuit-973311/",
+    "photographer": "moebiusdream",
+    "photographer_url": "https://pixabay.com/users/moebiusdream-756525/",
+    "alt": "circuit board, electronic, circuit, technology, computer, soundblaster, hardware, circuit board, circuit board, circuit, circuit, circuit, hardware, hardware, hardware, hardware, hardware",
+    "width": 4608,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: moebiusdream / Pixabay"
+  }
+}
