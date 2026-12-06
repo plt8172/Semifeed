@@ -1,0 +1,35 @@
+{
+  "id": "4cc53e743f",
+  "link": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-07T01:06+09:00",
+  "headline": "최소 1억800만달러어치 엔비디아 칩, 제재 뚫고 러시아로",
+  "bullets": [
+    "핀란드 공영방송 조사: 300곳 넘는 업체 거쳐 러시아로 흘러가",
+    "우크라이나, 러 드론·미사일 잔해에서 엔비디아 젯슨 칩 발견",
+    "엔비디아 직접 연루는 아니지만 수출 통제 허점 드러나"
+  ],
+  "caption": "최소 1억800만달러어치 엔비디아 칩, 제재 뚫고 러시아로\n\n핀란드 공영방송 Yle가 지원한 조사에서 서방 제재에도 불구하고 최소 1억800만달러어치의 엔비디아 부품이 러시아로 들어간 것으로 나타났습니다. 세관 자료에 따르면 아랍에미리트, 태국, 세르비아, 중국, 핀란드 등 300곳이 넘는 업체가 중간에서 칩을 들여보냈고, 대부분은 단 한 번만 수출해 추적을 어렵게 했습니다. 우크라이나 정보당국은 러시아 드론과 순항미사일 잔해에서 엔비디아 젯슨 칩을 찾아냈습니다. 젯슨은 로봇·드론 같은 기기 안에서 직접 AI를 돌리는 소형 컴퓨터 모듈로, 데이터센터용 최고급 AI 칩은 아니지만 무기에 인식 능력을 더하기엔 충분합니다. 보고서는 엔비디아가 제재 위반에 직접 관여했다고 보지는 않았습니다. 텍사스인스트루먼트, 아날로그디바이시스, 인피니언 등 다른 회사 부품도 러시아 무기에서 발견돼, 한 회사가 아니라 수출 통제 전반의 문제라는 지적입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage\n\n#반도체 #semiconductor #엔비디아 #수출통제 #대러제재 #AI칩 #젯슨",
+  "photo_queries": [
+    "embedded computing module",
+    "drone circuit board",
+    "cargo customs inspection"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2528399",
+    "query": "drone circuit board",
+    "file": "4cc53e743f.photo.jpg",
+    "download_url": "https://pixabay.com/get/g98eee6a4279994f2039b9ffea5e621e80d3c872d81d14a779a0464b85946c242092b139372118d9f284f92615f2a02580a1fc9b31ae4fb441cfa087fae77bb39_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-board-digitization-circuits-2528399/",
+    "photographer": "geralt",
+    "photographer_url": "https://pixabay.com/users/geralt-9301/",
+    "alt": "circuit board, digitization, circuits, control center, trace, cpu, pc, solder joint, processor, chip, data processing, connections, data, management, distributor, riser board, map, electronics, printed circuit board, computer, lines, circuit board, circuit board, circuit board, circuit board, circuit board, cpu",
+    "width": 6000,
+    "height": 2808,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: geralt / Pixabay"
+  }
+}

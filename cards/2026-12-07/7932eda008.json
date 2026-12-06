@@ -1,0 +1,35 @@
+{
+  "id": "7932eda008",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66424",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-07T08:03+09:00",
+  "headline": "국내 반도체 배관업체, 美 빅테크 칩 공장서 첫 수주",
+  "bullets": [
+    "아스플로, 美 빅테크 텍사스 파일럿 팹용 수백만달러 부품 수주",
+    "논의 두 달 만에 계약… 이달 말부터 초도 물량 납품 계획",
+    "증권가, 내년 매출 올해(약 1300억원)의 두 배 이상 전망"
+  ],
+  "caption": "국내 반도체 배관업체, 美 빅테크 칩 공장서 첫 수주\n\n반도체 배관 부품 업체 아스플로가 자체 반도체 공장(팹)을 짓고 있는 미국 빅테크로부터 수백만달러 규모의 부품을 수주했습니다. 반도체 배관 부품은 공정에 쓰이는 가스와 화학물질을 장비까지 새지 않게 옮기는 관과 연결 부품입니다. 이번 물량은 고객사가 텍사스주 오스틴에 짓는 파일럿 팹, 즉 본격 양산 전에 공정을 시험하는 공장에 들어갑니다. 고객사가 부품 확보를 서둘러 공급 논의 약 두 달 만에 계약이 이뤄졌고, 이달 말부터 첫 물량을 납품할 계획입니다. 고객사는 2028년 3분기 양산을 목표로 텍사스에 별도 양산 팹 부지를 정비하고 있어, 파일럿 팹 공급사가 양산 팹에도 들어가면 주문이 더 커질 수 있습니다. 삼성전자·SK하이닉스 중심이던 아스플로의 고객이 올해 인텔과 해외 장비업체로 넓어지고 있다는 점에서, 해외 반도체 투자가 국내 부품사로 이어지는 사례입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66424\n\n#반도체 #semiconductor #아스플로 #반도체부품 #반도체장비 #팹 #공급망",
+  "photo_queries": [
+    "stainless steel pipe fittings",
+    "industrial gas piping",
+    "cleanroom gas lines"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2784902",
+    "query": "stainless steel pipe fittings",
+    "file": "7932eda008.photo.jpg",
+    "download_url": "https://pixabay.com/get/g3582713850fe50109c91fdb24c21903d59cd4713ad179cb2830b1765751f8828be4ab56f6d2a95b9b9efae39d4d91292dac84c3f7c31a768937b01e43585afcc_1280.jpg",
+    "page_url": "https://pixabay.com/photos/fittings-water-polo-construction-2784902/",
+    "photographer": "jarmoluk",
+    "photographer_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "alt": "fittings, water polo, construction, building, house, energy, gas, hot, plumber, key, cauldron, treatment, machine, media, metal, copper, brass, repair, all over again, heating, the pump, work, the industry, industrial, pipe, pipeline, specialist, steel, technical, technology, nature, devices, maintaining, water, pressure, factory",
+    "width": 3000,
+    "height": 2000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: jarmoluk / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2377dc2ca2",
+  "link": "https://www.etnews.com/20261206000097",
+  "source": "전자신문",
+  "category": "메모리",
+  "published_at": "2026-12-06T18:46+09:00",
+  "headline": "D램값 뛰자 SK하이닉스, 24GB 폰 메모리 생산 중단",
+  "bullets": [
+    "SK하이닉스, 24GB LPDDR5X D램을 내년에는 생산하지 않기로",
+    "D램 가격 급등으로 스마트폰용 저전력 D램 원가 부담 커져",
+    "고객사들이 고가 24GB 스마트폰을 만들지 않기로 하며 수요 줄어"
+  ],
+  "caption": "D램값 뛰자 SK하이닉스, 24GB 폰 메모리 생산 중단\n\nSK하이닉스가 2023년 세계 최초로 양산을 시작한 24GB LPDDR5X D램을 내년에는 생산하지 않기로 했습니다. LPDDR은 스마트폰처럼 배터리로 움직이는 기기에 들어가는 저전력 D램으로, 앱과 데이터를 잠시 올려 두는 작업 공간 역할을 합니다. 최근 D램 가격이 치솟으면서 스마트폰 한 대에 들어가는 메모리 원가 부담이 커졌습니다. 그러자 고객사인 스마트폰 업체들이 메모리를 24GB나 넣는 고가 모델을 만들지 않기로 했고, 수요가 줄어든 품목을 SK하이닉스가 정리하게 된 것입니다. 메모리 가격 상승이 반도체 회사의 생산 품목뿐 아니라 스마트폰 업체가 어떤 사양의 제품을 내놓을지에도 영향을 주고 있다는 뜻입니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261206000097\n\n#반도체 #semiconductor #SK하이닉스 #D램 #LPDDR5X #모바일D램 #메모리",
+  "photo_queries": [
+    "smartphone motherboard closeup",
+    "disassembled smartphone parts",
+    "ram chips closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4197002",
+    "query": "smartphone motherboard closeup",
+    "file": "2377dc2ca2.photo.jpg",
+    "download_url": "https://pixabay.com/get/ga00f3344cfd12f2a8d0fae3c50b9f2b0abdc7402768d225dd8722872b0fa6a42608cf2af90bfa93c634d06fb99c6671c14c18b1afdfaf7eac6c54a490d08789d_1280.jpg",
+    "page_url": "https://pixabay.com/photos/iphone-mobile-smartphone-apple-4197002/",
+    "photographer": "saifata30",
+    "photographer_url": "https://pixabay.com/users/saifata30-1727382/",
+    "alt": "iphone, mobile, smartphone, apple, circuit board",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: saifata30 / Pixabay"
+  }
+}

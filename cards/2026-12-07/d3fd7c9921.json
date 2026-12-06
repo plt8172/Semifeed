@@ -1,0 +1,36 @@
+{
+  "id": "d3fd7c9921",
+  "link": "https://www.etnews.com/20261206000096",
+  "source": "전자신문",
+  "category": "정책·공급망",
+  "published_at": "2026-12-06T18:29+09:00",
+  "headline": "트럼프, TSMC 美 애리조나 5번째 공장 첫 삽 떴다",
+  "bullets": [
+    "트럼프 대통령, 4일(현지시간) TSMC 애리조나 5공장 기공식 참석",
+    "피닉스 TSMC 캠퍼스에서 웨이저자 회장과 함께 첫 삽 떠",
+    "미국 반도체 제조업 부활과 관세 정책의 성과라고 강조"
+  ],
+  "caption": "트럼프, TSMC 美 애리조나 5번째 공장 첫 삽 떴다\n\n도널드 트럼프 미국 대통령이 4일(현지시간) 애리조나주 피닉스에 있는 TSMC 캠퍼스에서 열린 제5공장(Fab 5) 기공식에 직접 참석해 웨이저자 TSMC 회장과 함께 첫 삽을 떴습니다. TSMC는 대만 기업으로, 다른 회사가 설계한 칩을 대신 만들어 주는 파운드리(반도체 위탁생산) 분야 세계 최대 업체입니다. 트럼프 대통령은 연설에서 이번 공장을 미국 반도체 제조업 부활과 자신의 관세 정책이 거둔 성과로 내세웠습니다. 이번 보도에서 5공장의 구체적인 생산 품목이나 가동 시점은 다뤄지지 않았습니다. 첨단 칩 생산을 대만에 크게 의존해 온 미국이 자국 내 생산 거점을 늘리고 있다는 흐름을 보여 주는 장면입니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261206000096\n\n#반도체 #semiconductor #TSMC #파운드리 #애리조나 #관세 #미국반도체",
+  "photo_queries": [
+    "industrial construction site",
+    "cleanroom wafer processing",
+    "semiconductor plant exterior"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2655766",
+    "query": "electronics manufacturing",
+    "file": "d3fd7c9921.photo.jpg",
+    "download_url": "https://pixabay.com/get/g48ae4b4f26f962ec86085aa6fc333804c48e32079e73f6bec77beb323e202963bd5e7f4213698cb5f496c10e0190278055f2106ef2bbc794325bb15fd982d47c_1280.jpg",
+    "page_url": "https://pixabay.com/photos/pcb-circuit-board-technology-2655766/",
+    "photographer": "ranjatm",
+    "photographer_url": "https://pixabay.com/users/ranjatm-1062562/",
+    "alt": "pcb, circuit board, technology, printed, engineering, industry, motherboard, component, semiconductor, technical, electronics, electronic, pcb, pcb, pcb, pcb, pcb, semiconductor, semiconductor, semiconductor, semiconductor",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: ranjatm / Pixabay",
+    "category": "industry"
+  }
+}
