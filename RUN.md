@@ -205,20 +205,33 @@ git push origin main
 푸시가 거절되면 `git pull --rebase origin main` 후 한 번 더 푸시한다. 그래도 실패하면 멈추고 보고한다.
 `candidates.json`은 커밋하지 않는다 (`.gitignore`에 있음).
 
-## 7. Slack 승인 요청
+## 7. Slack 알림·자동 게시 대기열
 
 ```bash
 python3 scripts/slack_post.py cards/$TODAY/<이번에 만든 id>.json ...
 ```
 
 이번 실행에서 만든 카드만 넘긴다. 같은 날 앞선 실행의 카드를 다시 보내지 않는다.
-`not public yet`이 나면 1분 기다렸다가 한 번 더 실행한다.
+`not public yet`이 나면 1분 기다렸다가 한 번 더 실행한다 (이미 보낸 카드는 빼고).
+
+자동 게시(`config/semifeed.json`의 `auto_publish: true`)이면 Slack 메시지는 "잠시 뒤 자동 게시" 안내와 [지금 게시][반려] 버튼으로 가고,
+보낸 카드가 `state/autopost.json`(자동 게시 대기열)에 적힌다. 이 파일을 푸시해야 Worker가 게시한다:
+
+```bash
+git add state/autopost.json
+git commit -m "autopost: $TODAY $(TZ=Asia/Seoul date +%H:%M) KST, N장"
+git push origin main
+```
+
+푸시가 거절되면 `git pull --rebase origin main` 후 한 번 더 푸시한다. 그래도 실패하면 보고한다 (그 카드는 Slack의 [지금 게시]로 올릴 수 있다).
+Worker가 5분마다 대기열을 읽어, 들어간 지 `auto_publish_delay_minutes`(10분)가 지난 카드를 한 번에 한 장씩 게시하고 Slack 메시지에 결과를 적는다.
+이 작업은 Instagram API를 직접 부르지 않고, Slack 버튼도 누르지 않는다.
 
 ## 8. 보고
 
 마지막에 다음을 짧게 출력한다.
 
 - 후보 수, 고른 카드 수와 각 카드의 제목·출처
-- Slack 전송 결과
+- Slack 전송 결과, 자동 게시 대기열 푸시 결과
 - 사진: 카드별 사진 id와 출처(`q1`~`q3` 맞춤 검색어 / `f` 일반 검색어), 후보 수, 다시 고른 이유(겹침 등), 사진 없이 간 카드와 이유
 - 실패한 피드, 렌더에서 뺀 카드, 그 밖의 오류

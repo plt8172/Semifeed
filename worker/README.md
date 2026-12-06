@@ -1,6 +1,19 @@
 # Semifeed Worker
 
-Slack의 [승인][반려] 버튼을 받아 Instagram에 게시하는 Cloudflare Worker입니다. 요청이 올 때만 실행되므로 관리할 서버가 없습니다.
+카드를 Instagram에 게시하는 Cloudflare Worker입니다. 자동 게시 대기열(`state/autopost.json`)의 카드를 Cron으로 게시하고, Slack의 [지금 게시]/[승인]·[반려] 버튼도 받습니다.
+
+## 자동 게시 (2026-12 부터 기본)
+
+```
+예약 작업: 카드 렌더·푸시 → slack_post.py가 "🤖 10분쯤 뒤 자동 게시" 메시지를 보내고 state/autopost.json에 적음 → 푸시
+Cron 5분마다: 진행 중인 게시 마무리 → 진행 중인 게시가 없으면 대기열에서 10분 지난 카드 한 장 시작
+               (KV card:<key>가 있으면 = 게시·반려·실패·진행 중이면 건너뜀, 24시간 넘은 항목은 무시)
+            → Slack 메시지를 "⏳ 게시 중…" → "✅ 게시 완료 · 링크 · 🤖 자동 게시"로 바꿈
+```
+
+- 올리기 싫은 카드는 10분 안에 Slack에서 [반려]를 누르면 됩니다. [지금 게시]는 기다리지 않고 바로 올립니다.
+- 실패하면 KV에 `failed`로 남겨 자동으로 다시 시도하지 않고, 메시지에 버튼을 되살립니다 (원인을 확인한 뒤 [승인]).
+- 끄기: `wrangler.toml`의 `AUTO_PUBLISH = "false"`로 푸시하고, `config/semifeed.json`의 `auto_publish`를 `false`로 바꾸면 예전처럼 승인 요청으로 돌아갑니다.
 
 ## 동작
 

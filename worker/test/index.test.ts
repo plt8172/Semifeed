@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import worker, { Env, handleAction, processPending } from "../src/index";
+import worker, { Env, handleAction, processPending, startNextAuto } from "../src/index";
 import { cardBlocks, verifySlackSignature } from "../src/slack";
 
 const SECRET = "test-signing-secret";
@@ -29,6 +29,9 @@ function makeEnv(kv = new MemoryKV()): Env & { STATE: MemoryKV } {
     IG_USER_ID: "1784",
     IG_API_VERSION: "v25.0",
     CARDS_BASE_URL: "https://raw.example/cards",
+    AUTO_PUBLISH: "true",
+    AUTO_PUBLISH_DELAY_MIN: "10",
+    AUTOPOST_QUEUE_URL: "https://raw.example/state/autopost.json",
     STATE: kv as unknown as KVNamespace & MemoryKV,
   } as Env & { STATE: MemoryKV };
 }
@@ -189,7 +192,11 @@ describe("handleAction", () => {
     const last = slackUpdates(calls).at(-1);
     expect(last.text).toContain("게시 실패");
     expect(last.blocks.at(-1).block_id).toBe("semifeed_review");
-    expect(env.STATE.data.has(`card:${KEY}`)).toBe(false);
+    // 자동 게시가 다시 시도하지 않도록 "failed"로 남긴다. 수동 [승인]은 다시 된다.
+    expect(env.STATE.data.get(`card:${KEY}`)).toBe("failed");
+    const retry = mockFetch(["FINISHED"]);
+    await handleAction(env, "approve", KEY, payload("approve") as never, fastPoll);
+    expect(retry.some((c) => c.url.endsWith("/media_publish"))).toBe(true);
   });
 
   it("treats a publish that errors but actually went through as published (no second publish)", async () => {
@@ -274,6 +281,115 @@ describe("handleAction", () => {
     env.STATE.data.set("ig_token", "refreshed-token");
     await handleAction(env, "approve", KEY, payload("approve") as never, fastPoll);
     expect(calls.find((c) => c.url.endsWith("/media"))!.auth).toBe("Bearer refreshed-token");
+  });
+});
+
+describe("startNextAuto", () => {
+  const NOW = Date.parse("2026-12-07T00:00:00Z");
+  const minutesAgo = (m: number) => new Date(NOW - m * 60_000).toISOString();
+  const KEY2 = "2026-10-19/second";
+
+  /** mockFetch에 자동 게시 대기열 응답을 더한다. */
+  function withQueue(items: unknown[], statuses: string[] = ["FINISHED", "FINISHED"]) {
+    const calls = mockFetch(statuses);
+    const inner = globalThis.fetch;
+    vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
+      if (String(url).endsWith("/state/autopost.json")) {
+        calls.push({ url: String(url), method: "GET", body: "" });
+        return new Response(JSON.stringify({ items }), { status: 200 });
+      }
+      return inner(url, init);
+    });
+    return calls;
+  }
+  const published = (calls: Call[]) => calls.filter((c) => c.url.endsWith("/media_publish")).length;
+
+  it("publishes the oldest due card, one per run, and updates its Slack message", async () => {
+    const env = makeEnv();
+    const items = [
+      { key: KEY2, channel: "C0CD6SFCFS8", ts: "1760000001.000200", queued_at: minutesAgo(11) },
+      { key: KEY, channel: "C0CD6SFCFS8", ts: "1760000000.000100", queued_at: minutesAgo(12) },
+    ];
+    const calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(published(calls)).toBe(1);
+    expect(env.STATE.data.get(`card:${KEY}`)).toBe("published");
+    expect(env.STATE.data.has(`card:${KEY2}`)).toBe(false);
+    const last = slackUpdates(calls).at(-1);
+    expect(last.ts).toBe("1760000000.000100");
+    expect(last.text).toContain("게시 완료");
+    expect(last.text).toContain("자동 게시");
+    // 게시가 끝나면 [지금 게시][반려] 버튼은 사라진다.
+    expect(slackUpdates(calls).every((u: { blocks: { block_id?: string }[] }) => !u.blocks.some((b) => b.block_id === "semifeed_review"))).toBe(true);
+    expect(last.blocks[0].image_url).toBe(`https://raw.example/cards/${KEY}.jpg`);
+
+    const next = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(published(next)).toBe(1);
+    expect(env.STATE.data.get(`card:${KEY2}`)).toBe("published");
+
+    // 둘 다 끝났으면 더 게시하지 않는다.
+    const again = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(published(again)).toBe(0);
+  });
+
+  it("waits for the delay, skips rejected or stale cards, and does nothing when turned off", async () => {
+    const env = makeEnv();
+    env.STATE.data.set(`card:${KEY2}`, "rejected");
+    const items = [
+      { key: KEY, channel: "C0CD6SFCFS8", ts: "1760000000.000100", queued_at: minutesAgo(5) },
+      { key: KEY2, channel: "C0CD6SFCFS8", ts: "1760000001.000200", queued_at: minutesAgo(30) },
+      { key: "2026-10-18/old", channel: "C0CD6SFCFS8", ts: "1760000002.000300", queued_at: minutesAgo(60 * 25) },
+      { key: "../../etc", channel: "C0CD6SFCFS8", ts: "1760000003.000400", queued_at: minutesAgo(30) },
+    ];
+    let calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(calls.some((c) => c.url.includes("instagram"))).toBe(false);
+
+    env.AUTO_PUBLISH = "false";
+    calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW + 10 * 60_000);
+    expect(calls).toHaveLength(0);
+  });
+
+  it("does not start a new card while another is still pending or during a cooldown", async () => {
+    const env = makeEnv();
+    const items = [{ key: KEY, channel: "C0CD6SFCFS8", ts: "1760000000.000100", queued_at: minutesAgo(20) }];
+    env.STATE.data.set("pending:2026-10-18/busy", "{}");
+    let calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(calls.some((c) => c.url.includes("instagram"))).toBe(false);
+
+    env.STATE.data.delete("pending:2026-10-18/busy");
+    env.STATE.data.set("ig_cooldown_until", String(Date.now() + 60_000));
+    calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(calls).toHaveLength(0);
+  });
+
+  it("marks a failed auto post so the next run does not retry it, and offers the buttons", async () => {
+    const env = makeEnv();
+    const items = [{ key: KEY, channel: "C0CD6SFCFS8", ts: "1760000000.000100", queued_at: minutesAgo(20) }];
+    const calls = withQueue(items, ["ERROR"]);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(env.STATE.data.get(`card:${KEY}`)).toBe("failed");
+    expect(slackUpdates(calls).at(-1).blocks.at(-1).block_id).toBe("semifeed_review");
+    const next = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(next.some((c) => c.url.includes("instagram"))).toBe(false);
+  });
+
+  it("hands a slow container to processPending like an approved card", async () => {
+    const env = makeEnv();
+    const items = [{ key: KEY, channel: "C0CD6SFCFS8", ts: "1760000000.000100", queued_at: minutesAgo(20) }];
+    withQueue(items, Array(100).fill("IN_PROGRESS"));
+    await startNextAuto(env, fastPoll, NOW);
+    expect(env.STATE.data.has(`pending:${KEY}`)).toBe(true);
+    const later = withQueue(items, ["FINISHED"]);
+    await processPending(env);
+    expect(published(later)).toBe(1);
+    expect(slackUpdates(later).at(-1).text).toContain("🤖 자동 게시");
   });
 });
 

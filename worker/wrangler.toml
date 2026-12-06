@@ -13,6 +13,11 @@ IG_USER_ID = "17841433117660601"
 IG_API_VERSION = "v25.0"
 # 카드 <id>.jpg·<id>.json을 읽을 위치. slack_post.py의 raw URL과 같아야 한다.
 CARDS_BASE_URL = "https://raw.githubusercontent.com/plt8172/Semifeed/main/cards"
+# 자동 게시: slack_post.py가 쓰는 대기열을 5분 Cron이 읽어, 들어간 지 AUTO_PUBLISH_DELAY_MIN분 지난 카드를
+# 한 번에 한 장씩 게시한다. 그 전에 Slack에서 [반려]하면 올리지 않는다. 끄려면 "false"로 바꿔 푸시한다.
+AUTO_PUBLISH = "true"
+AUTO_PUBLISH_DELAY_MIN = "10"
+AUTOPOST_QUEUE_URL = "https://raw.githubusercontent.com/plt8172/Semifeed/main/state/autopost.json"
 
 # 처리 상태, 대기 중인 게시, 갱신된 Instagram 토큰을 저장한다.
 # `npx wrangler kv namespace create STATE`로 만든 id로 바꾼다.
@@ -21,6 +26,6 @@ binding = "STATE"
 id = "164e106c09294148b681949405576f61"
 
 [triggers]
-# 5분마다: Instagram 처리가 늦어 대기 중인 게시 마무리
+# 5분마다: Instagram 처리가 늦어 대기 중인 게시 마무리, 자동 게시 대기열에서 한 장 시작
 # 매일 03:00 KST(18:00 UTC): Instagram 장기 토큰 갱신
 crons = ["*/5 * * * *", "0 18 * * *"]
