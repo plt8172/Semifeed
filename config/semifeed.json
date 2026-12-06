@@ -26,6 +26,8 @@
     {"query": "electrical engineering", "category": "industry"}
   ],
   "slack_channel_id": "C0CD6SFCFS8",
+  "auto_publish": true,
+  "auto_publish_delay_minutes": 10,
   "instagram_user_id": "17841433117660601",
   "instagram_api_version": "v25.0",
   "github_repo": "plt8172/Semifeed",

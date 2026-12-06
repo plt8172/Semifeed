@@ -2,7 +2,8 @@
 //
 // fetch:     Slack [승인][반려] 버튼 콜백. 서명을 검증하고 바로 200을 돌려준 뒤
 //            (Slack은 3초 안에 응답을 요구한다) 게시는 waitUntil에서 이어서 한다.
-// scheduled: 5분마다 Instagram 처리가 늦었던 게시를 마무리하고, 매일 한 번 토큰을 갱신한다.
+// scheduled: 5분마다 Instagram 처리가 늦었던 게시를 마무리하고, 자동 게시 대기열(state/autopost.json)에서
+//            게시할 때가 된 카드를 한 장 시작한다. 매일 한 번 토큰을 갱신한다.
 
 import { InstagramClient, isRateLimit, refreshToken } from "./instagram";
 import { Block, cardBlocks, reviewActions, updateMessage, verifySlackSignature, withStatus } from "./slack";
@@ -14,6 +15,12 @@ export interface Env {
   IG_USER_ID: string;
   IG_API_VERSION: string;
   CARDS_BASE_URL: string;
+  /** "true"면 대기열의 카드를 승인 없이 게시한다. */
+  AUTO_PUBLISH?: string;
+  /** 대기열에 들어간 뒤 이만큼(분) 지나야 게시한다. 그 전에 [반려]하면 올리지 않는다. */
+  AUTO_PUBLISH_DELAY_MIN?: string;
+  /** slack_post.py가 쓰는 자동 게시 대기열의 raw URL. */
+  AUTOPOST_QUEUE_URL?: string;
   STATE: KVNamespace;
 }
 
@@ -32,6 +39,17 @@ const COOLDOWN_KEY = "ig_cooldown_until";
 // 이 시간이 지나도 끝나지 않은 작업은 실패로 본다. 컨테이너는 24시간 뒤 만료된다.
 const PENDING_GIVE_UP_MS = 12 * 60 * 60 * 1000;
 const PENDING_TTL_S = 24 * 3600;
+// 대기열에 들어간 지 이보다 오래된 카드는 자동으로 게시하지 않는다 (Worker가 멈춰 있다가 한꺼번에 올리는 일을 막는다).
+const AUTO_MAX_AGE_MS = 24 * 3600 * 1000;
+const SLACK_ID = /^[A-Z0-9]{5,20}$/;
+const SLACK_TS = /^\d{6,12}\.\d{1,8}$/;
+
+interface QueueItem {
+  key: string;
+  channel: string;
+  ts: string;
+  queued_at: string;
+}
 
 interface Pending {
   key: string;
@@ -44,9 +62,15 @@ interface Pending {
   rateLimitedAt?: number;
   channel: string;
   ts: string;
+  /** 승인한 Slack 사용자. 자동 게시는 빈 문자열. */
   user: string;
   blocks: Block[];
   createdAt: number;
+}
+
+/** 상태 줄 끝에 붙는 "누가 게시했나". */
+function byline(pending: Pick<Pending, "user">): string {
+  return pending.user ? `<@${pending.user}> 승인` : "🤖 자동 게시";
 }
 
 interface SlackAction {
@@ -86,7 +110,7 @@ export default {
     if (event.cron === REFRESH_CRON) {
       ctx.waitUntil(refreshStoredToken(env));
     } else {
-      ctx.waitUntil(processPending(env));
+      ctx.waitUntil(processPending(env).then(() => startNextAuto(env)));
     }
   },
 };
@@ -186,7 +210,7 @@ async function deferForRateLimit(env: Env, pending: Pending, error: unknown): Pr
   pending.rateLimitedAt ??= Date.now();
   await savePending(env, pending);
   if (notify) {
-    const status = `⏳ Instagram API 호출 한도에 걸렸습니다. 30분쯤 뒤 자동으로 이어서 게시하니 다시 승인하지 마세요 · <@${pending.user}> 승인`;
+    const status = `⏳ Instagram API 호출 한도에 걸렸습니다. 30분쯤 뒤 자동으로 이어서 게시하니 다시 승인하지 마세요 · ${byline(pending)}`;
     await updateMessage(env.SLACK_BOT_TOKEN, pending.channel, pending.ts, status, withStatus(pending.blocks, status));
   }
 }
@@ -210,14 +234,15 @@ async function markPublished(env: Env, instagram: InstagramClient, pending: Pend
   await env.STATE.put(`card:${pending.key}`, "published");
   await env.STATE.delete(`pending:${pending.key}`);
   const link = permalink ? `<${permalink}|Instagram에서 보기>` : mediaId ? `media ${mediaId}` : "Instagram 프로필에서 확인";
-  const status = `✅ 게시 완료 · ${link} · <@${pending.user}> 승인`;
+  const status = `✅ 게시 완료 · ${link} · ${byline(pending)}`;
   await updateMessage(env.SLACK_BOT_TOKEN, pending.channel, pending.ts, status, withStatus(pending.blocks, status));
 }
 
 async function failPublish(env: Env, target: Pick<Pending, "key" | "channel" | "ts" | "user" | "blocks" | "publishAttemptedAt">, error: unknown): Promise<void> {
   const message = error instanceof Error ? error.message : String(error);
   console.error("publish failed", target.key, message);
-  await env.STATE.delete(`card:${target.key}`);
+  // "failed"로 남겨 자동 게시가 같은 카드를 다시 시도하지 않게 한다. [승인]은 이 상태에서도 된다.
+  await env.STATE.put(`card:${target.key}`, "failed");
   await env.STATE.delete(`pending:${target.key}`);
   // 버튼을 되살려 원인을 고친 뒤 다시 승인할 수 있게 한다.
   // 발행까지 시도했다면 실제로 올라갔을 수 있으니 확인부터 하라고 알린다.
@@ -235,6 +260,65 @@ export async function processPending(env: Env, poll = CRON_POLL): Promise<void> 
     await advance(env, JSON.parse(raw) as Pending, poll);
     if (await coolingDown(env)) return;
   }
+}
+
+/**
+ * 자동 게시: 대기열에서 게시할 때가 된 카드 하나를 시작한다.
+ * 한 번에 한 장만, 진행 중인 게시가 없을 때만 시작해 Instagram 호출이 몰리지 않게 한다.
+ * 이미 처리한 카드(게시·반려·실패·진행 중)는 KV 상태로 건너뛰므로 대기열을 여러 번 읽어도 한 번만 게시된다.
+ */
+export async function startNextAuto(env: Env, poll = CRON_POLL, now = Date.now()): Promise<void> {
+  if (env.AUTO_PUBLISH !== "true" || !env.AUTOPOST_QUEUE_URL) return;
+  if (await coolingDown(env)) return;
+  if ((await env.STATE.list({ prefix: "pending:" })).keys.length > 0) return;
+
+  const delayMs = Number(env.AUTO_PUBLISH_DELAY_MIN ?? "10") * 60_000;
+  const items = await fetchQueue(env);
+  for (const item of items) {
+    const queuedAt = Date.parse(item.queued_at);
+    if (!(now - queuedAt >= delayMs && now - queuedAt <= AUTO_MAX_AGE_MS)) continue;
+    if (await env.STATE.get(`card:${item.key}`)) continue;
+    if (await env.STATE.get(`pending:${item.key}`)) continue;
+
+    await env.STATE.put(`card:${item.key}`, "publishing", { expirationTtl: PENDING_TTL_S });
+    const pending: Pending = { key: item.key, channel: item.channel, ts: item.ts, user: "", blocks: previewBlocks(env, item.key), createdAt: now };
+    await savePending(env, pending);
+    try {
+      pending.caption = (await fetchCard(env, item.key)).caption;
+      pending.blocks = previewBlocks(env, item.key, pending.caption);
+      await savePending(env, pending);
+    } catch (error) {
+      await failPublish(env, pending, error);
+      return;
+    }
+    const status = `⏳ 게시 중… · ${byline(pending)}`;
+    await updateMessage(env.SLACK_BOT_TOKEN, pending.channel, pending.ts, status, withStatus(pending.blocks, status));
+    await advance(env, pending, poll);
+    return;
+  }
+}
+
+async function fetchQueue(env: Env): Promise<QueueItem[]> {
+  const response = await fetch(env.AUTOPOST_QUEUE_URL!, { cf: { cacheTtl: 0 } });
+  if (response.status === 404) return [];
+  if (!response.ok) {
+    console.warn("autopost queue fetch failed", response.status);
+    return [];
+  }
+  const queue = (await response.json()) as { items?: QueueItem[] };
+  // 형식이 맞지 않는 항목은 버린다. 오래 기다린 것부터 게시한다.
+  return (queue.items ?? [])
+    .filter((i) => KEY_PATTERN.test(i.key) && SLACK_ID.test(i.channel) && SLACK_TS.test(i.ts) && !Number.isNaN(Date.parse(i.queued_at)))
+    .sort((a, b) => Date.parse(a.queued_at) - Date.parse(b.queued_at));
+}
+
+/** slack_post.py가 보낸 메시지와 같은 모양(이미지·캡션·원문 줄 제외). 상태 줄을 바꿀 때 바탕으로 쓴다. */
+function previewBlocks(env: Env, key: string, caption?: string): Block[] {
+  const image: Block = { type: "image", image_url: `${env.CARDS_BASE_URL}/${key}.jpg`, alt_text: caption?.split("\n")[0].slice(0, 200) || key };
+  const context: Block = { type: "context", elements: [{ type: "mrkdwn", text: `카드 \`${key}\`` }] };
+  if (!caption) return [image, context];
+  const preview = caption.length > 2800 ? caption.slice(0, 2799) + "…" : caption;
+  return [image, { type: "section", text: { type: "mrkdwn", text: `*캡션 미리보기*\n${preview}` } }, context];
 }
 
 /** Cron이 갱신한 토큰이 KV에 있으면 그것을, 없으면 처음 등록한 Secret을 쓴다. */
