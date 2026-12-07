@@ -1,0 +1,35 @@
+{
+  "id": "0590c63b99",
+  "link": "https://www.trendforce.com/presscenter/news/20261207-13341.html",
+  "source": "TrendForce",
+  "category": "메모리",
+  "published_at": "2026-12-07T16:28+09:00",
+  "headline": "AI 바람에 서버용 저장장치 매출, 석 달 새 48% 급증",
+  "bullets": [
+    "3분기 기업용 SSD 상위 5개 업체 매출 556.9억달러, 전 분기보다 48.2%↑",
+    "북미 AI 에이전트 수요와 중국 재고 확보, 계약 가격 약 20% 상승 영향",
+    "4분기엔 중국 수요가 크게 줄어 매출 증가세가 둔화될 전망"
+  ],
+  "caption": "AI 바람에 서버용 저장장치 매출, 석 달 새 48% 급증\n\n대만 시장조사업체 트렌드포스에 따르면 올해 3분기 세계 상위 5개 기업용 SSD 업체의 매출 합계가 556억9000만달러로 직전 분기보다 48.2% 늘었습니다. 기업용 SSD는 데이터센터 서버에 들어가는 대용량 저장장치로, 낸드플래시라는 저장용 메모리 칩으로 만듭니다. 북미에서 AI 에이전트 서비스가 커지며 수요가 늘었고, 중국 시장의 적극적인 재고 확보와 20% 가까운 계약 가격 상승이 겹쳤습니다. 업체별로는 삼성전자가 매출 192억1000만달러, 점유율 약 32%로 1위를 지켰고, 미국 자회사 솔리다임을 포함한 SK하이닉스 그룹이 134억7000만달러로 2위였습니다. 마이크론은 66.1%로 가장 높은 성장률을 보였습니다. 다만 4분기에는 중국의 GPU 공급 부족과 미국 규제 강화로 중국 수요가 크게 줄어 성장세가 둔해질 것으로 트렌드포스는 내다봤습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261207-13341.html\n\n#반도체 #semiconductor #메모리 #SSD #기업용SSD #낸드 #삼성전자 #SK하이닉스",
+  "photo_queries": [
+    "solid state drive",
+    "storage server drives",
+    "hard drive array"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2546330",
+    "query": "storage server drives",
+    "file": "0590c63b99.photo.jpg",
+    "download_url": "https://pixabay.com/get/g457fb36a4fe81016395186773acfff9905ebdb40c785377f57592b3effead6759b83454eebd66634e3ec2100c0427dd0988bce9b57fd754d9be6d96ec19a62b5_1280.jpg",
+    "page_url": "https://pixabay.com/photos/server-network-computer-2546330/",
+    "photographer": "frabre",
+    "photographer_url": "https://pixabay.com/users/frabre-18391/",
+    "alt": "server, network, computer, computer science, it, data, digital, red, server, server, server, server, server",
+    "width": 5312,
+    "height": 2988,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: frabre / Pixabay"
+  }
+}

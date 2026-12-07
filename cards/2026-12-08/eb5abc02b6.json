@@ -1,0 +1,35 @@
+{
+  "id": "eb5abc02b6",
+  "link": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+  "source": "EE Times",
+  "category": "기업·실적",
+  "published_at": "2026-12-07T17:52+09:00",
+  "headline": "SK하이닉스, 美 뉴욕 450억달러 메모리 공장 계획 보류",
+  "bullets": [
+    "SK하이닉스, 미국 뉴욕에 낸드 공장 지으려던 계획 보류",
+    "450억달러 규모 메모리 공장 프로젝트가 취소된 것으로 전해져",
+    "메모리 시장 흐름과 지정학적 요인이 결정에 크게 작용한 것으로 분석"
+  ],
+  "caption": "SK하이닉스, 美 뉴욕 450억달러 메모리 공장 계획 보류\n\nSK하이닉스가 미국 뉴욕에 낸드플래시 공장을 지으려던 계획을 보류했다고 미국 전자산업 매체 EE타임스가 전했습니다. 낸드플래시는 스마트폰과 서버의 SSD처럼 전원이 꺼져도 데이터를 보관하는 저장장치용 메모리입니다. 보도에 따르면 이 사업은 450억달러 규모의 메모리 공장 프로젝트였으며 취소된 것으로 전해졌습니다. EE타임스는 메모리 시장의 흐름과 지정학적 요인이 이번 결정에 큰 역할을 한 것으로 분석했습니다. 다만 구체적으로 어떤 시장 변화와 어떤 지정학적 문제가 영향을 줬는지는 자세히 밝혀지지 않았습니다. 대규모 반도체 공장은 짓는 데 수년이 걸리는 만큼, 이번 결정은 미국 내 메모리 생산 확대 흐름과 한국 기업의 해외 투자 전략에 영향을 줄 수 있는 소식입니다.\n\n출처: EE Times\nhttps://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/\n\n#반도체 #semiconductor #SK하이닉스 #낸드 #메모리 #반도체공장 #미국투자",
+  "photo_queries": [
+    "nand flash memory chip",
+    "factory construction crane",
+    "industrial plant exterior"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2418349",
+    "query": "nand flash memory chip",
+    "file": "eb5abc02b6.photo.jpg",
+    "download_url": "https://pixabay.com/get/gf1f66a264fea57e74c6a134ceb436af49e5da65c09e79c90ff4f29ee1bf835b9150eefe88beba0d2be9a24242b2f6ee6fab9aef75ba22d2d619195ab7c4f0793_1280.jpg",
+    "page_url": "https://pixabay.com/photos/sd-card-storage-electronics-2418349/",
+    "photographer": "LPArt",
+    "photographer_url": "https://pixabay.com/users/LPArt-5664606/",
+    "alt": "sd card, storage, electronics, computer, storage medium, data, digital, technology, pc, mobility, chip, riser board, memory card, music, floor, data store, transport, to back up, backup, big data, connection, sd card, sd card, sd card, sd card, sd card, memory card, memory card, big data",
+    "width": 5119,
+    "height": 3413,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: LPArt / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "844e220e13",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-08T06:00+09:00",
+  "headline": "서버 못 구한 도큐사인, 300TB 데이터 클라우드로 옮겼다",
+  "bullets": [
+    "전자계약 업체 도큐사인, 300TB 데이터를 MS 애저 클라우드로 이전",
+    "서버 장비 구매에 수개월이 걸리고 공급 일정도 예측하기 어려워져",
+    "AI 데이터센터 확대로 서버·메모리 등 하드웨어 구하기 어려워진 영향"
+  ],
+  "caption": "서버 못 구한 도큐사인, 300TB 데이터 클라우드로 옮겼다\n\n전자계약 서비스 기업 도큐사인이 자체 서버에 두던 300TB(테라바이트) 규모의 데이터를 마이크로소프트의 클라우드 서비스 애저로 옮겼습니다. 이용자가 늘면서 데이터를 여러 서버에 나눠 담는 방식으로 바꾸려 했는데, 그러려면 서버를 계속 새로 사야 했습니다. 문제는 새 서버 장비를 받는 데 수개월이 걸렸고, 최근 몇 년간 공급망 상황 때문에 그 기간이 더 길고 예측하기 어려워졌다는 점입니다. 필요한 용량을 1년 전에 미리 정해 주문해야 할 정도였습니다. 반면 클라우드에서는 필요할 때 바로 서버 자원을 늘릴 수 있습니다. 기사는 AI 데이터센터 구축이 이어지면서 하드웨어 값이 크게 올랐고, 메모리 가격은 12개월 만에 500% 뛰었다고 전했습니다. AI 붐이 일반 기업의 IT 운영 방식까지 바꾸고 있다는 사례입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise\n\n#반도체 #semiconductor #서버 #클라우드 #데이터센터 #공급망 #메모리 #하드웨어부족",
+  "photo_queries": [
+    "server hardware rack",
+    "network cables patch panel",
+    "cloud storage servers"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1235959",
+    "query": "server hardware rack",
+    "file": "844e220e13.photo.jpg",
+    "download_url": "https://pixabay.com/get/g489739ac37e82b330e03a8f8741956d36213a042ded0155f0e53b668c4f474964a2092800e24405a3a9cce7f52746385b3297862268995ad2fae762f4d8b618a_1280.jpg",
+    "page_url": "https://pixabay.com/photos/server-cloud-development-business-1235959/",
+    "photographer": "ColossusCloud",
+    "photographer_url": "https://pixabay.com/users/ColossusCloud-2086276/",
+    "alt": "server, cloud, development, business, network, connection, technology, internet, web, database, analysis, application, colors, design, management, designer, developer, gray business, gray technology, gray clouds, gray network, gray internet, gray design, gray company, gray web, gray color, gray server, gray management, server, server, server, server, server, database, database",
+    "width": 1980,
+    "height": 1320,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: ColossusCloud / Pixabay"
+  }
+}

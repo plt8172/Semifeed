@@ -1,0 +1,35 @@
+{
+  "id": "4b3a668931",
+  "link": "https://www.etnews.com/20261207000270",
+  "source": "전자신문",
+  "category": "장비·소재",
+  "published_at": "2026-12-07T17:00+09:00",
+  "headline": "삼성전자, 18나노 간격 칩 배선 한 번에 새기는 데 성공",
+  "bullets": [
+    "삼성전자·아이멕·ASML·램리서치, 하이NA EUV로 18나노 간격 배선 구현",
+    "여러 번 나눠 찍지 않고 한 번의 노광으로 배선을 만드는 데 성공",
+    "15일 美 IEDM 학회에서 루테늄 배선 전기적 검증 결과 논문 발표"
+  ],
+  "caption": "삼성전자, 18나노 간격 칩 배선 한 번에 새기는 데 성공\n\n삼성전자가 벨기에 반도체연구소 아이멕(imec), 네덜란드 장비회사 ASML, 미국 장비회사 램리서치와 함께 칩 속 전선 역할을 하는 배선을 18나노미터(㎚) 간격으로 한 번에 새기는 데 성공했습니다. 이때 쓴 장비는 차세대 노광장비인 '하이NA 극자외선(EUV)'입니다. 노광은 빛으로 웨이퍼 위에 회로 무늬를 찍어 내는 공정이고, EUV는 파장이 아주 짧은 빛을 써서 더 가는 선을 그릴 수 있는 장비입니다. 회로 간격이 좁아질수록 한 번에 찍기 어려워 여러 번 나눠 찍어야 하는데, 이번에는 한 번의 노광(단일 패터닝)으로 구현했다는 점이 핵심입니다. 연구진은 루테늄이라는 금속을 직접 식각해 만든 배선이 전기적으로 제대로 작동하는지도 검증했습니다. 이 결과는 15일(현지시간) 미국 샌프란시스코에서 열리는 반도체 학회 IEDM에서 논문으로 발표됩니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261207000270\n\n#반도체 #semiconductor #삼성전자 #EUV #하이NA #노광장비 #미세공정 #반도체장비",
+  "photo_queries": [
+    "cleanroom semiconductor fab",
+    "lithography laser light",
+    "silicon wafer chips"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7445783",
+    "query": "cleanroom semiconductor fab",
+    "file": "4b3a668931.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd7a4a2c52a0e8ebedee464ce4093d46f58e73cbce288c27f0ee893b6ff4abb4ca7f6ef3737edad6ac63177da1f609e67bce420a1c44f6e67f55b090fbcbbf7aa_1280.jpg",
+    "page_url": "https://pixabay.com/photos/blue-interior-window-lighting-7445783/",
+    "photographer": "BrianPenny",
+    "photographer_url": "https://pixabay.com/users/BrianPenny-29844978/",
+    "alt": "blue, interior, window, lighting, office, engineering office, futuristic, office, office, office, office, office",
+    "width": 9216,
+    "height": 6144,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: BrianPenny / Pixabay"
+  }
+}

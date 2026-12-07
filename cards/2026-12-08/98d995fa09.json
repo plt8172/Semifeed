@@ -1,0 +1,35 @@
+{
+  "id": "98d995fa09",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+  "source": "Tom's Hardware",
+  "category": "AI·설계",
+  "published_at": "2026-12-08T00:00+09:00",
+  "headline": "中 AI업체 \"화웨이 칩으로 엔비디아급 속도 냈다\"",
+  "bullets": [
+    "中 미니맥스, 화웨이 어센드 950DT에서 칩당 초당 1589토큰 처리 주장",
+    "엔비디아 GB300 쓰는 경쟁 모델과 비슷한 수준이라는 설명, 검증은 안 돼",
+    "메모리 일부를 SSD로 옮겨 HBM 용량 부족을 피하는 방식 사용"
+  ],
+  "caption": "中 AI업체 \"화웨이 칩으로 엔비디아급 속도 냈다\"\n\n중국 AI 기업 미니맥스가 새 AI 모델 M4를 화웨이의 AI 칩 '어센드 950DT'에서 돌려 칩 하나당 초당 1589개의 토큰(AI가 글을 만드는 단위)을 처리했다고 밝혔습니다. 미니맥스는 엔비디아의 최신 칩 GB300에서 돌아가는 경쟁 모델과 맞먹는 수준이라고 주장했습니다. 어센드 950DT는 GB300보다 고대역폭메모리(HBM) 용량과 속도가 절반이고, 4비트 연산 성능은 약 13%에 불과합니다. HBM은 AI 칩 옆에 붙어 데이터를 빠르게 주고받는 고성능 메모리입니다. 미니맥스는 AI가 대화 내용을 기억해 두는 데이터를 4분의 1로 줄이고 대부분을 SSD로 옮겨 이 한계를 피했다고 설명했습니다. 엔비디아 최신 칩을 중국에 팔 수 없는 상황에서 나온 주장이지만, 아직 독립적으로 확인되지 않았고 모델 공개 이후에야 검증이 가능합니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits\n\n#반도체 #semiconductor #AI칩 #화웨이 #엔비디아 #HBM #수출통제 #AI반도체",
+  "photo_queries": [
+    "gpu graphics card closeup",
+    "computer processor socket",
+    "server motherboard heatsink"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "219808",
+    "query": "computer processor socket",
+    "file": "98d995fa09.photo.jpg",
+    "download_url": "https://pixabay.com/get/g47e5bddbc860c3a8a9d5dd19c2293dd69915795ec84663f01077dad1c65f60664e508aa8f099929922386f7ad16a7bd0f3d38324e7bbf1aff04c45559ff8771e_1280.jpg",
+    "page_url": "https://pixabay.com/photos/green-board-business-chip-circuit-219808/",
+    "photographer": "PublicDomainPictures",
+    "photographer_url": "https://pixabay.com/users/PublicDomainPictures-14/",
+    "alt": "green, board, business, chip, circuit, close-up, communication, component, computer, connect, connection, design, device, digital, electricity, electronic, engineering, future, futuristic, geometric, hardware, industry, information, chip, chip, chip, chip, chip, hardware",
+    "width": 1920,
+    "height": 1275,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: PublicDomainPictures / Pixabay"
+  }
+}
