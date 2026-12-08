@@ -1,0 +1,35 @@
+{
+  "id": "b828755df6",
+  "link": "https://www.etnews.com/20261208000344",
+  "source": "전자신문",
+  "category": "파운드리",
+  "published_at": "2026-12-08T16:30+09:00",
+  "headline": "국가 첫 '상생 칩 공장', 1년째 운영사도 못 정해",
+  "bullets": [
+    "팹리스 숙원 '국가 1호 상생 파운드리' 사업 1년째 제자리걸음",
+    "공장 짓고 운영할 주도기업 선정 놓고 정부·기업 협의만 반복",
+    "선정 뒤에도 예타·법인 설립·부지 확보·착공까지 갈 길 멀어"
+  ],
+  "caption": "국가 첫 '상생 칩 공장', 1년째 운영사도 못 정해\n\n국내 반도체 설계 전문 기업(팹리스)들이 오래 요구해 온 '국가 1호 상생 파운드리' 사업이 1년째 진전을 보지 못하고 있다고 전자신문이 보도했습니다. 파운드리는 다른 회사가 설계한 칩을 대신 만들어 주는 위탁생산 공장으로, 직접 공장이 없는 팹리스에게는 꼭 필요한 존재입니다. 보도에 따르면 정부는 이 공장을 실제로 짓고 운영할 주도기업을 정하기 위해 기업들과 협의를 거듭하고 있지만 아직 결론을 내지 못했습니다. 주도기업 선정은 사업의 첫 단계이자 가장 중요한 단계여서, 이것이 늦어지면 이후 절차도 모두 멈춥니다. 주도기업을 정한 뒤에도 예비타당성조사, 법인 설립, 부지 확보, 착공이 차례로 남아 있습니다. 국내 팹리스의 생산 기반을 넓히려던 정책이 출발선에서 지연되고 있다는 의미입니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261208000344\n\n#반도체 #semiconductor #파운드리 #팹리스 #반도체정책 #상생파운드리",
+  "photo_queries": [
+    "chip design layout screen",
+    "semiconductor factory building",
+    "construction site crane"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1895879",
+    "query": "construction site crane",
+    "file": "b828755df6.photo.jpg",
+    "download_url": "https://pixabay.com/get/g6066f859285332dcf74c2dc4cf38f077ad302e31e11ddafe8f71e8ef26b5980635fa205cfdb033fd6103efb94ed564bffb1626c14becfd9ed75c79059d0582b6_1280.jpg",
+    "page_url": "https://pixabay.com/photos/building-construction-site-1895879/",
+    "photographer": "652234",
+    "photographer_url": "https://pixabay.com/users/652234-652234/",
+    "alt": "building, construction site, evening atmosphere, night shot, to build, construction work, housebuilding, skyscraper, crane, machine, construction crane, heaven, sunset, nature, eve, framework, clouds, evening sun, dusk, mood, evening sky, silhouette, afterglow, evening twilight",
+    "width": 4500,
+    "height": 3072,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 652234 / Pixabay"
+  }
+}

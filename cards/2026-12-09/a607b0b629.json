@@ -1,0 +1,35 @@
+{
+  "id": "a607b0b629",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
+  "source": "Tom's Hardware",
+  "category": "전자·부품",
+  "published_at": "2026-12-08T22:57+09:00",
+  "headline": "AI 칩 쟁탈전에 내년 새 차 한 대당 300달러 더 든다",
+  "bullets": [
+    "AI 데이터센터가 칩 쓸어가며 내년 신차 비용 평균 300달러 증가 전망",
+    "포드·혼다 수억달러 들여 부품 확보, 스바루는 공장 가동 멈추기도",
+    "GM·포드는 마이크론과 직접 구매 계약, 칩 덜 쓰는 설계도 추진"
+  ],
+  "caption": "AI 칩 쟁탈전에 내년 새 차 한 대당 300달러 더 든다\n\nAI 데이터센터가 전 세계 반도체를 대량으로 빨아들이면서 자동차 업계까지 부품 확보에 비상이 걸렸습니다. 미국 월스트리트저널 보도를 인용한 톰스하드웨어에 따르면, 칩 확보 경쟁 탓에 내년 새 차 한 대를 만드는 데 평균 300달러가 더 들 것으로 보입니다. 데이터센터 업체들이 시장가의 최대 10배를 내고 칩을 사들이는 사이 포드와 혼다는 올해 수억달러를 들여 부품을 확보했고, 스바루는 칩이 모자라 미국 인디애나 공장 가동을 사흘간 멈췄습니다. 요즘 차는 자율주행과 인포테인먼트 기능에 반도체와 D램(컴퓨터·기기의 작업용 메모리)을 많이 쓰기 때문에 영향이 큽니다. GM과 포드는 메모리 업체 마이크론과 직접 구매 계약을 맺었고, 일부 업체는 여러 개의 소형 컴퓨터 대신 소수의 중앙 시스템으로 차를 다시 설계하고 있습니다. 코로나 초기 차량용 반도체 대란을 떠올리게 하는 흐름입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram\n\n#반도체 #semiconductor #자동차반도체 #D램 #AI데이터센터 #공급망 #신차",
+  "photo_queries": [
+    "car electronics control unit",
+    "automotive assembly line robots",
+    "car dashboard screen"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1249610",
+    "query": "car electronics control unit",
+    "file": "a607b0b629.photo.jpg",
+    "download_url": "https://pixabay.com/get/g48a2ed51b34cc7db94f7f513e456e94d255ad33d235d2d5fbf719f852b0b31f7053efca9f79d8de4646e75ab59b1ea403e8d97050829d9be6d9da71e1de0533d_1280.jpg",
+    "page_url": "https://pixabay.com/photos/speedometer-dashboard-car-speed-1249610/",
+    "photographer": "qimono",
+    "photographer_url": "https://pixabay.com/users/qimono-1962238/",
+    "alt": "speedometer, dashboard, car wallpapers, car, speed, vehicle, drive, auto, automobile, design, closeup",
+    "width": 4912,
+    "height": 3264,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: qimono / Pixabay"
+  }
+}

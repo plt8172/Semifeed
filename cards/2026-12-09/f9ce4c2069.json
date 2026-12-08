@@ -1,0 +1,35 @@
+{
+  "id": "f9ce4c2069",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-09T06:00+09:00",
+  "headline": "엔비디아 AI 서버 74대, 수출 통제 뚫고 中으로 밀수",
+  "bullets": [
+    "대만 검찰, 엔비디아 B300 서버 130대 중국 밀수 혐의로 9명 기소",
+    "64대는 일본 경유, 일본 세관이 서류 문제로 56대를 붙잡아",
+    "최소 74대는 중국 기업에 넘어가, 수출 통제 관리 허점 드러나"
+  ],
+  "caption": "엔비디아 AI 서버 74대, 수출 통제 뚫고 中으로 밀수\n\n대만 검찰이 엔비디아의 최신 AI 서버인 B300 130대를 중국으로 몰래 보내려 한 혐의로 9명을 기소했습니다. 미국은 고성능 AI 칩이 중국 군사·기술 경쟁력을 키울 수 있다며 수출을 통제하고 있어, 이런 서버는 허가 없이 중국에 보낼 수 없습니다. 기소 내용에 따르면 대만 무역회사가 자신이 최종 사용자인 것처럼 꾸며 슈퍼마이크로 유통사를 통해 서버를 주문했고, 이 가운데 최소 64대는 일본을 거쳐 홍콩과 중국으로 보내졌습니다. 일본 세관이 수출 허가 서류를 요구하면서 56대는 붙잡혔지만, 다른 경로를 포함해 최소 74대는 중국 기업에 넘어간 것으로 전해졌습니다. 보도에서는 엔비디아·슈퍼마이크로 대만 직원이 주문 처리와 현장 점검 대응을 도왔다는 의혹도 나왔습니다. 칩 기업의 유통 관리와 수출 통제 실효성에 대한 의문이 커지는 소식입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues\n\n#반도체 #semiconductor #엔비디아 #AI칩 #수출통제 #미중갈등 #AI서버",
+  "photo_queries": [
+    "gpu server chassis",
+    "shipping container port",
+    "air cargo warehouse"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "6670684",
+    "query": "shipping container port",
+    "file": "f9ce4c2069.photo.jpg",
+    "download_url": "https://pixabay.com/get/gc54309182b285d59bb78082ba4b356ebe301b6829cfdb72d1c899752ee1985061b1ffd4b9f6324b5277c5a2de350f2ebbe1ccb63ddbbb1568cdf73804f551c23_1280.jpg",
+    "page_url": "https://pixabay.com/photos/port-ship-water-sea-crane-freight-6670684/",
+    "photographer": "smartschwarz",
+    "photographer_url": "https://pixabay.com/users/smartschwarz-17278601/",
+    "alt": "port, ship, water, nature, sea, crane, freight, export, import, charge, logistics, container",
+    "width": 6020,
+    "height": 4024,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: smartschwarz / Pixabay"
+  }
+}

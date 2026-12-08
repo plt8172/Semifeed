@@ -1,0 +1,35 @@
+{
+  "id": "85357b4d7b",
+  "link": "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+  "source": "TrendForce",
+  "category": "AI·설계",
+  "published_at": "2026-12-08T16:17+09:00",
+  "headline": "내년 AI 칩 10개 중 6개 이상, 액체로 식힌다",
+  "bullets": [
+    "트렌드포스, 2027년 AI 칩 액체 냉각 비중 60% 넘을 것으로 전망",
+    "구글·AWS 등 자체 칩 확대로 GPU와 맞춤형 칩 경쟁 치열해져",
+    "랙당 전력 100kW 넘어, 데이터센터용 배터리 출하 114% 증가 예상"
+  ],
+  "caption": "내년 AI 칩 10개 중 6개 이상, 액체로 식힌다\n\n시장조사업체 트렌드포스가 2027년 기술 산업을 바꿀 10대 흐름을 발표했습니다. 가장 눈에 띄는 것은 냉각 방식의 변화로, AI 칩의 60% 이상이 공기 대신 냉각액으로 열을 식히는 액체 냉각을 쓰게 될 것으로 내다봤습니다. AI 칩은 성능이 오를수록 전력을 많이 쓰고 열도 많이 나기 때문에, 서버 한 랙(여러 서버를 쌓는 선반)이 쓰는 전력이 100kW를 넘어서고 있습니다. 트렌드포스는 또 구글과 AWS 같은 클라우드 기업이 특정 작업에 맞춘 자체 칩(ASIC)을 늘리면서 범용 AI 칩인 GPU와의 경쟁이 더 치열해질 것으로 봤습니다. 미국의 전력망 연결 지연 속에 AI 데이터센터용 에너지저장 배터리 출하가 약 61GWh로 114% 늘어날 것으로 예상했습니다. 반도체뿐 아니라 냉각·전력 설비 산업까지 AI가 판을 바꾸고 있다는 의미입니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261208-13345.html\n\n#반도체 #semiconductor #AI칩 #액체냉각 #데이터센터 #ASIC #트렌드포스",
+  "photo_queries": [
+    "liquid cooling pipes",
+    "copper heat sink closeup",
+    "industrial cooling tower"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "6903836",
+    "query": "liquid cooling pipes",
+    "file": "85357b4d7b.photo.jpg",
+    "download_url": "https://pixabay.com/get/g33f18ea4c93b339f6ff142627d3ec2a4cc7d6dbf40b7778b18b908558a31f987e1195c2a63b361f39b7f00c0a13269a09f5839a7e271192df599958c3a9b3321_1280.jpg",
+    "page_url": "https://pixabay.com/photos/gaming-computer-gaming-pc-6903836/",
+    "photographer": "Timrael",
+    "photographer_url": "https://pixabay.com/users/Timrael-12759911/",
+    "alt": "gaming computer, gaming pc, gaming set up, cyber sport, esports, gaming pc, gaming pc, gaming pc, gaming pc, gaming pc, esports, esports",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Timrael / Pixabay"
+  }
+}
