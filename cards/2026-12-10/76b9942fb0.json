@@ -1,0 +1,35 @@
+{
+  "id": "76b9942fb0",
+  "link": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+  "source": "EE Times",
+  "category": "AI·설계",
+  "published_at": "2026-12-09T04:00+09:00",
+  "headline": "빛으로 AI 계산하는 칩 회사, 6500만달러 투자 받아",
+  "bullets": [
+    "옵티코어, 세레스로 이름 바꾸고 6500만달러 투자 유치",
+    "광검출기로 행렬 곱셈, 기존 광 연산 방식보다 소자 작아",
+    "데이터센터 AI 추론용, 목표 제품은 30~50W로 동작"
+  ],
+  "caption": "빛으로 AI 계산하는 칩 회사, 6500만달러 투자 받아\n\n빛으로 AI 연산을 하는 칩을 개발하는 스타트업 옵티코어가 회사 이름을 세레스로 바꾸고 6500만달러의 투자를 받았습니다. 광 컴퓨팅은 전기 신호 대신 레이저 빛에 데이터를 실어 계산하는 기술로, 전력을 덜 쓰고 빠르게 계산할 수 있어 AI 칩의 대안으로 연구되고 있습니다. 세레스는 카메라 이미지 센서에도 쓰이는 광검출기(빛을 전기 신호로 바꾸는 소자)로 AI의 핵심 계산인 행렬 곱셈을 하는데, 회사는 계산 단위가 10~20마이크로미터로 기존 광 연산 방식보다 훨씬 작아 칩 하나에 더 많이 넣을 수 있다고 설명합니다. 256×256 크기 시험 칩을 만들어 학회에서 공개했고, 목표 제품은 30~50W로 동작하도록 설계하고 있습니다. 투자금은 제품화와 칩 생산, 인력 채용에 쓸 계획입니다. 성능 수치는 모두 회사 측 주장이며, 실제 데이터센터에 쓰이려면 랙 단위 시스템 개발이 더 필요합니다.\n\n출처: EE Times\nhttps://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/\n\n#반도체 #semiconductor #AI칩 #광컴퓨팅 #포토닉스 #스타트업 #데이터센터",
+  "photo_queries": [
+    "laser light beam lab",
+    "optical fiber light",
+    "photonics laboratory"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2749588",
+    "query": "optical fiber light",
+    "file": "76b9942fb0.photo.jpg",
+    "download_url": "https://pixabay.com/get/g0a915f603de17fd16a76201f22066a3a47391114a5a7f6e378a0f4ff655f8e463d0ec01294bd888c643448d48269d36627293ae9324da06edb5f358bc136d8c8_1280.jpg",
+    "page_url": "https://pixabay.com/photos/fiber-optic-cable-blue-network-2749588/",
+    "photographer": "chaitawat",
+    "photographer_url": "https://pixabay.com/users/chaitawat-6442268/",
+    "alt": "fiber optic, cable, blue, network, technology, communication, speed, fiber, data, internet, connection, digital, computer, ethernet, telecommunication, light, web, equipment, transfer, modern, tech, blue computer, blue technology, blue laptop, blue light, blue data, blue network, blue community, blue internet, blue digital, blue communication, blue tech, blue web, blue lights, fiber optic, fiber optic, network, fiber, data, telecommunication, telecommunication, tech, tech, tech, tech, tech",
+    "width": 1920,
+    "height": 1280,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: chaitawat / Pixabay"
+  }
+}

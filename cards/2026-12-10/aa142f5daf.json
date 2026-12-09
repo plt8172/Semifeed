@@ -1,0 +1,35 @@
+{
+  "id": "aa142f5daf",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66610",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-09T23:40+09:00",
+  "headline": "반도체 장비 석 달 매출 488억달러, 1년 새 45% 껑충",
+  "bullets": [
+    "SEMI, 3분기 세계 반도체 장비 매출 488억4000만달러 집계",
+    "전분기보다 21% 늘며 3개 분기 연속 사상 최고치 경신",
+    "중국 169억5000만달러로 1위, 한국은 1년 새 96% 성장"
+  ],
+  "caption": "반도체 장비 석 달 매출 488억달러, 1년 새 45% 껑충\n\n국제반도체장비재료협회(SEMI)가 올해 3분기 전 세계 반도체 장비 매출이 488억4000만달러로 3개 분기 연속 사상 최고치를 세웠다고 발표했습니다. 반도체 장비는 웨이퍼(반도체를 만드는 원판) 위에 회로를 새기고 쌓는 기계로, 장비 매출이 늘었다는 것은 칩 회사들이 공장을 넓히는 데 돈을 쓰고 있다는 뜻입니다. SEMI는 AI와 고성능 컴퓨팅용 칩의 구조가 복잡해지면서 같은 양을 만들어도 더 많은 장비가 필요해졌고, 제조사들의 투자 확대가 성장을 이끌었다고 설명했습니다. 지역별로는 중국이 169억5000만달러로 가장 많이 샀고 대만, 한국이 뒤를 이었습니다. 한국은 1년 전보다 96%, 유럽은 153%, 북미는 122% 늘었고, 전분기보다 줄어든 곳은 일본뿐이었습니다. AI 칩 수요가 장비 회사들의 실적으로까지 이어지고 있다는 의미입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66610\n\n#반도체 #semiconductor #반도체장비 #SEMI #AI반도체 #설비투자 #팹",
+  "photo_queries": [
+    "semiconductor manufacturing equipment",
+    "silicon wafer semiconductor",
+    "cleanroom engineer equipment"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "564771",
+    "query": "silicon wafer semiconductor",
+    "file": "aa142f5daf.photo.jpg",
+    "download_url": "https://pixabay.com/get/geaf01446ff4537e93f9b726d5f748834dcdb9c9e992c8cae3b4313c704aa5a8fb8cc756e01535711f714645dab03c07bf01b44e0a7c3b54f8239e43fa5c366f7_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cpu-processor-macro-pen-pin-564771/",
+    "photographer": "blickpixel",
+    "photographer_url": "https://pixabay.com/users/blickpixel-52945/",
+    "alt": "cpu, processor, macro, pen, pin, computer, electronics, data processing, chip, circuit board, circuits, pc, control center, connections, electrical engineering, component, technology, trace, data, electric, components, software, close up, slot, cpu, cpu, cpu, cpu, cpu, processor, processor, chip",
+    "width": 3825,
+    "height": 2550,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: blickpixel / Pixabay"
+  }
+}

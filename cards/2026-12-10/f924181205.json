@@ -1,0 +1,35 @@
+{
+  "id": "f924181205",
+  "link": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-10T07:00+09:00",
+  "headline": "美 새 수출 통제 추진에 ASML \"의도치 않은 결과\" 경고",
+  "bullets": [
+    "美 의회 MATCH 법안, 중국 내 반도체 장비 통제 강화 추진",
+    "ASML, 중국에 깔린 자사 장비 관리권 잃을까 우려 표명",
+    "네덜란드 정부도 DUV 장비·유지보수 금지안 저지 의지"
+  ],
+  "caption": "美 새 수출 통제 추진에 ASML \"의도치 않은 결과\" 경고\n\n미국 의회에서 추진 중인 MATCH 법안에 대해 네덜란드 반도체 장비 회사 ASML이 \"의도치 않은 결과\"를 낳을 수 있다고 경고했습니다. ASML은 반도체 회로를 웨이퍼에 빛으로 새기는 노광 장비를 만드는 회사로, 이 분야에서 세계적으로 대체하기 어려운 기업입니다. 이 법안은 중국에 대한 반도체 장비 수출 통제를 더 조이는 내용으로, 보도에 따르면 비교적 구형 노광 장비인 DUV와 이미 설치된 장비의 유지보수까지 금지 대상으로 거론되고 있습니다. ASML은 이 경우 중국에 이미 깔린 자사 장비를 관리할 수 없게 될 것을 걱정하고 있으며, 네덜란드 관계자들도 이 금지안을 막기 위해 할 수 있는 일을 다 하겠다는 입장을 보였습니다. 법안은 아직 통과되지 않았습니다. 미국이 동맹국 장비 회사의 중국 사업에까지 직접 손을 뻗으려 하면서 미중 반도체 갈등이 유럽으로 번지고 있다는 의미입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china\n\n#반도체 #semiconductor #ASML #수출통제 #노광장비 #DUV #미중갈등",
+  "photo_queries": [
+    "lithography machine optics",
+    "semiconductor fab interior",
+    "cargo ship containers"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2377718",
+    "query": "semiconductor fab interior",
+    "file": "f924181205.photo.jpg",
+    "download_url": "https://pixabay.com/get/g8a574922cc70b9b2557ac8bde477dcbd9832d089108a3ec02ba04d197fcbe165ae53293240db15132ba8f501f9f8537c6bdf7fcfcae93ef8927e45a9fc855e0a_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cyber-security-network-internet-2377718/",
+    "photographer": "axonite",
+    "photographer_url": "https://pixabay.com/users/axonite-5531574/",
+    "alt": "cyber, security, network, internet, hack, keyboard, green, circuit, close-up, look, macro, system, hardware, computer, electronics, computers, board, pcb, printed, chip, inside, pc, mac, motherboard, circuit, hardware, hardware, pcb, pcb, pcb, pcb, pcb, chip, chip, chip, chip, motherboard, motherboard, motherboard",
+    "width": 3898,
+    "height": 2613,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: axonite / Pixabay"
+  }
+}
