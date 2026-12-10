@@ -1,0 +1,35 @@
+{
+  "id": "64b29c36e5",
+  "link": "https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726",
+  "source": "The Register",
+  "category": "메모리",
+  "published_at": "2026-12-10T22:37+09:00",
+  "headline": "韓스타트업, 서버끼리 비싼 메모리 나눠 쓰는 장비 낸다",
+  "bullets": [
+    "파네시아, 美 원스톱시스템즈와 CXL 스위치 장비 상용화 나서",
+    "데이터센터 여러 서버가 메모리를 한데 모아 나눠 쓰는 구조",
+    "D램 덜 사거나 옛 DDR4 재활용 가능…비싼 메모리 부담 줄일 대안"
+  ],
+  "caption": "韓스타트업, 서버끼리 비싼 메모리 나눠 쓰는 장비 낸다\n\n한국 스타트업 파네시아가 미국 원스톱시스템즈(OSS)와 손잡고 데이터센터의 메모리를 여러 서버가 함께 쓰게 해 주는 스위치 장비를 시장에 내놓기로 했습니다. 핵심은 CXL이라는 연결 기술로, 프로세서가 PCIe(그래픽카드·SSD를 꽂는 고속 통로)를 통해 바깥에 있는 D램 메모리를 자기 메모리처럼 쓸 수 있게 해 줍니다. 지금까지 CXL 메모리는 서버 한 대에 직접 꽂는 방식이 많아 나눠 쓰기 어려웠는데, 파네시아의 스위치 칩 '팬스위치'를 쓰면 데이터센터 전체에서 메모리를 한데 모아 나눌 수 있습니다. 네트워크로 연결된 공용 저장장치처럼 메모리를 쓰는 셈입니다. AMD와 인텔이 이 기능을 지원하는 서버 칩을 내놓기 시작하면서 쓸 수 있는 환경도 갖춰지고 있습니다. 메모리 값이 크게 오른 상황에서 서버마다 D램을 덜 넣거나, 낡은 DDR4 메모리를 재활용해 비용을 줄일 수 있는 방법으로 주목받습니다.\n\n출처: The Register\nhttps://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726\n\n#반도체 #semiconductor #메모리 #CXL #D램 #데이터센터 #파네시아 #스타트업",
+  "photo_queries": [
+    "ddr memory stick",
+    "network switch cables",
+    "server motherboard closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3092486",
+    "query": "server motherboard closeup",
+    "file": "64b29c36e5.photo.jpg",
+    "download_url": "https://pixabay.com/get/gcb97274936f4dc92bba539f36ecce86529b7e9ff00dadc04356e32fd8652bb87fdf5dec09f3880889f407f4dbfad2d323b0518ab5e18d4b191173d63f7261839_1280.jpg",
+    "page_url": "https://pixabay.com/photos/technology-industry-big-data-cpu-3092486/",
+    "photographer": "jplenio",
+    "photographer_url": "https://pixabay.com/users/jplenio-7645255/",
+    "alt": "technology, industry, big data, cpu, circuit board, intelligence, future, data, chip, big data, big data, big data, big data, cpu, cpu, cpu, cpu, cpu, data, chip, chip, chip, chip",
+    "width": 2275,
+    "height": 1516,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: jplenio / Pixabay"
+  }
+}

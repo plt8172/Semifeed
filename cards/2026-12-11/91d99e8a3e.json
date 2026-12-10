@@ -1,0 +1,35 @@
+{
+  "id": "91d99e8a3e",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66662",
+  "source": "디일렉",
+  "category": "패키징",
+  "published_at": "2026-12-10T19:14+09:00",
+  "headline": "독일 레이저기업 트럼프, 빛으로 칩 잇는 기술 시장 진출",
+  "bullets": [
+    "ASML에 EUV 레이저 독점 공급하는 트럼프, CPO 시장 진출 선언",
+    "광섬유 여러 가닥 한 번에 정렬하는 유리 부품 자동화 공정 개발",
+    "다이아몬드를 레이저로 가공한 인터포저도 2~3년 뒤 도입 전망"
+  ],
+  "caption": "독일 레이저기업 트럼프, 빛으로 칩 잇는 기술 시장 진출\n\n독일 레이저 장비 회사 트럼프(TRUMPF)가 광패키징(CPO)과 합성 다이아몬드를 활용한 차세대 반도체 패키징 시장에 진출한다고 밝혔습니다. 트럼프는 최첨단 칩을 새기는 EUV(극자외선) 노광장비에 들어가는 고출력 레이저를 세계 1위 노광장비 회사 ASML에 독점 공급하는 회사입니다. CPO는 빛으로 데이터를 주고받는 광소자를 반도체와 한 패키지에 넣는 기술로, 구리 배선은 속도가 빨라질수록 신호 손실과 전력 소모가 커지는 문제를 해결하려는 것입니다. 이 기술은 광소자와 광섬유를 정밀하게 잇는 것이 관건인데, 트럼프는 여러 광섬유를 한 번에 정렬하는 유리 부품을 레이저로 자동 생산하는 공정을 개발하고 있습니다. 또 열은 잘 전하지만 전기는 통하지 않는 다이아몬드에 레이저를 쏴 전기가 통하는 길을 만들어, 칩 사이를 잇는 받침판(인터포저)으로 쓰는 기술도 개발 중입니다. 회사 측은 CPO 시장이 앞으로 5~10년간 성장할 것으로 보고, 한국과 대만 기업의 반응이 긍정적이라고 말했습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66662\n\n#반도체 #semiconductor #반도체패키징 #CPO #광패키징 #EUV #레이저 #첨단패키징",
+  "photo_queries": [
+    "laser beam optics",
+    "fiber optic connector",
+    "optical lab laser"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "51338",
+    "query": "laser beam optics",
+    "file": "91d99e8a3e.photo.jpg",
+    "download_url": "https://pixabay.com/get/g38111eb49fda6d62effee94ea517445000991dd69d6973c0d4dfe9171b2fdee6a706a40eb7ff11d073e7333710f067a2_1280.jpg",
+    "page_url": "https://pixabay.com/photos/disco-lights-discotheque-laser-51338/",
+    "photographer": "PixelAnarchy",
+    "photographer_url": "https://pixabay.com/users/PixelAnarchy-555/",
+    "alt": "disco, lights, discotheque, laser, light show, to dance, night, to celebrate, fete, disco, disco, disco, disco, disco, laser, fete",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: PixelAnarchy / Pixabay"
+  }
+}

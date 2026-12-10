@@ -1,0 +1,35 @@
+{
+  "id": "7aa1f8e39b",
+  "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-11T01:19+09:00",
+  "headline": "엔비디아 \"대만 납품, 수출 통제 위반이면 벌금 낼 수도\"",
+  "bullets": [
+    "분기 보고서에서 대만 고객 1곳 대상 납품 건 점검 중이라고 밝혀",
+    "위반 확인되면 자진 신고…벌금 가능성 있고 규모 클 수 있다고 경고",
+    "AI 칩 중국 밀수 잇따르며 美 의회도 엔비디아 주시"
+  ],
+  "caption": "엔비디아 \"대만 납품, 수출 통제 위반이면 벌금 낼 수도\"\n\n엔비디아가 최근 제출한 분기 보고서에서 대만의 한 고객에게 보낸 수출 통제 대상 제품 납품 건이 미국 규정에 맞는지 점검하고 있다고 밝혔습니다. 엔비디아는 위반이 확인되면 스스로 당국에 신고하겠다며, 벌금과 제재를 받을 가능성이 있고 그 규모가 클 수 있다고 투자자들에게 알렸습니다. 다만 아직 초기 단계라 손실 규모는 추정할 수 없다고 했고, 해당 고객이 누구인지도 밝히지 않았습니다. 미국은 첨단 AI 칩이 중국으로 넘어가지 않도록 수출을 막고 있는데, 금지된 엔비디아 칩이 중국에서 계속 발견되면서 미 의회가 엔비디아를 들여다보고 있습니다. 최근에는 대만 검찰이 엔비디아 서버를 중국으로 불법 수출한 혐의로 9명을 기소하기도 했습니다. 칩을 직접 밀수하지 않았더라도 판매한 회사의 관리 책임이 문제가 될 수 있다는 점을 보여 주는 대목입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material\n\n#반도체 #semiconductor #엔비디아 #수출통제 #AI칩 #미중갈등 #대만",
+  "photo_queries": [
+    "graphics card gpu",
+    "cargo airport freight",
+    "server cabinet lights"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "6995934",
+    "query": "graphics card gpu",
+    "file": "7aa1f8e39b.photo.jpg",
+    "download_url": "https://pixabay.com/get/g4647d5cadc68ace83bc138c1eadc39b99b5791f8dfe01df9162d0a6fcd1ac359dee91a1a442ec26851dbe0732ff3b25ea1261c2bf363e1d17f7d309e12584855_1280.jpg",
+    "page_url": "https://pixabay.com/photos/graphics-card-computer-parts-6995934/",
+    "photographer": "analogicus",
+    "photographer_url": "https://pixabay.com/users/analogicus-8164369/",
+    "alt": "graphics card, computer parts, electronics, riser board, circuit board, graphics card, graphics card, graphics card, graphics card, graphics card, computer parts, computer parts, computer parts, computer parts",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: analogicus / Pixabay"
+  }
+}

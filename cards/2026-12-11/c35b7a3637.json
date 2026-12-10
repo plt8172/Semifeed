@@ -1,0 +1,35 @@
+{
+  "id": "c35b7a3637",
+  "link": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+  "source": "TrendForce",
+  "category": "파운드리",
+  "published_at": "2026-12-10T15:30+09:00",
+  "headline": "칩 위탁생산 상위 10곳, 석 달 매출 609억달러 최대",
+  "bullets": [
+    "3분기 세계 10대 파운드리 매출 609억4000만달러, 전분기 대비 13.9%↑",
+    "TSMC 467억달러 넘어 점유율 74%, 삼성은 5.4%로 2위 유지",
+    "아이폰 신작·AI 칩 주문에 웨이퍼 가격 인상까지 더해져"
+  ],
+  "caption": "칩 위탁생산 상위 10곳, 석 달 매출 609억달러 최대\n\n시장조사업체 트렌드포스는 올해 3분기 세계 10대 파운드리의 매출 합계가 609억4000만달러로 사상 최대를 기록했다고 발표했습니다. 파운드리는 다른 회사가 설계한 반도체를 대신 만들어 주는 위탁생산 사업입니다. 새 아이폰과 AI 서버용 칩 주문이 몰리면서 최신 공정의 출하가 늘었고, 일부 회사가 하반기에 올린 웨이퍼(칩을 만드는 원판) 가격도 3분기부터 반영됐습니다. 1위 TSMC는 매출이 16.2% 늘어난 467억달러를 넘기며 점유율을 74%까지 끌어올렸습니다. 삼성전자 파운드리는 자사 HBM4(AI 칩 옆에 붙는 고성능 메모리)의 바닥에 들어가는 4나노 칩 생산이 늘어 매출 34억3000만달러, 점유율 5.4%로 2위를 지켰습니다. 트렌드포스는 AI 수요가 다른 제품의 생산 몫까지 차지하는 공급 부족이 아직 풀리지 않았고, 4분기에도 최신 공정은 꽉 찬 가동이 이어질 것으로 내다봤습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261210-13349.html\n\n#반도체 #semiconductor #파운드리 #TSMC #삼성전자 #위탁생산 #AI반도체 #트렌드포스",
+  "photo_queries": [
+    "silicon wafer chips",
+    "cleanroom worker suit",
+    "chip factory production"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4393384",
+    "query": "silicon wafer chips",
+    "file": "c35b7a3637.photo.jpg",
+    "download_url": "https://pixabay.com/get/g1d789f9721187400622e87d9aadf67967f8d2d06d3e8932739d2c951969310f10d92c20c216e9201f74324ccdaa81017588de4f73b84aea95e5acfd6e7c5e256_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cpu-processor-chip-intel-core-pc-4393384/",
+    "photographer": "Bru-nO",
+    "photographer_url": "https://pixabay.com/users/Bru-nO-1161770/",
+    "alt": "cpu, processor, chip, intel, core, pc, computer, hardware, electronics, technology, smd, socket 1151, cpu, cpu, cpu, cpu, cpu, processor, processor, intel",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Bru-nO / Pixabay"
+  }
+}

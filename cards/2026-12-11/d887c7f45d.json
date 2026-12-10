@@ -1,0 +1,35 @@
+{
+  "id": "d887c7f45d",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66666",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-10T18:11+09:00",
+  "headline": "현대차, 수백억원 들여 차세대 배터리 시험라인 장비 교체",
+  "bullets": [
+    "의왕연구소 전고체 배터리 파일럿 라인 장비사로 엠플러스 선정",
+    "노칭·스태킹 등 전극·조립 장비, 계약 규모 수백억원대로 알려져",
+    "기존 장비사 법정관리 영향…전고체 배터리는 2030년 전후 양산 목표"
+  ],
+  "caption": "현대차, 수백억원 들여 차세대 배터리 시험라인 장비 교체\n\n현대자동차가 경기 의왕연구소에 있는 전고체 배터리 시험 생산(파일럿) 라인의 핵심 장비를 바꾸며, 새 장비 공급사로 엠플러스를 선정한 것으로 알려졌습니다. 전고체 배터리는 지금 전기차 배터리의 액체 전해질을 고체로 바꾼 것으로, 불이 붙기 쉬운 액체가 없어 화재 위험이 줄고 같은 크기에 더 많은 에너지를 담을 수 있습니다. 대상은 전극을 셀 모양으로 잘라내는 노칭, 층층이 쌓는 스태킹 등의 장비이며 계약 규모는 수백억원 수준으로 전해졌습니다. 기존 장비를 공급한 성원에너텍이 법정관리에 들어간 것이 이번 교체에 영향을 준 것으로 업계는 보고 있습니다. 현대차 측은 기존 장비 교체일 뿐 생산라인을 늘리는 것은 아니라고 설명했습니다. 현대차는 배터리 회사에 기대지 않고 차에 맞는 배터리를 직접 설계하려 하고 있으며, 전고체 배터리는 2030년 전후 양산을 목표로 하고 있습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66666\n\n#반도체 #semiconductor #전고체배터리 #현대차 #배터리 #이차전지 #전기차 #배터리장비",
+  "photo_queries": [
+    "battery cell pouch",
+    "electric car charging",
+    "automated production robot"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2783573",
+    "query": "electric car charging",
+    "file": "d887c7f45d.photo.jpg",
+    "download_url": "https://pixabay.com/get/gc3b948ee5e9e1cff1914163bf95a699e5fa315386247f83f1f6cd65df617770af6f284784f422b6e56a1541e47fa8ac2cab364a65742d1fdf48e1844d525e7f9_1280.jpg",
+    "page_url": "https://pixabay.com/photos/electric-car-hybrid-car-load-2783573/",
+    "photographer": "Joenomias",
+    "photographer_url": "https://pixabay.com/users/Joenomias-2512814/",
+    "alt": "electric car, hybrid car, load, charging post, charging station, energy load, power cable, parking spot, opel ampera, volvo, environment, clean fuel, street scene, green, automotive, electric car, electric car, electric car, electric car, electric car",
+    "width": 3648,
+    "height": 2736,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Joenomias / Pixabay"
+  }
+}
