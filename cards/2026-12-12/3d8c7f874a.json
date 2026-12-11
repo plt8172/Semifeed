@@ -1,0 +1,35 @@
+{
+  "id": "3d8c7f874a",
+  "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-12T02:49+09:00",
+  "headline": "엔비디아, 밀수 막으려 지역 클라우드엔 AI 칩 빌려준다",
+  "bullets": [
+    "젠슨 황, 美 하원 정보위 비공개 청문회 앞두고 새 방침 밝혀",
+    "지역 클라우드엔 시스템 팔지 않고 소유권 유지…베라 루빈부터",
+    "현장 점검·소프트웨어 확인·최종 사용자 명단으로 우회 수출 차단"
+  ],
+  "caption": "엔비디아, 밀수 막으려 지역 클라우드엔 AI 칩 빌려준다\n\n엔비디아가 AI 칩이 중국 등으로 몰래 넘어가는 것을 막기 위해 판매 방식을 바꾸겠다고 밝혔습니다. 젠슨 황 최고경영자는 미국 하원 정보위원회 비공개 청문회를 위해 준비한 글에서, 지역 클라우드 업체에는 완성된 AI 컴퓨터 시스템을 공급하되 쓰는 기간 내내 소유권을 엔비디아가 갖겠다고 했습니다. 지금까지는 칩을 팔면 엔비디아의 역할이 끝났지만, 앞으로는 시스템이 어디에 있고 누가 쓰는지 직접 확인하겠다는 뜻입니다. 이를 위해 현장 점검과 소프트웨어 검증을 하고, 클라우드 업체는 최종 사용자 명단을 내고 미국 상무부 허가를 받아야 원격 접속을 열어 줄 수 있습니다. 새 방식은 차세대 AI 칩 베라 루빈부터 바로 적용합니다. 자기 소유가 아닌 장비는 되팔 수 없으니 중간 업체를 통한 재판매가 막히는 구조입니다. 다만 중국 외교부는 자국 기술에 의존하겠다는 입장을 되풀이했습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin\n\n#반도체 #semiconductor #엔비디아 #AI칩 #수출통제 #밀수 #미중갈등",
+  "photo_queries": [
+    "server rack inspection",
+    "cargo container customs",
+    "data center aisle"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4688477",
+    "query": "server rack inspection",
+    "file": "3d8c7f874a.photo.jpg",
+    "download_url": "https://pixabay.com/get/gefb03a163db9025ca6000b673b30674e21e56a41c19751f2479d9e68d7d4aa12c25f979c2341b9c941bfca1b03d4e19b2bb9c012eca4be3701231b4bbd2d4c47_1280.jpg",
+    "page_url": "https://pixabay.com/photos/spatialship-future-space-travel-4688477/",
+    "photographer": "11287688",
+    "photographer_url": "https://pixabay.com/users/11287688-11287688/",
+    "alt": "spatialship, future, space, travel, cosmos, universe, 3d, spatialship, spatialship, spatialship, future, future, future, future, future",
+    "width": 3840,
+    "height": 2160,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 11287688 / Pixabay"
+  }
+}

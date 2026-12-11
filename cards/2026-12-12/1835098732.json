@@ -1,0 +1,35 @@
+{
+  "id": "1835098732",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66744",
+  "source": "디일렉",
+  "category": "전자·부품",
+  "published_at": "2026-12-11T21:29+09:00",
+  "headline": "AI 데이터센터 정전 대비, ABB·STX엔진 손잡는다",
+  "bullets": [
+    "ABB코리아·STX엔진, AI 데이터센터 비상전원 협력 MOU 체결",
+    "ABB 고압 UPS와 STX엔진 비상발전기 결합한 통합 솔루션 검토",
+    "데이터센터 대형화로 고압 UPS·대용량 발전기 수요 증가"
+  ],
+  "caption": "AI 데이터센터 정전 대비, ABB·STX엔진 손잡는다\n\n전력기기 기업 ABB코리아와 STX엔진이 AI 데이터센터의 정전에 대비한 비상전원 사업에 함께 나섭니다. 두 회사는 지난 7일 기술 협력 양해각서(MOU)를 맺고, ABB의 고압 무정전전원장치(UPS)와 STX엔진의 엔진 비상발전기를 묶은 통합 솔루션을 만드는 방안을 검토하기로 했습니다. UPS는 정전이 나는 순간 배터리 등으로 전기를 끊김 없이 이어 주는 장치이고, 비상발전기는 정전이 길어질 때 엔진을 돌려 전기를 만드는 설비입니다. AI 데이터센터는 고밀도 서버를 24시간 돌리기 때문에 잠깐의 정전도 큰 문제가 되고, 데이터센터가 커질수록 고압 UPS와 대용량 발전기 수요도 늘고 있습니다. 두 회사는 각자의 전력기기와 발전 설비 기술을 연결해 국내 데이터센터 시장에서 함께 사업 기회를 찾을 계획입니다. 아직은 협력 방안을 검토하는 단계입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66744\n\n#반도체 #semiconductor #데이터센터 #비상전원 #UPS #전력기기",
+  "photo_queries": [
+    "diesel generator engine",
+    "ups battery room",
+    "power plant control room"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3480737",
+    "query": "diesel generator engine",
+    "file": "1835098732.photo.jpg",
+    "download_url": "https://pixabay.com/get/g03af3842fa7b66276715a11111e6f8160dfe85fb0a657a7f28eba18ece62663ac2898a019d3cf0bc64140e1b70bb7d45e4a2c38c1886ed1e4282a625d2fd3cc7_1280.jpg",
+    "page_url": "https://pixabay.com/photos/engine-diesel-old-vintage-motor-3480737/",
+    "photographer": "ddzphoto",
+    "photographer_url": "https://pixabay.com/users/ddzphoto-5605533/",
+    "alt": "engine, diesel, old, vintage, motor, machine, mechanic, industry, equipment, engineering, generator, machinery, energy, diesel, diesel, diesel, diesel, generator, generator, generator, generator, generator, machinery, machinery, machinery",
+    "width": 5472,
+    "height": 3648,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: ddzphoto / Pixabay"
+  }
+}

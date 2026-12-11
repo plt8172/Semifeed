@@ -1,0 +1,35 @@
+{
+  "id": "eb2dd0a0b9",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66742",
+  "source": "디일렉",
+  "category": "기업·실적",
+  "published_at": "2026-12-11T19:06+09:00",
+  "headline": "삼성SDI, 3조원대 전력저장용 배터리 美서 만든다",
+  "bullets": [
+    "글로벌 ESS 업체와 3조원대, 10GWh 규모 배터리 공급 계약",
+    "美 인디애나 스타플러스에너지 4라인서 내년 상반기 양산 목표",
+    "전기차용 라인을 ESS용으로 돌리며 美 LFP 생산 확대"
+  ],
+  "caption": "삼성SDI, 3조원대 전력저장용 배터리 美서 만든다\n\n삼성SDI가 3조원대 에너지저장장치(ESS)용 배터리 공급 계약을 맺고 미국 공장에 생산라인을 꾸리기 시작했습니다. ESS는 전기를 저장해 두었다가 필요할 때 꺼내 쓰는 대형 배터리 설비로, 태양광·풍력 발전이나 데이터센터 전력 관리에 쓰입니다. 계약 규모는 10기가와트시(GWh)이고, 고객은 글로벌 ESS 시스템통합 기업입니다. 배터리는 미국 인디애나주 코코모의 스타플러스에너지에서 만들며, 고객 요청에 따라 리튬인산철(LFP) 각형 320암페어아워(Ah) 제품입니다. LFP는 값이 싸고 불이 잘 붙지 않아 ESS에 많이 쓰이는 배터리입니다. 이 공장은 원래 전기차 배터리만 만들 계획이었지만 수요 변화로 일부 라인을 ESS용으로 바꿨고, 새 계약 물량은 4라인에서 내년 상반기 양산을 목표로 합니다. 공급 실적에 따라 계약 기간이 늘어날 수 있어 내년 실적에 보탬이 될 것으로 보입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66742\n\n#반도체 #semiconductor #삼성SDI #배터리 #ESS #LFP #에너지저장",
+  "photo_queries": [
+    "lithium battery cells",
+    "energy storage containers",
+    "battery module assembly"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4927935",
+    "query": "lithium battery cells",
+    "file": "eb2dd0a0b9.photo.jpg",
+    "download_url": "https://pixabay.com/get/ga34011e24f17f9ad30e762c2f03292c06190bb1c3ea4b3f67e48c1f8e9d98aa173ed60802dd47f1f897920270f2dc1f4eb7173dc97194d549d5fb8431bd48eb5_1280.jpg",
+    "page_url": "https://pixabay.com/photos/button-cell-lithium-battery-4927935/",
+    "photographer": "cebbi",
+    "photographer_url": "https://pixabay.com/users/cebbi-15537516/",
+    "alt": "button, cell, lithium, battery, mainboard, computer, cr 2032, closeup, japan std, kts, cmos, lithium, lithium, lithium, lithium, lithium, cmos",
+    "width": 4312,
+    "height": 2881,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: cebbi / Pixabay"
+  }
+}

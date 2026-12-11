@@ -1,0 +1,35 @@
+{
+  "id": "320117dc22",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-11T23:22+09:00",
+  "headline": "美 400MW AI 데이터센터, 전기 연결 불투명해 공사 멈춰",
+  "bullets": [
+    "텍사스 템플의 400MW급 '스탬피드' 데이터센터 공사 일시 중단",
+    "전력망 운영기관 감사에서 계통 연결 승인 못 받은 18곳에 포함",
+    "AI 투자 속도를 돈보다 전력 인프라가 좌우한다는 신호"
+  ],
+  "caption": "美 400MW AI 데이터센터, 전기 연결 불투명해 공사 멈춰\n\n미국 텍사스주 템플에 짓던 400메가와트(MW)급 AI 데이터센터 '스탬피드'가 공사를 멈췄습니다. 운영사 로완 디지털 인프라스트럭처는 제때 전기를 받을 수 있을지 확실하지 않다는 이유를 들었습니다. 텍사스는 전력 수요가 공급을 크게 앞지를 것이라는 전망에 지난 8월 데이터센터 승인을 일시 중단했고, 그 사이 전력망 운영기관 ERCOT가 대형 전력 사용 시설 252곳을 감사했습니다. 이 가운데 234곳만 계획대로 전력망에 연결해도 된다는 판정을 받았고, 스탬피드는 나머지 18곳에 들어간 것으로 보입니다. 로완은 감사가 불공정했다며 이의를 제기했고, 결론이 날 때까지 공사를 멈추겠다고 했습니다. AI 데이터센터는 칩과 자금만 있으면 되는 것이 아니라 막대한 전기를 끌어올 수 있어야 돌아간다는 점을 보여 주는 사례입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium\n\n#반도체 #semiconductor #데이터센터 #AI인프라 #전력망 #텍사스",
+  "photo_queries": [
+    "high voltage power lines",
+    "electrical substation transformer",
+    "construction site steel"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "532720",
+    "query": "high voltage power lines",
+    "file": "320117dc22.photo.jpg",
+    "download_url": "https://pixabay.com/get/gf8c0e80653f8686e03726f011f22f8be533fb6ee2393fff31c6ea8829371a18ed5149bcb3e456bce17f21746559be2bf06a0d37b2a214bee63305b12940a69a1_1280.jpg",
+    "page_url": "https://pixabay.com/photos/power-lines-fields-sunset-twilight-532720/",
+    "photographer": "Nikiko",
+    "photographer_url": "https://pixabay.com/users/Nikiko-268709/",
+    "alt": "power lines, fields, sunset, twilight, sun, current, sky, evening sky, nature, power supply, electricity, dusk, rural, countryside, landscape",
+    "width": 3903,
+    "height": 2413,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Nikiko / Pixabay"
+  }
+}

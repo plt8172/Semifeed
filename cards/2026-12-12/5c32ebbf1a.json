@@ -1,0 +1,35 @@
+{
+  "id": "5c32ebbf1a",
+  "link": "https://www.trendforce.com/presscenter/news/20261209-13347.html",
+  "source": "TrendForce",
+  "category": "메모리",
+  "published_at": "2026-12-09T12:24+09:00",
+  "headline": "AI 서버에 칩 뺏겨 PC용 SSD 판매 19% 줄었다",
+  "bullets": [
+    "2025년 세계 소매용 SSD 출하량 전년보다 19% 감소",
+    "낸드 업체가 AI 서버용 공급을 우선…모듈 업체 원가 상승",
+    "상위 10곳 점유율 95%, 2026년에도 출하 감소 전망"
+  ],
+  "caption": "AI 서버에 칩 뺏겨 PC용 SSD 판매 19% 줄었다\n\nPC에 직접 사서 다는 소매용 SSD 판매가 크게 줄었습니다. 시장조사업체 트렌드포스에 따르면 2025년 세계 소매용 SSD 출하량은 1년 전보다 19% 감소했습니다. SSD는 사진·문서·프로그램을 저장하는 장치로, 안에는 전원이 꺼져도 데이터가 남는 낸드플래시 메모리가 들어갑니다. AI 서버와 데이터센터 수요가 늘자 낸드 제조사들이 소비자용 칩 공급을 줄였고, 칩을 사서 SSD를 만드는 모듈 업체의 원가가 올랐습니다. 여기에 PC 교체 수요까지 약해지면서 판매가 줄었습니다. 시장은 더 몰려 상위 10개 업체가 95%를 차지했고, 킹스턴이 36.7%로 1위를 지켰습니다. 트렌드포스는 2026년에도 낸드 업체들이 AI 서버용을 우선해 소매 시장 공급이 부족하고, 이에 따라 소매 가격이 크게 올라 출하량이 계속 줄 것으로 내다봤습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261209-13347.html\n\n#반도체 #semiconductor #메모리 #SSD #낸드 #AI서버 #트렌드포스",
+  "photo_queries": [
+    "solid state drive",
+    "computer parts store",
+    "pc building components"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "6158470",
+    "query": "solid state drive",
+    "file": "5c32ebbf1a.photo.jpg",
+    "download_url": "https://pixabay.com/get/g33d3869c9bc841389f15a8ae051bcd93ae46b13306afaf41873323da1344a4419e135c055bea76d197671e33504a2a2326d43b63c580b843332fb150fd1df41d_1280.jpg",
+    "page_url": "https://pixabay.com/photos/solid-state-drive-storage-device-6158470/",
+    "photographer": "manseok_Kim",
+    "photographer_url": "https://pixabay.com/users/manseok_Kim-1005494/",
+    "alt": "solid state drive, storage device, computer, ssd, memory card, electronic components, storage, semiconductor, integrated circuit, ssd, ssd, ssd, ssd, ssd",
+    "width": 5472,
+    "height": 3648,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: manseok_Kim / Pixabay"
+  }
+}
