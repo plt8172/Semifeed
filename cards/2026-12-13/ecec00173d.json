@@ -1,0 +1,35 @@
+{
+  "id": "ecec00173d",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-13T05:05+09:00",
+  "headline": "텍사스 AI 데이터센터 신청 429곳 중 286곳, 고객 없다",
+  "bullets": [
+    "텍사스 전력망 운영기관, 전력 연결 신청 데이터센터 429곳 점검",
+    "286곳(67%)은 아직 시설을 쓸 고객을 확보하지 못한 상태",
+    "실제 안 지어질 수요 탓 전력 수요 예측 어려워져, 요금 부담 우려"
+  ],
+  "caption": "텍사스 AI 데이터센터 신청 429곳 중 286곳, 고객 없다\n\n미국 텍사스 전력망을 운영하는 독립기관 ERCOT가 전력망 연결을 신청한 대형 데이터센터 429곳을 점검한 결과, 286곳(67%)이 아직 시설을 쓸 고객을 구하지 못한 것으로 나타났습니다. 업계에서는 이런 곳을 '유령' 프로젝트라고 부릅니다. 개발업체가 여러 부지에 동시에 신청해 두고 가장 빨리 승인되는 곳만 짓거나, 여러 사업자가 같은 AI 기업 고객 한 곳을 두고 경쟁하다 나머지는 접는 경우가 많기 때문입니다. 시장조사업체 우드매켄지도 AI 데이터센터가 요청한 전력의 3분의 2는 실제로 쓰이지 않을 것으로 추정했습니다. 문제는 전력망 운영기관이 앞으로 얼마나 많은 전기를 만들어야 할지 예측하기 어려워진다는 점입니다. 발전소와 송전망 투자를 줄이면 AI 데이터센터 성장이 막힐 수 있고, 실제로 생기지 않을 수요까지 맞추려 하면 전기요금이 필요 이상으로 오를 수 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher\n\n#반도체 #semiconductor #데이터센터 #AI #전력망 #전기요금 #텍사스",
+  "photo_queries": [
+    "high voltage substation",
+    "electrical transmission tower",
+    "construction site crane"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4320892",
+    "query": "high voltage substation",
+    "file": "ecec00173d.photo.jpg",
+    "download_url": "https://pixabay.com/get/g263787d8f198dfc373a4186723dc0b4b8a53e26fb6f30b19512dc2d1049549b2aaeed6f01191935e3b3c40f97dc8a4559dcad1664111c5b9d06bfdfb16f3753a_1280.jpg",
+    "page_url": "https://pixabay.com/photos/coil-high-voltage-technology-4320892/",
+    "photographer": "analogicus",
+    "photographer_url": "https://pixabay.com/users/analogicus-8164369/",
+    "alt": "coil, high voltage, technology, power generation, span, voltage, electricity, energy, danger, management, distribution, heaven, coil, coil, high voltage, high voltage, high voltage, high voltage, high voltage, power generation, power generation, power generation, voltage, voltage, electricity, electricity, electricity",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: analogicus / Pixabay"
+  }
+}

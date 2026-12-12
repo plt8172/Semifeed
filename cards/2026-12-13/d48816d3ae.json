@@ -1,0 +1,35 @@
+{
+  "id": "d48816d3ae",
+  "link": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+  "source": "Semiconductor Engineering",
+  "category": "메모리",
+  "published_at": "2026-12-10T17:08+09:00",
+  "headline": "차세대 AI 메모리, 칩 위에 쌓는 등 네 갈래로 나뉜다",
+  "bullets": [
+    "AI 긴 문맥 처리에 HBM 속도보다 위치·설계·패키징이 쟁점",
+    "맞춤형·일반 기판용·칩 위 3D 적층·새 구조 ZAM 네 방향 부상",
+    "메모리, 범용 부품에서 AI 칩과 함께 설계하는 요소로 바뀌는 중"
+  ],
+  "caption": "차세대 AI 메모리, 칩 위에 쌓는 등 네 갈래로 나뉜다\n\nAI 칩 옆에 붙는 고대역폭메모리(HBM)의 다음 모습이 네 갈래로 나뉘고 있다는 분석이 나왔습니다. HBM은 D램을 여러 층 쌓아 데이터를 한꺼번에 많이 주고받게 만든 메모리로, AI 가속기의 성능을 좌우합니다. 지금까지는 층을 더 쌓고 속도를 높이는 방식으로 발전했지만, 데이터를 옮기는 데 드는 전력이 계산보다 클 정도가 되자 메모리를 어디에 두고 누가 설계하느냐가 쟁점이 됐습니다. 맞춤형 HBM(cHBM)은 메모리 맨 아래 기초 칩에 고객이 원하는 기능을 넣고, SPHBM은 값비싼 실리콘 대신 일반 기판에 올릴 수 있게 해 비용을 낮춥니다. 삼성이 내놓은 zHBM은 메모리를 연산 칩 바로 위에 쌓는 방식이고, 인텔 연구에서 출발한 ZAM은 쌓는 구조 자체를 바꿔 용량을 HBM의 2~3배로 늘리는 것이 목표입니다. 다만 칩 위에 쌓은 메모리의 열을 어떻게 빼낼지 같은 과제는 아직 남아 있습니다.\n\n출처: Semiconductor Engineering\nhttps://semiengineering.com/the-future-of-memory-where-hbm-goes-next/\n\n#반도체 #semiconductor #메모리 #HBM #D램 #AI반도체 #패키징",
+  "photo_queries": [
+    "memory chip stack",
+    "semiconductor packaging",
+    "gpu accelerator board"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "8141642",
+    "query": "memory chip stack",
+    "file": "d48816d3ae.photo.jpg",
+    "download_url": "https://pixabay.com/get/g718a409bdf77d1c8198720c2d82001ba9ba420439075072acf2fe89569aa9e8910be2c4ce69c120bb6e69ebb61c7141dfc3f3af92acdf059bddeddb0dda21605_1280.jpg",
+    "page_url": "https://pixabay.com/photos/memory-ram-computer-technology-8141642/",
+    "photographer": "cliffsmith23",
+    "photographer_url": "https://pixabay.com/users/cliffsmith23-38386472/",
+    "alt": "memory, ram, computer, technology, electronics, component, laptop, digital, ram, ram, ram, ram, computer, computer, computer, computer, computer, laptop",
+    "width": 3000,
+    "height": 2000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: cliffsmith23 / Pixabay"
+  }
+}

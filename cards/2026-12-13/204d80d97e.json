@@ -1,0 +1,35 @@
+{
+  "id": "204d80d97e",
+  "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+  "source": "Tom's Hardware",
+  "category": "전자·부품",
+  "published_at": "2026-12-13T04:05+09:00",
+  "headline": "하드디스크 내년 물량 벌써 완판, 값 올려도 팔린다",
+  "bullets": [
+    "씨게이트, 앞으로 1년간 생산할 HDD 물량 이미 모두 계약",
+    "추가 물량은 값 올려 팔며 수요 시험, 아직 가격 상한 못 찾아",
+    "14분기 연속 공급 부족에 매출총이익률 20%→60%로 뛰어"
+  ],
+  "caption": "하드디스크 내년 물량 벌써 완판, 값 올려도 팔린다\n\n하드디스크(HDD) 업체 씨게이트가 앞으로 1년 동안 생산할 수 있다고 보는 물량을 이미 모두 고객과 계약했다고 밝혔습니다. 지안루카 로마노 최고재무책임자(CFO)는 바클레이스 기술 콘퍼런스에서, 남는 물량은 분기 중에 값을 조금씩 올려 내놓으며 어디까지 사는지 시험하고 있지만 아직 가격 상한에 닿지 않았다고 말했습니다. 업계의 공급 부족은 14분기 연속 이어졌고, 그 덕에 씨게이트의 매출총이익률은 약 20%에서 60%로 올랐습니다. HDD는 자기 원판에 데이터를 기록하는 저장장치로, AI 데이터센터처럼 방대한 데이터를 싸게 오래 보관해야 하는 곳에서 많이 쓰입니다. 씨게이트는 원판을 레이저로 잠깐 데워 더 촘촘히 기록하는 HAMR 기술로 용량을 늘리고 있지만, 이 방식은 만드는 데 시간이 더 걸리고 장비와 공장 공간도 더 필요해 생산을 빨리 늘리기 어렵다고 밝혔습니다. 전자 부품과 메모리 값이 오른 것도 원가 개선을 늦추고 있어, 회사는 추가 가격 인상으로 일부를 메우고 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage\n\n#반도체 #semiconductor #HDD #하드디스크 #씨게이트 #저장장치 #데이터센터",
+  "photo_queries": [
+    "hard disk platter",
+    "hard drive assembly",
+    "storage array datacenter"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4318171",
+    "query": "hard disk platter",
+    "file": "204d80d97e.photo.jpg",
+    "download_url": "https://pixabay.com/get/ge91273b785e9dca3609019cff81a6dab26916545254cb6025b15757eb98bd345ca14d560719cd3090828938200b9894ba9e7ee2a602de64ec0f4b4a640269f60_1280.jpg",
+    "page_url": "https://pixabay.com/photos/hdd-hard-disk-disk-hardware-4318171/",
+    "photographer": "Gray_Rhee",
+    "photographer_url": "https://pixabay.com/users/Gray_Rhee-11143452/",
+    "alt": "hdd, hard disk, disk, hardware, harddisk, hard, pc, computer, drive, storage, saved, device, cyan light blue, hdd, hdd, hdd, hdd, hdd, hard disk, hard disk, hard disk, harddisk, harddisk, harddisk",
+    "width": 4752,
+    "height": 3168,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Gray_Rhee / Pixabay"
+  }
+}

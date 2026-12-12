@@ -1,0 +1,35 @@
+{
+  "id": "417cea22b5",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66736",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-13T00:04+09:00",
+  "headline": "태성, AI 서버 메모리 기판 장비 46억원어치 첫 수주",
+  "bullets": [
+    "태성, 심텍에 소캠 기판용 비아 필 동도금장비 46억원 규모 공급",
+    "PCB 미세 구멍을 구리로 채워 층간을 잇는 장비, 첫 도금장비 진출",
+    "심텍, 내년 말까지 1500억원 들여 소캠 기판 생산능력 확대"
+  ],
+  "caption": "태성, AI 서버 메모리 기판 장비 46억원어치 첫 수주\n\nPCB 장비 업체 태성이 심텍으로부터 소캠(SOCAMM) 기판 양산라인용 동도금장비를 46억원 규모로 수주했습니다. 전년 매출의 12.13%에 해당하는 금액이며, 장비 한 대를 내년 9월까지 공급합니다. 소캠은 AI 서버에 쓰이는 새로운 형태의 메모리 모듈이고, 심텍은 이 모듈이 올라가는 기판을 만듭니다. 이번 장비는 기판에 뚫린 아주 작은 구멍(비아)을 구리로 채워 여러 층의 회로를 전기적으로 잇는 '비아 필' 도금 공정에 쓰입니다. 태성은 그동안 회로 무늬를 만드는 현상·식각·박리 같은 습식 공정 장비를 주로 팔아 왔는데, 이번에 도금 공정까지 사업을 넓혔습니다. 심텍은 내년 말까지 약 1500억원을 들여 소캠 등 제품 생산능력을 늘릴 계획이고, 태성은 심텍과 추가 장비와 패키지 기판용 도금장비 공급도 논의하고 있습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66736\n\n#반도체 #semiconductor #PCB #반도체장비 #소캠 #SOCAMM #기판 #태성",
+  "photo_queries": [
+    "copper electroplating",
+    "printed circuit board drilling",
+    "pcb manufacturing machine"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "9383740",
+    "query": "printed circuit board drilling",
+    "file": "417cea22b5.photo.jpg",
+    "download_url": "https://pixabay.com/get/g737266a8e240347419cea7a0f1ae3aa2fc5098526699f6e5c715a33992d4070f8ced17228f8ff184ce6a05234ca4dfe400aa9de6fba8b9339653c3903c8ba5fe_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-electronic-connectors-9383740/",
+    "photographer": "Surprising_Media",
+    "photographer_url": "https://pixabay.com/users/Surprising_Media-11873433/",
+    "alt": "circuit, electronic, connectors, components, technology, printed circuit board, tags, cuts, resistor, capacitors, integrated circuit",
+    "width": 4000,
+    "height": 3400,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Surprising_Media / Pixabay"
+  }
+}
