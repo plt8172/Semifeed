@@ -1,0 +1,35 @@
+{
+  "id": "de4e3e4448",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+  "source": "Tom's Hardware",
+  "category": "파운드리",
+  "published_at": "2026-12-13T22:30+09:00",
+  "headline": "中 최대 칩 회사 창업자 \"TSMC보다 5~6년 뒤처졌다\"",
+  "bullets": [
+    "SMIC 공동창업자 셰즈펑, 중국 첨단 칩 기술 격차 5~6년이라 밝혀",
+    "한때 1년까지 좁혔지만 美 장비 수출 통제로 격차 다시 벌어져",
+    "노광장비 외에 검사장비·설계 SW·소재도 막혀 있다고 지적"
+  ],
+  "caption": "中 최대 칩 회사 창업자 \"TSMC보다 5~6년 뒤처졌다\"\n\n중국 최대 반도체 위탁생산(파운드리) 기업 SMIC의 공동창업자 셰즈펑이 텐센트뉴스 인터뷰에서 중국의 첨단 칩 제조 기술이 대만 TSMC보다 5~6년 뒤처져 있고 그 격차가 커지고 있다고 말했습니다. 파운드리는 다른 회사가 설계한 칩을 대신 만들어 주는 사업으로, TSMC가 세계 1위입니다. 그는 한때 격차가 1년 정도였지만, 미국 주도의 수출 통제로 ASML의 EUV 노광장비 같은 최첨단 장비가 중국에 들어오지 못하면서 다시 벌어졌다고 설명했습니다. EUV 노광장비는 극자외선으로 웨이퍼에 아주 미세한 회로를 새기는 기계로, 네덜란드 ASML만 만들 수 있습니다. 셰즈펑은 노광장비만이 아니라 웨이퍼 결함을 찾는 검사장비, 칩 설계 소프트웨어(EDA), 생산 소재까지 막힌 곳이 여러 군데라고 지적했습니다. 다만 핵심 품목의 안정적인 공급은 5년 안에 가능할 수도 있다고 봤습니다. 중국 내부 인사가 직접 격차가 벌어지고 있다고 인정했다는 점에서 눈길을 끕니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment\n\n#반도체 #semiconductor #파운드리 #SMIC #TSMC #수출통제 #노광장비 #중국반도체",
+  "photo_queries": [
+    "photolithography cleanroom",
+    "silicon wafer inspection",
+    "semiconductor fab interior"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7445779",
+    "query": "photolithography cleanroom",
+    "file": "de4e3e4448.photo.jpg",
+    "download_url": "https://pixabay.com/get/g5f4107eca70c249b3f42c1796f8fd5a7f3f31398752e36040de7407ebfa466cce3fcb216e16e4ae6ebb4ceb5f0908b7f9acf713a01795ad62bec57d4d432c800_1280.jpg",
+    "page_url": "https://pixabay.com/photos/science-lab-interior-headquarters-7445779/",
+    "photographer": "BrianPenny",
+    "photographer_url": "https://pixabay.com/users/BrianPenny-29844978/",
+    "alt": "science lab, interior, headquarters, silver, futuristic, modern, windows, science lab, science lab, science lab, science lab, science lab, headquarters",
+    "width": 9216,
+    "height": 6144,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: BrianPenny / Pixabay"
+  }
+}

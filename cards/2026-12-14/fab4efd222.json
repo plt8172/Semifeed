@@ -1,0 +1,36 @@
+{
+  "id": "fab4efd222",
+  "link": "https://www.etnews.com/20261213000087",
+  "source": "전자신문",
+  "category": "패키징",
+  "published_at": "2026-12-13T17:00+09:00",
+  "headline": "브로드컴·日토판, AI 칩용 유리기판 시험 생산 나선다",
+  "bullets": [
+    "브로드컴·토판 합작사 AST, 내년 싱가포르에 유리기판 시험 라인",
+    "차세대 AI 반도체용 기판 수요에 대응하려는 포석",
+    "브로드컴 유리기판 공급 두고 삼성전기와 경쟁 불가피"
+  ],
+  "caption": "브로드컴·日토판, AI 칩용 유리기판 시험 생산 나선다\n\n미국 반도체 기업 브로드컴과 일본 소재·부품 기업 토판의 합작사 AST가 내년 싱가포르 생산 거점에 반도체 유리기판 시험 생산(파일럿) 라인을 구축합니다. 반도체 기판은 칩을 올려 메인보드와 전기적으로 연결해 주는 받침판입니다. 지금은 주로 플라스틱 계열 소재를 쓰지만, AI 칩이 커지고 열이 많아지면서 휘어짐이 적고 더 미세한 배선을 새길 수 있는 유리기판이 차세대 소재로 꼽힙니다. 브로드컴은 그동안 삼성전기와 유리기판을 준비해 왔는데, 토판과도 손을 잡으며 공급처를 늘리려는 것으로 분석됩니다. 이에 따라 브로드컴의 핵심 유리기판 공급사 자리를 두고 토판과 삼성전기가 경쟁할 것으로 전망됩니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261213000087\n\n#반도체 #semiconductor #유리기판 #패키징 #브로드컴 #삼성전기 #AI반도체 #반도체기판",
+  "photo_queries": [
+    "glass substrate panel",
+    "chip packaging substrate",
+    "electronics factory robot"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2818664",
+    "query": "semiconductor",
+    "file": "fab4efd222.photo.jpg",
+    "download_url": "https://pixabay.com/get/g541711f74c79b02d09648395eea69a052c66ff1b332aef586c5dec873974cd7b66d60253a0f00b99dd47b02df87fc94f54a525b4d4b8a482a86ac84aacbd96f1_1280.jpg",
+    "page_url": "https://pixabay.com/photos/technology-processor-modernity-2818664/",
+    "photographer": "bodkins18",
+    "photographer_url": "https://pixabay.com/users/bodkins18-3428895/",
+    "alt": "technology, processor, modernity, electronics, computer, processor, processor, processor, processor, processor",
+    "width": 1920,
+    "height": 1080,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: bodkins18 / Pixabay",
+    "category": "science"
+  }
+}

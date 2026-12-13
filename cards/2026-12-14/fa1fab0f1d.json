@@ -1,0 +1,35 @@
+{
+  "id": "fa1fab0f1d",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66750",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-13T10:56+09:00",
+  "headline": "에스엠국일, 배터리·반도체 장비업체 370억원에 산다",
+  "bullets": [
+    "SM그룹 계열 에스엠국일, 대진기계 인수 본계약 370억원에 체결",
+    "대진기계는 ESS 배터리 조립 설비·반도체 잉곳 성장기 생산",
+    "대진기계 기술 바탕으로 북미 ESS 장비 시장 공략 계획"
+  ],
+  "caption": "에스엠국일, 배터리·반도체 장비업체 370억원에 산다\n\nSM그룹 계열사 에스엠국일이 배터리·반도체 장비업체 대진기계를 370억원에 인수하는 본계약을 11일 맺었습니다. 지난 10월 우선협상대상자로 뽑힌 뒤 두 달 만입니다. 1980년 세워진 대진기계는 에너지저장장치(ESS)용 배터리 모듈과 팩을 자동으로 조립하는 설비, 반도체 웨이퍼의 원재료인 실리콘 덩어리(잉곳)를 키우는 성장기 등을 만듭니다. ESS는 전기를 저장해 두었다가 필요할 때 꺼내 쓰는 대형 배터리 설비입니다. 대진기계 매출의 약 70%는 LG에너지솔루션에 공급한 ESS용 배터리 생산장비에서 나왔고, 반도체 분야에서는 SK실트론에 잉곳 성장기를 공급했습니다. 에스엠국일은 대진기계의 장비 제조 기술과 공급 경험을 바탕으로 북미 ESS 장비 시장을 공략할 계획입니다. 에스엠국일의 올해 1~3분기 누적 매출은 463억원, 영업손실은 12억원입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66750\n\n#반도체 #semiconductor #배터리장비 #ESS #반도체장비 #잉곳 #인수합병",
+  "photo_queries": [
+    "battery module assembly",
+    "silicon ingot crystal",
+    "energy storage containers"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7897827",
+    "query": "battery module assembly",
+    "file": "fa1fab0f1d.photo.jpg",
+    "download_url": "https://pixabay.com/get/g797331ad2528ee1f902d5db09629b7fdb501374418815278544f36f819897f48b4e8c2ab274587837af94b0fa8b6ced1d404edaa558e7fd568cbf3ddd7e1da9b_1280.jpg",
+    "page_url": "https://pixabay.com/photos/soldering-electronics-circuit-chip-7897827/",
+    "photographer": "theaflowers",
+    "photographer_url": "https://pixabay.com/users/theaflowers-35041082/",
+    "alt": "soldering, electronics, circuit, chip, tool, motherboard, black, gold, engineering, industrial, manufacturing, soldering, electronics, electronics, electronics, electronics, electronics, chip, engineering, engineering, engineering, engineering, manufacturing, manufacturing, manufacturing",
+    "width": 5334,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: theaflowers / Pixabay"
+  }
+}
