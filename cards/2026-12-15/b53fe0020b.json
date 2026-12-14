@@ -1,0 +1,35 @@
+{
+  "id": "b53fe0020b",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+  "source": "Tom's Hardware",
+  "category": "패키징",
+  "published_at": "2026-12-15T00:37+09:00",
+  "headline": "TSMC, 칩 위에 메모리 쌓아 전송량 830배 늘릴 계획",
+  "bullets": [
+    "TSMC, 2029년 메모리 전송량 2024년 대비 대폭 확대 목표",
+    "HBM 34배, 칩 위에 쌓은 D램 115배·S램 830배",
+    "AI 칩 패키지 기판 키워 HBM 24개까지 탑재 계획"
+  ],
+  "caption": "TSMC, 칩 위에 메모리 쌓아 전송량 830배 늘릴 계획\n\n세계 최대 반도체 위탁생산(파운드리) 기업 TSMC가 AI 칩의 메모리 전송량을 크게 늘리는 계획을 공개했습니다. AI는 계산 속도만큼 데이터를 메모리에서 얼마나 빨리 가져오느냐가 중요해, 메모리 통로가 좁으면 칩 성능을 다 쓰지 못합니다. TSMC는 연산 칩 옆에 붙이는 고대역폭메모리(HBM, D램을 여러 층 쌓아 데이터를 빠르게 주고받게 만든 AI용 메모리)의 전송량을 2024년보다 34배 늘리고, 메모리를 연산 칩 바로 위에 쌓는 방식으로는 D램 115배, S램 830배까지 높일 수 있다고 밝혔습니다. 이를 위해 2029년에는 여러 칩을 한데 올리는 받침(인터포저)을 1만2000㎟ 이상으로 키워 HBM 24개를 함께 얹을 계획입니다. 앞으로 AI 칩 성능 경쟁이 칩을 쌓고 묶는 패키징 기술에서 갈릴 수 있다는 뜻입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2\n\n#반도체 #semiconductor #TSMC #HBM #패키징 #CoWoS #AI반도체 #파운드리",
+  "photo_queries": [
+    "silicon wafer semiconductor",
+    "processor die closeup",
+    "cleanroom semiconductor fab"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "447483",
+    "query": "silicon wafer semiconductor",
+    "file": "b53fe0020b.photo.jpg",
+    "download_url": "https://pixabay.com/get/ga0d69b580d74945d8cf358af9a2b3d172e07b5010a5060bbc59b4a835a404d6ca9e8148d6286438be13e1a41774c292bb54a74150ff393574aad798341a82b0e_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cpu-processor-electronics-computer-447483/",
+    "photographer": "blickpixel",
+    "photographer_url": "https://pixabay.com/users/blickpixel-52945/",
+    "alt": "cpu, processor, electronics, computer, data processing, circuit board, it, chip, control center, circuits, management, pc, connections, solder joint, technology, data, riser board, electrical engineering, component, electric, components, digital, operating system, software, circuit, cpu, cpu, cpu, cpu, cpu, processor",
+    "width": 3132,
+    "height": 2202,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: blickpixel / Pixabay"
+  }
+}

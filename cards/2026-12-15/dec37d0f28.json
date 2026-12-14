@@ -1,0 +1,35 @@
+{
+  "id": "dec37d0f28",
+  "link": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
+  "source": "EE Times",
+  "category": "AI·설계",
+  "published_at": "2026-12-14T15:59+09:00",
+  "headline": "폭스바겐, 자율주행·AI용 반도체 직접 설계한다",
+  "bullets": [
+    "폭스바겐, AI·소프트웨어 중심 차량용 칩 자체 설계",
+    "'람다 51°' 칩, 주행 보조·인포테인먼트에 쓸 계획",
+    "독일 드레스덴 '투명 공장'에서 개발 진행"
+  ],
+  "caption": "폭스바겐, 자율주행·AI용 반도체 직접 설계한다\n\n독일 자동차 회사 폭스바겐이 차에 들어갈 반도체를 직접 설계하기로 했습니다. 이름은 '람다 51°'로, 운전자 주행 보조와 차 안의 화면·음악 같은 인포테인먼트, 그리고 현실 세계에서 움직이는 기계를 다루는 '피지컬 AI'에 쓰일 예정입니다. 개발은 독일 드레스덴에 있는 폭스바겐의 '투명 공장(Transparent Factory)'에서 이뤄집니다. 요즘 자동차는 기능 대부분을 소프트웨어로 바꾸고 고치는 '소프트웨어 중심 자동차(SDV)'로 바뀌고 있어, 그 소프트웨어를 돌리는 칩의 중요성이 커졌습니다. 칩을 직접 설계하면 자기 차에 꼭 맞는 성능을 넣고 외부 칩 회사에 덜 기대게 됩니다. 칩을 실제로 어디서 생산할지는 이번 기사에서 밝혀지지 않았습니다.\n\n출처: EE Times\nhttps://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/\n\n#반도체 #semiconductor #폭스바겐 #자동차반도체 #자율주행 #SDV #칩설계",
+  "photo_queries": [
+    "car dashboard display",
+    "car electronics module",
+    "automotive assembly robots"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1726067",
+    "query": "car dashboard display",
+    "file": "dec37d0f28.photo.jpg",
+    "download_url": "https://pixabay.com/get/g2d18eb08e65483dec9063773fe2a93a5cd14ab8e3e12bcdd571d90e005e8fe8701388f6850ec984f7322d0660aec0f25a2bae81005be9d8aa24defef9e73ae2c_1280.jpg",
+    "page_url": "https://pixabay.com/photos/navigation-gps-travel-road-map-1726067/",
+    "photographer": "AS_Photography",
+    "photographer_url": "https://pixabay.com/users/AS_Photography-1546875/",
+    "alt": "navigation, gps, travel, road map, cockpit, steering wheel, car, auto, technology, luxury, modernity, superb, tourism, business, way, driver, europe, sightseeing, planning, dashboard, car wallpapers, cabin, screen",
+    "width": 5390,
+    "height": 3593,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: AS_Photography / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "23c9bb9ed9",
+  "link": "https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466",
+  "source": "The Register",
+  "category": "메모리",
+  "published_at": "2026-12-15T02:40+09:00",
+  "headline": "PC·폰 안 팔리자 메모리값 내년 초 하락 전망",
+  "bullets": [
+    "키움증권, 저장용 낸드 1분기·D램 2분기 하락 전망",
+    "PC 유통 재고 6개월치 넘고 중국 클라우드 수요 부진",
+    "부품값 내려도 기기 가격 반영은 재고 탓에 늦을 듯"
+  ],
+  "caption": "PC·폰 안 팔리자 메모리값 내년 초 하락 전망\n\n올해 내내 오르던 메모리 반도체 가격이 내년 초부터 꺾일 수 있다는 전망이 나왔습니다. 키움증권은 12월 14일 보고서에서 저장장치용 메모리인 낸드플래시 값이 1분기에, PC·서버의 작업용 메모리인 D램 값이 2분기에 내려갈 것으로 내다봤습니다. PC와 스마트폰이 예상보다 더 안 팔려 유통망에 재고가 쌓였고, 신제품 사양을 낮추는 움직임과 중국 클라우드 업체의 수요 부진이 겹쳤다는 이유입니다. 다만 IDC는 2027년까지 공급 부족과 가격 상승이 이어진다고 보는 등 시장 전망은 엇갈립니다. 또 PC 유통 재고가 6개월치를 넘는 곳이 많아, 메모리값이 내려도 소비자가 사는 기기 가격에 반영되기까지는 시간이 걸릴 수 있습니다.\n\n출처: The Register\nhttps://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466\n\n#반도체 #semiconductor #메모리 #D램 #낸드 #메모리가격 #스마트폰 #PC",
+  "photo_queries": [
+    "ram memory sticks",
+    "stacked laptops",
+    "computer hardware components"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4869868",
+    "query": "ram memory sticks",
+    "file": "23c9bb9ed9.photo.jpg",
+    "download_url": "https://pixabay.com/get/g66caf6889d71172f90b7c6bffe372a9c03527037793b5867d9ec473452f389e1a5350293ff8ace1a7d9882650662775fe91e2c5e02fcab1e549e51254f68bcbb_1280.jpg",
+    "page_url": "https://pixabay.com/photos/memories-computers-chip-pc-4869868/",
+    "photographer": "ds_30",
+    "photographer_url": "https://pixabay.com/users/ds_30-1795490/",
+    "alt": "memories, computers, chip, pc, electronics, technology, equipment, access, part, silicone, byte, small, speed, storage, components, gigabytes, electricity, megabyte, accessibility, connections, sdram, hardware, silicon, technologicals, megabyte, sdram, sdram, sdram, sdram, sdram, silicon, silicon, silicon",
+    "width": 4928,
+    "height": 3264,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: ds_30 / Pixabay"
+  }
+}

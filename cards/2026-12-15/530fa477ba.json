@@ -1,0 +1,35 @@
+{
+  "id": "530fa477ba",
+  "link": "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-14T23:47+09:00",
+  "headline": "위키백과 서버 장비값 1년 새 3배, 1300만달러 예상",
+  "bullets": [
+    "위키미디어, 올 회계연도 장비 구매비 1300만달러 예상",
+    "예년 400만~500만달러에서 3배 가까이 늘어",
+    "AI 데이터센터 붐에 메모리·저장장치·GPU 값 급등 탓"
+  ],
+  "caption": "위키백과 서버 장비값 1년 새 3배, 1300만달러 예상\n\n위키백과를 운영하는 비영리재단 위키미디어가 올해 회계연도 서버 장비 구매에 1300만달러가 들 것으로 예상했습니다. 예년에는 해마다 400만~500만달러 수준이었으니 약 3배로 늘어난 셈입니다. 이유는 AI 데이터센터 경쟁으로 메모리, 저장장치, GPU 같은 부품 값이 크게 올랐기 때문입니다. 위키미디어는 사용자 개인정보를 지키려고 약 2500대의 자체 서버로 모든 서비스를 운영하는데, 이제는 거대 기술 기업들과 부품을 두고 경쟁해야 하는 처지라고 밝혔습니다. 여기에 AI 학습용 데이터를 긁어 가는 자동 수집 프로그램(봇)의 접속도 서버에 부담을 주고 있습니다. 재단은 미리 대량 구매하고, 쓸 만한 장비는 더 오래 쓰는 방식으로 대응하고 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers\n\n#반도체 #semiconductor #위키백과 #서버 #메모리가격 #데이터센터 #AI",
+  "photo_queries": [
+    "server rack hard drives",
+    "data center corridor",
+    "network switch cables"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "8118382",
+    "query": "server rack hard drives",
+    "file": "530fa477ba.photo.jpg",
+    "download_url": "https://pixabay.com/get/ga9b5abe3100eeb8e2491d9562bc69b3b8c632b5396021477d401a3f8bb1d801a06cd964e6790a62f5307b4c4d5b78345415f1183fc3c98ef1ed1eab125f9698e_1280.jpg",
+    "page_url": "https://pixabay.com/photos/technology-network-storage-industry-8118382/",
+    "photographer": "cookieone",
+    "photographer_url": "https://pixabay.com/users/cookieone-14478386/",
+    "alt": "technology, network, storage, industry, server, system, connection, data, data center, hardware, networking, information, service, room, business, digital, power, station, indoors, computing, computer, concept, internet, support, drive, server, server, server, server, server",
+    "width": 6016,
+    "height": 4016,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: cookieone / Pixabay"
+  }
+}

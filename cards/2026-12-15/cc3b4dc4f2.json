@@ -1,0 +1,35 @@
+{
+  "id": "cc3b4dc4f2",
+  "link": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2026-12-15T04:15+09:00",
+  "headline": "딥시크, 새 AI를 엔비디아·화웨이 칩 함께 써서 학습",
+  "bullets": [
+    "딥시크 V4.1-Flash, 엔비디아 GPU·화웨이 NPU로 학습",
+    "미국 수출 제한 속 중국 정부 국산 칩 압박 반영",
+    "화웨이 칩 비중이 얼마인지는 공개되지 않아"
+  ],
+  "caption": "딥시크, 새 AI를 엔비디아·화웨이 칩 함께 써서 학습\n\n중국 AI 기업 딥시크가 최신 모델 V4.1-Flash를 엔비디아의 GPU와 화웨이의 AI 칩 '어센드 950DT'를 함께 써서 학습시켰다고 밝혔습니다. GPU와 NPU는 AI를 학습시키고 돌리는 데 쓰는 전용 계산 칩입니다. 미국의 수출 제한으로 중국 기업이 엔비디아 칩을 구하기 어려워졌고, 중국 정부는 서방 칩 의존을 줄이라고 압박해 왔습니다. 딥시크는 예전에 화웨이 칩으로 학습을 시도하다 어려움을 겪어 화웨이 칩을 AI 실행용으로만 썼다고 알려졌는데, 이번에는 학습에도 쓴 것입니다. 다만 학습의 어느 단계에 어떤 칩을 얼마나 썼는지, 엔비디아 칩은 어떤 제품인지는 밝혀지지 않았습니다. 중국 AI가 미국 칩 없이 가려는 흐름이 실제로 진행 중임을 보여 줍니다.\n\n출처: The Register\nhttps://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n\n#반도체 #semiconductor #딥시크 #화웨이 #엔비디아 #AI칩 #미중갈등 #수출통제",
+  "photo_queries": [
+    "graphics card gpu",
+    "computing cluster cables",
+    "motherboard gpu slot"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2202279",
+    "query": "graphics card gpu",
+    "file": "cc3b4dc4f2.photo.jpg",
+    "download_url": "https://pixabay.com/get/gf02c94a263051d8b8d24a5c24d0d54bb2a8a6d587992dfffad761177897abd100a8ca40e4869cde43664b229981d2938c3bb089ef11d941f4c79ac8839483e94_1280.jpg",
+    "page_url": "https://pixabay.com/photos/nvidia-video-card-2202279/",
+    "photographer": "WikimediaImages",
+    "photographer_url": "https://pixabay.com/users/WikimediaImages-1185597/",
+    "alt": "nvidia, video, card, nvidia, nvidia, nvidia, nvidia, nvidia",
+    "width": 3480,
+    "height": 2370,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: WikimediaImages / Pixabay"
+  }
+}
