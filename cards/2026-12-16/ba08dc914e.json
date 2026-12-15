@@ -1,0 +1,35 @@
+{
+  "id": "ba08dc914e",
+  "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2026-12-16T03:38+09:00",
+  "headline": "오라클, 美 AI 칩 규제로 클라우드 계약 일부 취소",
+  "bullets": [
+    "수주잔고 6640억→6380억달러, 신규 계약 420억달러에도 감소",
+    "美 상무부 첨단 칩 원격 접속 규제 뒤 일부 계약 제외",
+    "오라클 \"빠진 계약은 비슷하거나 더 나은 조건으로 대체\""
+  ],
+  "caption": "오라클, 美 AI 칩 규제로 클라우드 계약 일부 취소\n\n미국 클라우드 기업 오라클의 수주잔고(아직 매출로 잡히지 않은 계약 금액)가 한 분기 만에 6640억달러에서 6380억달러로 260억달러 줄었습니다. 이번 분기 420억달러어치 새 계약을 따냈지만, 일부 계약이 매출로 넘어간 데다 미국 상무부가 첨단 반도체에 대한 원격 접속을 규제하는 새 규칙을 내놓은 뒤 일부 계약을 취소하거나 제외했기 때문입니다. 미국은 중국으로 최신 AI 칩 수출을 막고 있는데, 해외 데이터센터를 빌려 그 칩을 쓰는 길까지 좁히려는 것입니다. 오라클은 어떤 계약이 빠졌는지 밝히지 않았지만, 미 의회조사국 보고서에는 중국 텐센트가 동남아의 오라클 데이터센터에서 엔비디아 칩을 쓰기로 했던 계약이 11월 취소됐다는 보도가 인용돼 있습니다. 오라클은 빠진 계약을 비슷하거나 더 나은 조건으로 대부분 다시 채웠다고 밝혔습니다. 이번 분기 매출은 221억달러로 1년 전보다 38% 늘었습니다.\n\n출처: The Register\nhttps://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690\n\n#반도체 #semiconductor #수출통제 #AI반도체 #클라우드 #데이터센터 #오라클",
+  "photo_queries": [
+    "server cabinet lights",
+    "fiber optic cables",
+    "datacenter cooling pipes"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2784907",
+    "query": "fiber optic cables",
+    "file": "ba08dc914e.photo.jpg",
+    "download_url": "https://pixabay.com/get/g0d3c7173b5187e0a08843ccf00b8e28446c833127c70accd2a07d856bf4b62a4bd84e356456c23dcf25644b77caf7c5eb3576bc74b1f5532c6c45e1b2d285bda_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cyberspace-data-wire-electronic-2784907/",
+    "photographer": "jarmoluk",
+    "photographer_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "alt": "cyberspace, data, wire, electronic, electric, ethernet, infrastructure, cable, computer, communication, panel, connection, to combine, the industry, router, server, network, equipment, system, broadband, technology, telecommunication, service provider, plug, node, dam, connector, link, lan, server, server, server, server, server, network, broadband",
+    "width": 3000,
+    "height": 2000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: jarmoluk / Pixabay"
+  }
+}

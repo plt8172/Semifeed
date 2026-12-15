@@ -1,0 +1,35 @@
+{
+  "id": "8a373cae23",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66888",
+  "source": "디일렉",
+  "category": "AI·설계",
+  "published_at": "2026-12-15T19:14+09:00",
+  "headline": "엔비디아 칩 못 구한 日·유럽, 韓 리벨리온에 도입 요청",
+  "bullets": [
+    "리벨리온, 일본·중동유럽서 AI 반도체 도입 요청 받아",
+    "엔비디아 GPU 조달난에 국산 AI 칩을 대안으로 검토",
+    "내년엔 국내 공공부문 공급 실적 확보에 주력할 계획"
+  ],
+  "caption": "엔비디아 칩 못 구한 日·유럽, 韓 리벨리온에 도입 요청\n\n국내 AI 반도체 설계 기업 리벨리온이 일본과 중·동유럽 등에서 AI 반도체를 도입하고 싶다는 요청을 받고 있다고 밝혔습니다. 박성현 대표는 이들 지역에서 엔비디아 제품을 구하기 어려워 리벨리온에 요청하는 경우가 많고, 여력이 부족해 대응하지 못하는 사례도 있다고 말했습니다. 엔비디아 GPU는 AI 학습과 서비스에 가장 널리 쓰이는 칩이라, 수요가 몰리면 다른 나라와 기업은 물량을 확보하기 어려워집니다. 리벨리온은 AI 연산에 특화된 신경망처리장치(NPU)를 직접 설계해, 각국이 자체 AI 인프라를 갖추려는 '소버린 AI' 시장을 노리고 있습니다. 다만 해외 고객들은 한국에서 얼마나 쓰이고 있는지를 먼저 묻는다고 합니다. 그래서 리벨리온은 내년에는 큰 매출보다 국내 공공부문에서 실제 운영 사례를 쌓는 데 집중할 계획입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66888\n\n#반도체 #semiconductor #AI반도체 #NPU #리벨리온 #엔비디아 #소버린AI",
+  "photo_queries": [
+    "npu chip board",
+    "server motherboard closeup",
+    "network data center lights"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "906525",
+    "query": "server motherboard closeup",
+    "file": "8a373cae23.photo.jpg",
+    "download_url": "https://pixabay.com/get/g37414ff1643bce7a476064e7a4566f33d872a49e7816911a4a0cff0b210f8bcae9d711ab0c90a8875597ff27b6939409b1aa8d1d8f537faad40add97d38c5f1b_1280.jpg",
+    "page_url": "https://pixabay.com/photos/server-circuit-board-electronics-906525/",
+    "photographer": "chrisci",
+    "photographer_url": "https://pixabay.com/users/chrisci-1332261/",
+    "alt": "server, circuit board, electronics, circuit, computer, board, motherboard, system, hardware, chip, semiconductor, microprocessor, data, cpu, tech, processor, microchip, green computer, green laptop, green data, green tech, green server, green board, semiconductor, semiconductor, semiconductor, semiconductor, semiconductor, microchip",
+    "width": 4928,
+    "height": 3264,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: chrisci / Pixabay"
+  }
+}

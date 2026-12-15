@@ -1,0 +1,35 @@
+{
+  "id": "9e30a193fa",
+  "link": "https://www.etnews.com/20261215000414",
+  "source": "전자신문",
+  "category": "패키징",
+  "published_at": "2026-12-15T17:16+09:00",
+  "headline": "LG이노텍, AI 반도체용 기판에 3조원 투자한다",
+  "bullets": [
+    "LG이노텍, FC-BGA 신공장·설비 고도화에 약 3조원 투입",
+    "2029년까지 신규 생산 인프라에 약 2조3000억원 집행",
+    "국내 신공장 1조1000억원, 베트남 법인 설비도 확충"
+  ],
+  "caption": "LG이노텍, AI 반도체용 기판에 3조원 투자한다\n\nLG이노텍이 AI 시대에 급증하는 고성능 반도체 기판 수요에 대응하려고 총 3조원 규모의 투자를 한다고 15일 밝혔습니다. 돈은 플립칩-볼그리드어레이(FC-BGA) 기판 신공장을 짓고 기존 설비를 고도화하는 데 쓰입니다. FC-BGA는 CPU·GPU 같은 고성능 칩을 컴퓨터 메인보드와 이어 주는 기판으로, 칩이 크고 복잡해질수록 더 정밀하고 큰 기판이 필요합니다. 회사는 2029년까지 새 생산 인프라에 약 2조3000억원을 집행하며, 이 가운데 국내 신공장 구축에 약 1조1000억원을 쓰고 베트남 생산법인의 설비와 인프라도 늘립니다. AI 서버용 칩 수요가 늘면서 칩만큼 이를 받쳐 주는 기판의 생산능력도 중요해졌다는 뜻입니다. 이번 투자는 LG이노텍이 고부가 AI 기판 시장에 본격적으로 뛰어든다는 신호로 볼 수 있습니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261215000414\n\n#반도체 #semiconductor #반도체기판 #FCBGA #패키징 #LG이노텍 #AI반도체",
+  "photo_queries": [
+    "ic substrate closeup",
+    "printed circuit board factory",
+    "electronics factory automation"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2655765",
+    "query": "printed circuit board factory",
+    "file": "9e30a193fa.photo.jpg",
+    "download_url": "https://pixabay.com/get/g043c0551776bb67a0a0682707cd47e92cda2cd538dccb41fd7e92fadf852e081c7aeb15e283937024e8e189f1731f02c8f6ccafad81b2aad6bac3700c707cdc2_1280.jpg",
+    "page_url": "https://pixabay.com/photos/pcb-circuit-board-technology-2655765/",
+    "photographer": "ranjatm",
+    "photographer_url": "https://pixabay.com/users/ranjatm-1062562/",
+    "alt": "pcb, circuit board, technology, printed, engineering, industry, motherboard, component, semiconductor, technical, electronics, electronic, pcb, pcb, pcb, pcb, pcb, semiconductor, semiconductor, semiconductor",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: ranjatm / Pixabay"
+  }
+}

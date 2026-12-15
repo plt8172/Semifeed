@@ -1,0 +1,36 @@
+{
+  "id": "6422241468",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66892",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-15T21:31+09:00",
+  "headline": "반도체 장비 올해 35% 늘어 역대 최대 1820억달러 전망",
+  "bullets": [
+    "SEMI, 올해 장비 매출 1820억달러로 35.1% 성장 전망",
+    "D램 장비 65% 늘어 461억달러, HBM 수요가 견인",
+    "2028년엔 2790억달러로 지난해의 두 배를 넘을 전망"
+  ],
+  "caption": "반도체 장비 올해 35% 늘어 역대 최대 1820억달러 전망\n\n국제반도체장비재료협회(SEMI)가 올해 세계 반도체 장비 매출이 1820억달러로 지난해보다 35.1% 늘어 역대 최대를 기록할 것이라고 내다봤습니다. 이전 최대였던 지난해 1347억달러를 크게 넘는 규모입니다. AI 반도체 수요에 대응하려고 칩 제조사들이 생산능력을 대폭 늘리고 있기 때문입니다. 특히 D램 장비 매출은 65% 늘어난 461억달러로 가장 빠르게 커질 전망인데, AI 가속기에 붙는 고대역폭메모리(HBM) 수요가 영향을 줬습니다. HBM은 D램을 여러 층 쌓아 데이터를 한꺼번에 많이 주고받게 만든 메모리입니다. 칩 구조가 복잡해지면서 테스트 장비(177억달러, 50.8%↑)와 조립·패키징 장비(77억달러, 25.8%↑) 같은 후공정 장비도 크게 늘 것으로 예상됐습니다. SEMI는 장비 시장이 2027년 2400억달러, 2028년 2790억달러로 계속 커질 것으로 봤습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66892\n\n#반도체 #semiconductor #반도체장비 #D램 #HBM #SEMI #AI반도체",
+  "photo_queries": [
+    "wafer handling robot semiconductor",
+    "chip testing equipment",
+    "cleanroom production line"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "9365014",
+    "query": "electronic components",
+    "file": "6422241468.photo.jpg",
+    "download_url": "https://pixabay.com/get/ge1bde66af341145f0876c55976c9641a39e1c44729be415fe6c338c419d01de2f166239adc00f419d2131fac47c7595bd59dcb14c4a914a1cd13bfde9c536e5e_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-electronic-connectors-smd-9365014/",
+    "photographer": "Surprising_Media",
+    "photographer_url": "https://pixabay.com/users/Surprising_Media-11873433/",
+    "alt": "circuit, electronic, connectors, smd, components, technology, printed circuit board, tags, cuts",
+    "width": 5568,
+    "height": 3712,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Surprising_Media / Pixabay",
+    "category": "science"
+  }
+}
