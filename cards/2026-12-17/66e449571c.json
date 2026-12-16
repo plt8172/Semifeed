@@ -1,0 +1,35 @@
+{
+  "id": "66e449571c",
+  "link": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2026-12-17T03:08+09:00",
+  "headline": "2억달러어치 엔비디아 AI 칩, 트레일러째 털렸다 회수",
+  "bullets": [
+    "美 캘리포니아 경찰, 도난된 트레일러 2대에서 엔비디아 칩 회수",
+    "추정 소매가 2억달러 이상…용의자 2명 체포, 세 번째 탈취는 막아",
+    "경찰 \"조직적 범죄 집단 소행\" 판단, 칩의 행선지는 밝혀지지 않아"
+  ],
+  "caption": "2억달러어치 엔비디아 AI 칩, 트레일러째 털렸다 회수\n\n미국 캘리포니아 폰태나 경찰이 도난당한 트랙터 트레일러 2대에서 엔비디아 칩을 되찾았다고 밝혔습니다. 회수한 칩의 추정 소매가는 2억달러가 넘습니다. 사건은 12월 9일 인근 온타리오 경찰이 고속도로에서 달아나던 도난 트레일러를 찾아내면서 시작됐고, 수사 끝에 두 번째 트레일러도 팜데일에서 회수했습니다. 지금까지 2명이 체포됐고, 경찰은 정교한 범죄 조직이 개입한 것으로 보고 추가 공범을 쫓고 있습니다. 경찰은 세 번째 화물이 털리는 것도 막았다고 설명했습니다. AI 칩은 작고 값이 비싸 화물 절도의 표적이 되기 쉬운데, 지난 8월에도 오클랜드에서 텍사스로 가던 약 1140만달러어치 엔비디아 장비가 사라진 일이 있었습니다. 두 사건이 관련됐는지, 훔친 칩이 어디로 갈 예정이었는지는 아직 밝혀지지 않았습니다.\n\n출처: The Register\nhttps://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105\n\n#반도체 #semiconductor #엔비디아 #AI칩 #GPU #화물절도 #공급망",
+  "photo_queries": [
+    "semi truck trailer highway",
+    "cargo loading dock warehouse",
+    "gpu chip closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "534577",
+    "query": "semi truck trailer highway",
+    "file": "66e449571c.photo.jpg",
+    "download_url": "https://pixabay.com/get/ged2b7997efc80670a0c6374b54279c9e54a23c4e8a5287e40eb858f22244f04d9253b9f43fda719c074a766a2d240674a97bd063046caac9abc267719263a5a0_1280.jpg",
+    "page_url": "https://pixabay.com/photos/semi-trailer-truck-road-follower-534577/",
+    "photographer": "falco",
+    "photographer_url": "https://pixabay.com/users/falco-81448/",
+    "alt": "semi-trailer, truck, road, follower, transport, traffic, ride, australia, truck, truck, truck, truck, truck",
+    "width": 4000,
+    "height": 3000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: falco / Pixabay"
+  }
+}

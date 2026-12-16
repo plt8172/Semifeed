@@ -1,0 +1,35 @@
+{
+  "id": "2cfda505f7",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66933",
+  "source": "디일렉",
+  "category": "메모리",
+  "published_at": "2026-12-16T18:43+09:00",
+  "headline": "삼성 차세대 메모리, 비싸서 폰보다 AI 서버가 먼저 쓴다",
+  "bullets": [
+    "삼성 \"내년부터 LPDDR6 서버용 모듈, 여러 GPU·CPU 업체가 채택\"",
+    "모바일용은 가격 부담에 2027년 말 출시, 양산 확대는 2028~2029년 말",
+    "전력효율 LPDDR5X보다 최대 21% 개선…AI 서버 냉각 부담 낮춰"
+  ],
+  "caption": "삼성 차세대 메모리, 비싸서 폰보다 AI 서버가 먼저 쓴다\n\n스마트폰에 주로 쓰이던 저전력 D램(LPDDR)의 다음 세대 제품이 스마트폰보다 AI 서버에 먼저 쓰일 전망입니다. 삼성전자 메모리사업부 최장석 상무는 16일 한 컨퍼런스에서 내년부터 LPDDR6 기반 서버용 메모리 모듈 소캠(SOCAMM)을 여러 GPU·CPU 업체가 채택할 것이라고 말했습니다. 반면 모바일용 LPDDR6는 가격 부담 때문에 2027년 말에야 나오고, 양산 확대는 2028년 말에서 2029년 말쯤이 될 것이라고 했습니다. LPDDR은 전기를 적게 먹고 좁은 면적에 많은 용량을 담을 수 있어 최근 AI 서버로 쓰임새가 넓어지고 있습니다. 특히 AI가 긴 대화를 처리할 때 앞선 계산 결과를 저장해 두는 KV캐시 용량 수요가 매년 2.5배씩 늘 것으로 삼성은 내다봤습니다. 삼성의 LPDDR6는 이전 세대보다 전력 효율을 최대 21% 높여 서버의 발열과 냉각 부담을 줄일 수 있다고 회사는 설명했습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66933\n\n#반도체 #semiconductor #메모리반도체 #D램 #LPDDR6 #삼성전자 #AI서버",
+  "photo_queries": [
+    "memory chip closeup",
+    "smartphone circuit board",
+    "server room aisle"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2510527",
+    "query": "smartphone circuit board",
+    "file": "2cfda505f7.photo.jpg",
+    "download_url": "https://pixabay.com/get/g2dfaf189d69ed2a9ce5d5ab61c32e84b86f1b6abe41437e95f1ac546a7c6cfb72c5f4d64d81b60ca792d02d65eb8c32f7c5fbd9e0cbb33cdcf9dce48782f7a18_1280.jpg",
+    "page_url": "https://pixabay.com/photos/mobile-phone-cellphone-technology-2510527/",
+    "photographer": "Bru-nO",
+    "photographer_url": "https://pixabay.com/users/Bru-nO-1161770/",
+    "alt": "mobile, phone, cellphone, technology, electronics, circuit board, smd, smartphone, communication, make a phone call, cellular, gsm, repair, defect, broken, workshop technician, mobile phone repair, cellphone, cellphone, circuit board, repair, repair, repair, repair, repair, mobile phone repair",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Bru-nO / Pixabay"
+  }
+}

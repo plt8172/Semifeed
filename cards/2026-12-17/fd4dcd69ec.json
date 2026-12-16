@@ -1,0 +1,35 @@
+{
+  "id": "fd4dcd69ec",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+  "source": "Tom's Hardware",
+  "category": "AI·설계",
+  "published_at": "2026-12-17T02:37+09:00",
+  "headline": "中 새 AI 칩 \"엔비디아 70% 성능\"…전력은 3000W",
+  "bullets": [
+    "중국 하이곤, 트랜지스터 2900억개 AI 가속기 DCU-4G 공개",
+    "엔비디아 GB300의 60~70% 성능이라 주장, 칩당 전력은 3000W",
+    "제재 속 칩 수를 늘려 성능 맞추는 전략…전력 효율은 크게 뒤져"
+  ],
+  "caption": "中 새 AI 칩 \"엔비디아 70% 성능\"…전력은 3000W\n\n중국 하이곤(Hygon)이 새 AI 가속기 DCU-4G를 공개하고, 엔비디아 GB300 성능의 60~70%를 낸다고 주장했습니다. AI 가속기는 AI 학습과 추론 계산을 전담하는 칩으로, 엔비디아 GPU가 대표적입니다. 최상위 제품 S4000은 칩 조각(칩렛) 4개를 묶어 트랜지스터 2900억개를 담았고, 고대역폭메모리 288GB를 붙였습니다. 하지만 칩 하나가 쓰는 전력은 이전 세대 800W에서 3000W로 크게 늘었습니다. 미국 제재로 최고 성능 칩을 구하기 어려운 중국 업체들은 칩을 더 많이 묶어 성능을 맞추는 방식을 택하고 있는데, 함께 공개된 서버 한 랙(ScaleX192)은 전력이 1MW를 넘어 엔비디아 GB300 NVL72(최대 142kW)의 몇 배에 이릅니다. 성능 수치는 이상적인 조건에서 나온 추정치라고 회사 측도 밝혔습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations\n\n#반도체 #semiconductor #AI반도체 #AI가속기 #중국반도체 #엔비디아 #데이터센터",
+  "photo_queries": [
+    "processor chip die",
+    "data center cooling pipes",
+    "high voltage power cables"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3645379",
+    "query": "data center cooling pipes",
+    "file": "fd4dcd69ec.photo.jpg",
+    "download_url": "https://pixabay.com/get/ged445e553b86916928870563bff88fc941f2c4c751a5c221f12f6be8aa70cebc5d04fc4b24e89ff46bddf514593e36cfedd657f98f8fe71999ba0037d04d0de9_1280.jpg",
+    "page_url": "https://pixabay.com/photos/fan-cooling-propeller-power-plant-3645379/",
+    "photographer": "Tama66",
+    "photographer_url": "https://pixabay.com/users/Tama66-1032521/",
+    "alt": "fan, cooling, propeller, power plant, cooling tower, cooler, industry, blower, heavy industry, industrial, turbines, black and white, fan, fan, fan, power plant, power plant, cooling tower, industry, industry, industry, industry, industrial, industrial, industrial, industrial, industrial",
+    "width": 4008,
+    "height": 2696,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Tama66 / Pixabay"
+  }
+}

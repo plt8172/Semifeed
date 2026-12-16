@@ -1,0 +1,35 @@
+{
+  "id": "40a6f69f0d",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66958",
+  "source": "디일렉",
+  "category": "전자·부품",
+  "published_at": "2026-12-16T19:24+09:00",
+  "headline": "삼성SDI, 삼성 휴머노이드 로봇에 배터리 2종 공급",
+  "bullets": [
+    "CES 2027서 공개될 삼성전자 휴머노이드에 원통형 배터리 2종 공급",
+    "용량은 5000mAh로 같고 50U가 더 큰 전류(60A)를 내 고출력에 유리",
+    "기본형엔 50S, 고성능형엔 50U 전망…구미 AI 데이터센터서 실증 계획"
+  ],
+  "caption": "삼성SDI, 삼성 휴머노이드 로봇에 배터리 2종 공급\n\n삼성SDI가 내년 1월 CES 2027에서 공개될 삼성전자 휴머노이드(사람 모양 로봇)에 두 가지 배터리 셀을 공급한다고 업계가 전했습니다. 초기형에는 지름 21㎜, 높이 70㎜의 원통형 배터리 50S가, 하반기에는 50U가 들어갑니다. 두 제품은 용량이 5000mAh로 같지만, 50U는 한 번에 더 큰 전류(50S 45A, 50U 60A)를 내보낼 수 있어 무거운 물건을 드는 등 강한 힘을 낼 때 유리합니다. 50U는 니켈 비중을 91%로 높인 양극재와 실리콘을 늘린 음극재로 고속 충전에도 대비했지만, 아직 수율이 목표에 이르지 못했습니다. 업계는 기본형 로봇에 50S, 고성능형에 50U가 쓰일 것으로 보고 있습니다. 삼성전자는 구미 AI 데이터센터를 시작으로 광주 가전 사업장에서 로봇 실증을 진행할 계획인 것으로 알려졌습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66958\n\n#반도체 #semiconductor #배터리 #삼성SDI #휴머노이드 #로봇 #2차전지",
+  "photo_queries": [
+    "cylindrical lithium battery cells",
+    "robot arm factory",
+    "battery cell production"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5305728",
+    "query": "cylindrical lithium battery cells",
+    "file": "40a6f69f0d.photo.jpg",
+    "download_url": "https://pixabay.com/get/g5c267f3ad311fd7dd67d01e081c06e44461a31d1df36177c8b81d7f812db66c2e65f1777deeb41b89586f25b8ac964be671548fee150bb545ffdb9a607f2220d_1280.jpg",
+    "page_url": "https://pixabay.com/photos/battery-charge-technology-lithium-5305728/",
+    "photographer": "Finnrich",
+    "photographer_url": "https://pixabay.com/users/Finnrich-17058027/",
+    "alt": "battery, charge, 4k wallpaper 1920x1080, 4k wallpaper, mac wallpaper, windows wallpaper, 3d wallpapers, technology, wallpaper 4k, hd wallpaper, lithium, ion, batteries, laptop wallpaper, desktop backgrounds, one, green, cool backgrounds, pink, full hd wallpaper, close up, wallpaper hd, background, free wallpaper, 3d, free background, beautiful wallpaper, render",
+    "width": 3840,
+    "height": 2160,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Finnrich / Pixabay"
+  }
+}

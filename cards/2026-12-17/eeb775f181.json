@@ -1,0 +1,36 @@
+{
+  "id": "eeb775f181",
+  "link": "https://www.etnews.com/20261216000420",
+  "source": "전자신문",
+  "category": "파운드리",
+  "published_at": "2026-12-16T17:34+09:00",
+  "headline": "TSMC, 美 텍사스에 30조원 들여 반도체 공장 짓는다",
+  "bullets": [
+    "텍사스 주지사, TSMC가 브래저스 카운티를 새 공장 부지로 택했다고 발표",
+    "총투자 226억달러(약 30조5000억원), 1단계로 일자리 2099개 예상",
+    "세계 최대 반도체 위탁생산 업체의 미국 내 생산 확대가 이어지는 흐름"
+  ],
+  "caption": "TSMC, 美 텍사스에 30조원 들여 반도체 공장 짓는다\n\n세계 최대 파운드리 업체인 대만 TSMC가 미국 텍사스주 남동부 브래저스 카운티에 새 반도체 공장을 짓기로 했습니다. 그레그 애벗 텍사스 주지사는 15일(현지시간) 성명을 내고 TSMC가 226억달러(약 30조5000억원) 규모의 신규 공장 부지로 이곳을 골랐다고 밝혔습니다. 파운드리는 반도체를 직접 설계하지 않고 다른 회사가 설계한 칩을 대신 만들어 주는 위탁생산 사업으로, 애플·엔비디아 같은 회사들이 TSMC에 칩 생산을 맡기고 있습니다. 주정부는 1단계 공장 건설로만 일자리 2099개가 생길 것으로 내다봤습니다. 미국은 첨단 반도체를 자국 안에서 만들도록 기업 투자를 유치해 왔는데, 이번 결정으로 세계 최대 위탁생산 업체의 미국 내 생산 거점 확대가 이어지게 됐습니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261216000420\n\n#반도체 #semiconductor #파운드리 #TSMC #반도체공장 #미국투자 #텍사스",
+  "photo_queries": [
+    "semiconductor factory building",
+    "cleanroom wafer processing",
+    "factory construction crane"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4739537",
+    "query": "printed circuit board",
+    "file": "eeb775f181.photo.jpg",
+    "download_url": "https://pixabay.com/get/geb8ebed7b8bf7388602dbc3e19ac2abd7ca5fc375b87201bda2a465e9a489856033d3d0f4ec714df01a0fd44ed16cd328e737b808b9df7a3496d8823bf59e037_1280.jpg",
+    "page_url": "https://pixabay.com/photos/technology-board-circuit-electronic-4739537/",
+    "photographer": "padrinan",
+    "photographer_url": "https://pixabay.com/users/padrinan-1694659/",
+    "alt": "technology, board, circuit, electronic, computer, component, chip, hardware, team, electric, service, device, system, electricity, transistor, personal computer, technical, connection, industry, chip, chip, transistor, transistor, transistor, transistor, transistor",
+    "width": 6016,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: padrinan / Pixabay",
+    "category": "computer"
+  }
+}
