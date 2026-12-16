@@ -13,3 +13,4 @@ cards/**/*.candidates/
 reels/.models/
 reels/episodes/*/build/
 reels/episodes/*/out/
+.venv/

@@ -325,7 +325,7 @@ def run_tts(ep: Path, data: dict) -> dict:
             x = x / max(np.abs(x).max(), 1e-9) * 0.9
         sf.write(vo / f"{ln['id']}.wav", x, SR)
         info[ln["id"]] = {"dur": len(x) / SR, "runs": runs}
-    (ep / "build" / "tts.json").write_text(json.dumps({"backend": backend, "lines": info}, indent=1))
+    (ep / "build" / "tts.json").write_text(json.dumps({"backend": backend, "lines": info}, indent=1), encoding="utf-8")
     if backend == "silence":
         print("경고: TTS가 없어 무음으로 만들었습니다. `python3 reels/reel.py setup`으로 내장 모델을 받으세요.")
     return info
@@ -453,7 +453,7 @@ def plan(ep: Path, data: dict, tts: dict) -> dict:
     total = math.ceil((t + TAIL) * fps) / fps
     p = {"title": data["title"], "fps": fps, "total": total, "frames": int(round(total * fps)), "stage": data["stage"],
          "lines": lines, "captions": caps, "bgm": data["bgm"], "waves": data["waves"]}
-    (ep / "build" / "plan.json").write_text(json.dumps(p, ensure_ascii=False, indent=1))
+    (ep / "build" / "plan.json").write_text(json.dumps(p, ensure_ascii=False, indent=1), encoding="utf-8")
     return p
 
 
@@ -649,7 +649,7 @@ def render(ep: Path, p: dict) -> Path:
     with ProcessPoolExecutor(max_workers=workers) as pool:
         files = list(pool.map(render_part, jobs))
     lst = ep / "build" / "parts.txt"
-    lst.write_text("".join(f"file '{Path(f).resolve()}'\n" for f in files))
+    lst.write_text("".join(f"file '{Path(f).resolve()}'\n" for f in files), encoding="utf-8")
     video = ep / "build" / "video.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c", "copy", str(video)], check=True)
@@ -685,7 +685,10 @@ def preview(ep: Path, p: dict, cols: int = 6) -> Path:
     shots = shoot(ep, p, times, d, quality=80)
     rows = math.ceil(len(shots) / cols)
     out = ep / "build" / "preview.png"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-pattern_type", "glob", "-i", str(d / "t*.jpg"),
+    # 윈도용 ffmpeg는 -pattern_type glob을 못 쓰므로 번호 순 이름으로 바꿔 넘긴다
+    for i, s in enumerate(shots):
+        s.rename(d / f"p{i:04d}.jpg")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(d / "p%04d.jpg"),
                     "-vf", f"scale=270:-1,tile={cols}x{rows}", "-frames:v", "1", str(out)], check=True)
     print("미리보기 시각(초):", " ".join(f"{t:.1f}" for t in times))
     return out
