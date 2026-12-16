@@ -81,8 +81,25 @@ gemini                                             # 저장소 맨 위에서 실
 
 - 사용자가 브랜치를 정하지 않았으면 `reels/<slug>` 브랜치를 새로 만들어 거기에만 커밋한다.
 - **main에는 커밋하거나 push하지 않는다.** main에 push하면 Cloudflare Worker 배포와 매일 도는 카드 작업이 함께 움직인다.
-- 커밋하는 파일은 `brief.md`, `script.md`, `episode.json`, `stage.html`, `make_audio.py`, `audio/`뿐이다. `build/`, `out/`, `.models/`, `.venv/`, 키가 든 파일은 커밋하지 않는다.
+- 커밋하는 파일은 `brief.md`, `script.md`, `episode.json`, `stage.html`, `make_audio.py`, `audio/`, `media/`뿐이다. `build/`, `out/`, `.models/`, `.venv/`, 키가 든 파일은 커밋하지 않는다.
 - push는 사용자가 하라고 할 때만 한다.
+
+### 8. 생성 그림·영상 (Nano Banana, Veo)
+
+쓰는 곳과 규칙은 `reels/AGENTS.md`의 "생성 그림·영상"을 따른다. Gemini CLI는 이것들을 직접 만들지 않는다(API는 유료다). 사용자가 Gemini 앱(gemini.google.com)에서 만든다.
+
+1. 대본을 쓴 뒤, 생성 장면이 정말 도움이 되는 곳이 있는지 본다. 없으면 이 절을 건너뛴다. 있어도 두 개까지.
+2. `reels/episodes/<slug>/media/prompts.md`에 장면마다 아래를 적는다.
+   - 저장할 파일 이름(`media/hook.mp4`, `media/wafer.png`)과 `episode.json`에서 쓸 이름
+   - 도구: 영상은 Gemini 앱의 "동영상"(Veo, 한 번에 약 8초), 그림은 "이미지"(Nano Banana)
+   - 영어 프롬프트 한 단락. 항상 넣을 것: `vertical 9:16`, `no text, no letters, no logos`, `dark background close to #07080c`, `realistic, soft low-key light`, 영상이면 `slow steady camera move, single continuous shot`
+   - 그 장면이 나오는 줄 id와 화면에 머무는 시간
+3. 사용자에게 프롬프트를 보여 주고 "만들어서 `media/`에 저장하면 이어서 하겠다"고 말한 뒤 기다린다. 이 절에서만은 묻고 기다려도 된다.
+4. 파일이 들어오면 `read_file`로 열어(영상은 `reel.py frames`로 몇 장 찍어서) 글자·로고·이상한 손 모양이 없는지 본다. 있으면 다시 만들어 달라고 한다.
+5. `episode.json`의 `media`에 넣고 무대에서 `R.media`로 그린다. 그 뒤는 평소처럼 검수하고 build한다.
+
+알아 둘 것: 한국의 AI Pro 요금제에서는 Gemini 앱이 만든 그림·영상에 보이는 워터마크가 항상 붙는다(끌 수 있는 것은 AI Ultra뿐). 지우거나 가리려고 자르지 않는다.
+Veo 영상에는 소리도 들어 있지만 릴스에서는 쓰지 않는다. 영상 생성은 사용량을 많이 먹으므로 한 장면에 두세 번 안에 고른다.
 
 ## 보고 형식
 

@@ -57,6 +57,8 @@ SR = 24000
 W, H = 1080, 1920
 CLIP_SR = 4000
 LEAD, TAIL = 0.35, 0.9          # 영상 맨 앞·맨 뒤 여백(초)
+IMAGE_EXT = (".png", ".jpg", ".jpeg", ".webp")
+VIDEO_EXT = (".mp4", ".mov", ".webm")
 CAPTION_MAX = 14                # 자막 한 덩어리의 최대 글자 수(공백 제외)
 BREAKS = ",.?!"
 
@@ -70,6 +72,7 @@ def load_episode(ep: Path) -> dict:
     data.setdefault("bgm", {"type": "pad", "gain": 0.03})
     data.setdefault("stage", "stage.html")
     data.setdefault("waves", [])
+    data.setdefault("media", {})
     for ln in data["lines"]:
         ln.setdefault("say", "")
         ln.setdefault("caption", ln["say"])
@@ -109,6 +112,13 @@ def check(ep: Path) -> list[str]:
     for f in data["waves"]:
         if not (ep / f).is_file():
             errs.append(f"waves: 오디오 파일 없음 ({f})")
+    for name, m in data["media"].items():
+        if not isinstance(m, dict) or not m.get("file"):
+            errs.append(f"media.{name}: file 없음")
+        elif not (ep / m["file"]).is_file():
+            errs.append(f"media.{name}: 파일 없음 ({m['file']})")
+        elif Path(m["file"]).suffix.lower() not in IMAGE_EXT + VIDEO_EXT:
+            errs.append(f"media.{name}: 지원하지 않는 형식 ({m['file']}). 그림은 {IMAGE_EXT}, 영상은 {VIDEO_EXT}")
     return errs
 
 
@@ -596,10 +606,41 @@ def launch(pw):
         return pw.chromium.launch(executable_path=FALLBACK_CHROMIUM)
 
 
+def media_info(ep: Path, fps: int) -> dict:
+    """episode.json의 media(생성 그림·영상)를 무대가 읽을 수 있게 준비한다.
+    영상은 무대의 fps로 프레임을 뽑아 build/media/<이름>/에 JPG로 두고(원본이 바뀌면 다시 뽑는다), 소리는 쓰지 않는다."""
+    out = {}
+    for name, m in load_episode(ep)["media"].items():
+        src = ep / m["file"]
+        probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                                "-of", "csv=p=0:s=x", str(src)], capture_output=True, text=True, check=True)
+        w, h = (int(v) for v in probe.stdout.strip().splitlines()[0].split("x")[:2])
+        if src.suffix.lower() in IMAGE_EXT:
+            out[name] = {"type": "image", "w": w, "h": h, "urls": [src.resolve().as_uri()]}
+            continue
+        d = ep / "build" / "media" / name
+        stamp = d / "source.txt"
+        key = f"{src.resolve()} {src.stat().st_size} {src.stat().st_mtime_ns} {fps}"
+        if not (stamp.is_file() and stamp.read_text(encoding="utf-8") == key):
+            shutil.rmtree(d, ignore_errors=True)
+            d.mkdir(parents=True)
+            # 1080×1920 안에 들어가는 크기로 줄여 둔다(작으면 그대로)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-an", "-vf",
+                            f"fps={fps},scale='min({W},iw)':'min({H},ih)':force_original_aspect_ratio=decrease",
+                            "-q:v", "3", str(d / "f%05d.jpg")], check=True)
+            stamp.write_text(key, encoding="utf-8")
+        frames = sorted(d.glob("f*.jpg"))
+        if not frames:
+            raise SystemExit(f"media.{name}: 영상에서 프레임을 뽑지 못했습니다 ({m['file']})")
+        out[name] = {"type": "video", "w": w, "h": h, "fps": fps, "urls": [f.resolve().as_uri() for f in frames]}
+    return out
+
+
 def stage_data(ep: Path, p: dict) -> str:
     files = [c["file"] for ln in p["lines"] for c in ln["clips"]] + p["waves"]
     reel = {"fps": p["fps"], "total": p["total"], "lines": p["lines"], "captions": p["captions"],
-            "env": envelope(ep, p), "clips": clip_samples(ep, files), "clip_sr": CLIP_SR}
+            "env": envelope(ep, p), "clips": clip_samples(ep, files), "clip_sr": CLIP_SR,
+            "media": media_info(ep, p["fps"])}
     return "window.REEL = " + json.dumps(reel, ensure_ascii=False) + ";"
 
 

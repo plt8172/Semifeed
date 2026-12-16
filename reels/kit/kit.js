@@ -120,7 +120,63 @@
     bar.style.width = (1080 * t) / D.total + "px";
   }
 
+  // ----- 생성 그림·영상 (episode.json의 media) -----
+  // R.media(이름, 클립 안의 시각(초), 상자)를 무대 함수 안에서 부르면 SVG 아래 층에 그린다.
+  // 상자: {x, y, w, h, o(투명도), fit: "cover"(기본, 상자를 채우고 넘치는 곳은 자름) | "contain"(전부 보이게), loop}
+  // 영상은 클립 시각에 맞는 프레임을, 그림은 그대로 그린다. 클립 시각이 영상보다 길면 마지막 프레임에 멈춘다(loop: true면 반복).
+  const M = D.media || {};
+  const cache = new Map();
+  let layer, ctx, draws = [];
+  R.mediaLen = (name) => { const m = M[name]; if (!m) throw new Error("media에 없는 이름: " + name); return m.type === "video" ? m.urls.length / m.fps : Infinity; };
+  R.media = (name, tl = 0, box = {}) => {
+    const m = M[name];
+    if (!m) throw new Error("media에 없는 이름: " + name);
+    let i = 0;
+    if (m.type === "video") {
+      const n = m.urls.length;
+      i = Math.floor(Math.max(tl, 0) * m.fps + 1e-6);
+      i = box.loop ? i % n : Math.min(i, n - 1);
+    }
+    draws.push({ url: m.urls[i], x: 0, y: 0, w: 1080, h: 1920, o: 1, fit: "cover", ...box });
+  };
+  function load(url) {
+    if (!cache.has(url)) {
+      const img = new Image();
+      img.src = url;
+      cache.set(url, img.decode().then(() => img));
+      if (cache.size > 120) cache.delete(cache.keys().next().value);
+    }
+    return cache.get(url);
+  }
+  async function paint(list) {
+    const imgs = await Promise.all(list.map((d) => load(d.url)));
+    if (!layer) {
+      layer = document.createElement("canvas");
+      layer.width = 1080; layer.height = 1920;
+      layer.style.cssText = "position:absolute;left:0;top:0";
+      document.body.prepend(layer);
+      ctx = layer.getContext("2d");
+    }
+    ctx.clearRect(0, 0, 1080, 1920);
+    list.forEach((d, k) => {
+      const img = imgs[k], iw = img.naturalWidth, ih = img.naturalHeight;
+      const s = d.fit === "contain" ? Math.min(d.w / iw, d.h / ih) : Math.max(d.w / iw, d.h / ih);
+      const sw = d.w / s, sh = d.h / s;
+      ctx.save();
+      ctx.globalAlpha = R.clamp(d.o);
+      if (d.fit === "contain") ctx.drawImage(img, d.x + (d.w - iw * s) / 2, d.y + (d.h - ih * s) / 2, iw * s, ih * s);
+      else ctx.drawImage(img, (iw - sw) / 2, (ih - sh) / 2, sw, sh, d.x, d.y, d.w, d.h);
+      ctx.restore();
+    });
+  }
+
   R.stage = function (fn) {
-    window.seek = (t) => { fn(t, R); chrome(t); };
+    // 그림·영상을 쓰면 seek이 Promise를 돌려주고, 렌더러는 그림이 다 그려질 때까지 기다렸다 캡처한다
+    window.seek = (t) => {
+      draws = [];
+      fn(t, R);
+      chrome(t);
+      if (draws.length || layer) return paint(draws.filter((d) => d.o > 0));
+    };
   };
 })();
