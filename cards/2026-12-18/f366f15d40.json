@@ -1,0 +1,35 @@
+{
+  "id": "f366f15d40",
+  "link": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2026-12-18T03:09+09:00",
+  "headline": "美 전력망 \"데이터센터 탓 내년 여름 순환정전 가능\"",
+  "bullets": [
+    "美 최대 전력망 운영사 PJM, 2027년 여름 순환정전 경고",
+    "데이터센터 수요에 1분기 도매 전력값 1년 새 75.5% 상승",
+    "새 데이터센터 전력 줄이거나 비상발전 전환시킬 권한 요구"
+  ],
+  "caption": "美 전력망 \"데이터센터 탓 내년 여름 순환정전 가능\"\n\n미국 13개 주와 워싱턴 D.C.에 전기를 공급하는 전력망 운영사 PJM이 이르면 2027년 여름 일부 지역에서 순환정전이 일어날 수 있다고 경고했습니다. 순환정전은 전기가 모자랄 때 지역을 돌아가며 잠깐씩 전기를 끊는 조치입니다. PJM 관할에는 세계 최대 데이터센터 밀집지인 북버지니아가 있는데, 데이터센터는 1년 내내 24시간 거의 같은 양의 전기를 씁니다. 수요가 빠르게 늘면서 2026년 1분기 도매 전력 가격은 1년 전보다 75.5% 올랐고, 발전소와 송전망 건설이 이를 따라가지 못하고 있습니다. 이에 PJM은 가정이 정전되기 전에 새로 들어오는 대형 데이터센터의 전력 사용을 줄이거나 자체 비상발전기로 돌리도록 지시할 수 있는 상시 권한을 달라고 요구했습니다.\n\n출처: The Register\nhttps://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437\n\n#반도체 #semiconductor #데이터센터 #전력망 #정전 #AI인프라 #전력",
+  "photo_queries": [
+    "electricity pylons sunset",
+    "power plant cooling tower",
+    "city lights night"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4535760",
+    "query": "power plant cooling tower",
+    "file": "f366f15d40.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd3bd864c8ee9ed2deeb0f276d3e2be09cb5a95cc7a615e732f7fe1ae9dea3e3579cbbc0c02726ca32419bc7fe30f4b0850865bc130caedb82b85f41620351edc_1280.jpg",
+    "page_url": "https://pixabay.com/photos/nuclear-power-plant-rhine-flow-4535760/",
+    "photographer": "distelAPPArath",
+    "photographer_url": "https://pixabay.com/users/distelAPPArath-2726923/",
+    "alt": "nuclear power plant, rhine, flow, nuclear power, atomic energy, smoke, steam, industrial, energy, power supply, electricity, nuclear reactor, backlighting, nuclear power, nuclear power, nuclear power, nuclear power, smoke, smoke, industrial, energy, energy, energy, energy, energy, nuclear reactor",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: distelAPPArath / Pixabay"
+  }
+}

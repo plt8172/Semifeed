@@ -1,0 +1,35 @@
+{
+  "id": "f526fee0a9",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=66995",
+  "source": "디일렉",
+  "category": "기업·실적",
+  "published_at": "2026-12-18T07:55+09:00",
+  "headline": "AI 데이터센터 덕에 전력기기 3사 주문 44조원 쌓였다",
+  "bullets": [
+    "효성중공업·HD현대일렉트릭·LS일렉트릭 수주잔고 44조원",
+    "작년 말 29조8천억원에서 9개월 새 48.2% 늘어",
+    "AI 데이터센터·전력망 투자 늘며 변압기 수요 커져"
+  ],
+  "caption": "AI 데이터센터 덕에 전력기기 3사 주문 44조원 쌓였다\n\n국내 전력기기 대표 3사인 효성중공업, HD현대일렉트릭, LS일렉트릭이 앞으로 만들어 넘겨야 할 주문, 즉 수주잔고가 올해 3분기 말 44조1318억원으로 늘었습니다. 지난해 말 29조7790억원보다 48.2% 많은 규모입니다. AI 데이터센터는 전기를 하루 종일 대량으로 쓰기 때문에, 전기를 공장이나 건물에 맞는 전압으로 바꿔 주는 대형 변압기와 전선 수요가 함께 늘고 있습니다. 디일렉이 국내 전력기기 기업 17곳의 3분기 실적을 분석한 결과, 송변전·배전·전선 분야 9개 기업은 모두 1년 전보다 영업이익이 늘었습니다. 효성중공업은 9개월 만에 수주잔고가 10조원 넘게 늘었고, LS전선의 수주잔고도 31% 증가했습니다. 반면 수배전반 업체들은 기업별로 실적 차이가 컸습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=66995\n\n#반도체 #semiconductor #전력기기 #변압기 #전선 #데이터센터 #전력망",
+  "photo_queries": [
+    "power transformer substation",
+    "electric cable reels",
+    "transformer factory"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7519979",
+    "query": "power transformer substation",
+    "file": "f526fee0a9.photo.jpg",
+    "download_url": "https://pixabay.com/get/g7f15064dd8a4c325e8725d664391881ebd0560d6e20cb54b55b749cbaedc13d9c8c12c1bbe668a0e91359e767247455f9cbf40082bafe54e6dd8d97dd7f37aa3_1280.jpg",
+    "page_url": "https://pixabay.com/photos/power-plant-industry-installation-7519979/",
+    "photographer": "Camera-man",
+    "photographer_url": "https://pixabay.com/users/Camera-man-16096197/",
+    "alt": "power plant, industry, installation, electricity supply, electricity, energy problem, distribution, supplying, power, energy production, energy crisis, power plant, power plant, power plant, power plant, power plant, energy crisis, energy crisis",
+    "width": 4016,
+    "height": 2677,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Camera-man / Pixabay"
+  }
+}

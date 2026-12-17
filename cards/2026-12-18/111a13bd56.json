@@ -1,0 +1,35 @@
+{
+  "id": "111a13bd56",
+  "link": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
+  "source": "EE Times",
+  "category": "메모리",
+  "published_at": "2026-12-17T19:57+09:00",
+  "headline": "애플, 85억달러 메모리 계약…美 공장서 만든다",
+  "bullets": [
+    "마이크론, 美 버지니아 공장서 애플용 LPDDR5X 생산",
+    "애플 자체 5G 모뎀용, 2028년부터 2030년 이후까지 공급",
+    "메모리 품귀로 값 오르자 장기 물량 확보 나서"
+  ],
+  "caption": "애플, 85억달러 메모리 계약…美 공장서 만든다\n\n애플이 마이크론과 85억달러 규모의 장기 메모리 공급 계약을 맺었습니다. 마이크론은 미국 버지니아주 매너서스 공장에서 LPDDR5X를 만들어 애플이 직접 설계하는 5G 통신 모뎀에 공급합니다. LPDDR5X는 스마트폰처럼 배터리로 움직이는 기기에 쓰는 저전력 D램이고, 모뎀은 휴대폰이 통신망에 접속하게 해 주는 칩입니다. 생산은 2028년 시작해 2030년 이후까지 이어질 예정입니다. 배경에는 AI 서버가 메모리를 대거 가져가면서 생긴 품귀가 있습니다. 애플은 올해 메모리 가격 때문에 최신 아이폰 값을 올렸고, 이번 계약으로 여러 해에 걸쳐 물량을 확보하려는 것입니다. 마이크론으로서는 AI에 쏠린 사업을 소비자 기기 쪽으로 넓히는 의미가 있고, 미국 안에서 반도체 공급망을 갖추려는 정부 방침과도 맞닿아 있습니다.\n\n출처: EE Times\nhttps://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/\n\n#반도체 #semiconductor #메모리 #D램 #애플 #마이크론 #스마트폰",
+  "photo_queries": [
+    "smartphone teardown components",
+    "cell tower antenna",
+    "memory chip closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1270871",
+    "query": "cell tower antenna",
+    "file": "111a13bd56.photo.jpg",
+    "download_url": "https://pixabay.com/get/gf17d7b789f77334be652b87f88b45e4761c6418a09010d1516fa8053086c1bea888fc45eb94979ab58b8b41dbb514f1b4725819136dc266119d4cf16cada8421_1280.jpg",
+    "page_url": "https://pixabay.com/photos/radio-tower-wireless-antenna-1270871/",
+    "photographer": "652234",
+    "photographer_url": "https://pixabay.com/users/652234-652234/",
+    "alt": "telecommunication, cell-tower, antenna, mast, transmitter, broadcast, wireless, signal, network, communication, microwave, relay, infrastructure, technology, steel, lattice, tower, sky, cloud, outdoor",
+    "width": 4496,
+    "height": 3373,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 652234 / Pixabay"
+  }
+}

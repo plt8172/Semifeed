@@ -1,0 +1,35 @@
+{
+  "id": "ab34291791",
+  "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-18T05:30+09:00",
+  "headline": "美 장관 \"엔비디아 칩, 서버업체 거쳐 中 밀수됐을 것\"",
+  "bullets": [
+    "러트닉 상무장관, 상원 청문회서 AI 칩 밀수 경로 설명",
+    "엔비디아→델·슈퍼마이크로 등 서버 조립사→중간 업체 추정",
+    "구매 업체가 일부를 빼돌리는 방식이 단속 대상이라 밝혀"
+  ],
+  "caption": "美 장관 \"엔비디아 칩, 서버업체 거쳐 中 밀수됐을 것\"\n\n하워드 러트닉 미국 상무장관이 상원 은행위원회의 AI 칩 밀수 청문회에서, 중국으로 흘러간 엔비디아 칩은 엔비디아가 직접 판 것이 아닐 가능성이 크다고 말했습니다. 그는 칩이 델이나 슈퍼마이크로처럼 AI 칩을 서버 완제품으로 조립하는 회사에 먼저 팔리고, 이후 여러 회사를 거쳐 해외로 넘어갔을 것이라고 설명했습니다. 다만 델이나 슈퍼마이크로가 밀수범이냐는 질문에는 아니라고 답했습니다. 예를 들어 데이터센터 업체가 서버 100대를 사서 95대는 쓰고 5대를 빼돌리는 식이며, 이런 경우를 잡으려 한다는 것입니다. 미국은 첨단 AI 칩의 중국 수출을 막고 있지만 밀수 적발이 이어지고 있어, 이날 의원들은 상무부의 수출 통제가 제대로 작동하지 않는다고 강하게 비판했습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed\n\n#반도체 #semiconductor #AI칩 #엔비디아 #수출통제 #미중갈등 #밀수",
+  "photo_queries": [
+    "server shipping crates",
+    "cargo container port",
+    "gpu server chassis"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "6631117",
+    "query": "cargo container port",
+    "file": "ab34291791.photo.jpg",
+    "download_url": "https://pixabay.com/get/g32fe62b53745c23f0d29ed8d6d13f41a738019ffce200a726c60a039e63a5832eeb57caefe54c85963ec173db563e92fa13077f7d110858df7eee2813465b535_1280.jpg",
+    "page_url": "https://pixabay.com/photos/container-ship-container-transport-6631117/",
+    "photographer": "dendoktoor",
+    "photographer_url": "https://pixabay.com/users/dendoktoor-14802912/",
+    "alt": "container ship, container transport, seagoing vessel, boat, vessel, freighter, means of transport sea containers, transport, container ship, container ship, container ship, container ship, container ship, boat, vessel, transport, transport",
+    "width": 5417,
+    "height": 3611,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: dendoktoor / Pixabay"
+  }
+}

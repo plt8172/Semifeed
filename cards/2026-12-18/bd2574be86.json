@@ -1,0 +1,35 @@
+{
+  "id": "bd2574be86",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+  "source": "Tom's Hardware",
+  "category": "패키징",
+  "published_at": "2026-12-18T05:00+09:00",
+  "headline": "마이크론, 250억달러 들여 美에 AI 메모리 조립 공장",
+  "bullets": [
+    "美 뉴욕주 마시에 HBM 패키징 공장 건설, 2031년 가동 목표",
+    "일자리 1만8000개 예상…美 두 번째 HBM 패키징 공장",
+    "미국산 메모리 웨이퍼를 해외 안 거치고 바로 완성품으로"
+  ],
+  "caption": "마이크론, 250억달러 들여 美에 AI 메모리 조립 공장\n\n미국 메모리 반도체 회사 마이크론이 뉴욕주 마시에 250억달러를 들여 HBM 패키징 공장을 짓겠다고 발표했습니다. HBM(고대역폭메모리)은 D램을 여러 층 쌓아 데이터를 한꺼번에 많이 주고받게 만든 메모리로, AI 서버의 핵심 부품입니다. 패키징은 완성된 칩을 쌓고 연결해 실제로 쓸 수 있는 부품으로 만드는 공정입니다. 지금까지는 미국에서 메모리 웨이퍼를 만들어도 이 공정을 위해 해외로 보냈다가 다시 들여와야 했는데, 새 공장이 생기면 미국 안에서 마무리할 수 있게 됩니다. 공장은 2031년 생산을 시작해 일자리 1만8000개를 만들 것으로 예상되며, SK하이닉스의 인디애나 공장에 이어 미국에서 발표된 두 번째 HBM 패키징 공장입니다. 마이크론은 2028년까지 울프스피드의 클린룸을 빌려 시험 생산 라인도 만들 계획입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs\n\n#반도체 #semiconductor #HBM #메모리 #패키징 #마이크론 #AI반도체",
+  "photo_queries": [
+    "semiconductor cleanroom",
+    "chip die bonding",
+    "integrated circuit chips tray"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "89049",
+    "query": "integrated circuit chips tray",
+    "file": "bd2574be86.photo.jpg",
+    "download_url": "https://pixabay.com/get/g9307ef52ff4ce9a4108c49dcefaa269167ceec0b4198d8899771e73f17ad66cb1679df46b9b83a35543f2feb008ea530_1280.jpg",
+    "page_url": "https://pixabay.com/photos/main-board-computer-chips-89049/",
+    "photographer": "Republica",
+    "photographer_url": "https://pixabay.com/users/Republica-24347/",
+    "alt": "circuit-board, microchip, processor, semiconductor, electronics, motherboard, computer, hardware, pcb, integrated-circuit, chip, component, solder, trace, resistor, capacitor, technology, macro, closeup, green",
+    "width": 1600,
+    "height": 1150,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Republica / Pixabay"
+  }
+}
