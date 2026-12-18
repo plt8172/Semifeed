@@ -1,0 +1,35 @@
+{
+  "id": "ce2edaf081",
+  "link": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+  "source": "The Register",
+  "category": "기업·실적",
+  "published_at": "2026-12-18T22:29+09:00",
+  "headline": "퀄컴, 24억달러에 산 데이터센터 칩 회사 감원",
+  "bullets": [
+    "알파웨이브 인수 1년 만에 옛 직원 약 5% 감원",
+    "\"큰 감원 없다\"던 인수 당시 설명과 달라",
+    "美 샌디에이고 등에서도 500명 넘게 감원 준비"
+  ],
+  "caption": "퀄컴, 24억달러에 산 데이터센터 칩 회사 감원\n\n스마트폰 칩으로 유명한 미국 반도체 회사 퀄컴이 1년 전 24억달러에 인수한 영국 반도체 회사 알파웨이브 출신 직원 약 5%를 감원한다고 런던증권거래소 공시를 통해 밝혔습니다. 알파웨이브는 칩과 칩, 서버와 서버 사이에서 데이터를 빠르게 주고받게 하는 유선 연결 기술과 칩렛(여러 작은 칩을 이어 붙여 하나처럼 쓰는 방식)을 전문으로 하는 회사로, 퀄컴 데이터센터 사업의 중심이 되어 왔습니다. 퀄컴은 인수 당시 일부 관리 업무 외에는 큰 감원을 예상하지 않는다고 했지만, 회사 전체의 인력 감축 계획에 따라 입장을 바꿨습니다. 퀄컴은 캘리포니아주에서도 샌디에이고 442명, 샌타클래라 카운티 75명 등 500명 넘는 감원을 준비하고 있습니다. 퀄컴은 감원이 인수의 근본 목적에는 영향을 주지 않는다고 밝혔으며, 전 세계에서 몇 명이 영향을 받는지는 공개하지 않았습니다. 퀄컴은 2018년 서버 칩 시장에서 물러났다가 알파웨이브 인수와 함께 데이터센터 사업에 다시 뛰어들었는데, 주력인 스마트폰 칩 사업은 최근 어려움을 겪고 있습니다.\n\n출처: The Register\nhttps://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696\n\n#반도체 #semiconductor #퀄컴 #데이터센터 #칩렛 #알파웨이브 #반도체산업",
+  "photo_queries": [
+    "fiber optic transceiver",
+    "data center corridor",
+    "chip on circuit board"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2476790",
+    "query": "data center corridor",
+    "file": "ce2edaf081.photo.jpg",
+    "download_url": "https://pixabay.com/get/gdf593bb90e06e90ff1359eb392b90ba950e7f0e10c54c415137639b7bdbf2dd1e935877c740e5a123f486aa7433e67ff09a782ad6c40505dacd676ff9df57cb1_1280.jpg",
+    "page_url": "https://pixabay.com/photos/data-center-engine-room-2476790/",
+    "photographer": "Akela999",
+    "photographer_url": "https://pixabay.com/users/Akela999-5825566/",
+    "alt": "battery, battery-bank, backup-power, ups, server-room, data-center, rack, power-storage, energy-storage, industrial, technology, infrastructure, electricity, telecom, engineering, equipment, network, maintenance, interior, corridor",
+    "width": 4096,
+    "height": 2160,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Akela999 / Pixabay"
+  }
+}

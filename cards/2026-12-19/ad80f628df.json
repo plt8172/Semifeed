@@ -1,0 +1,35 @@
+{
+  "id": "ad80f628df",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67085",
+  "source": "디일렉",
+  "category": "메모리",
+  "published_at": "2026-12-18T18:25+09:00",
+  "headline": "키옥시아, 도시바 필리핀 SSD 공장·직원 1400명 인수",
+  "bullets": [
+    "도시바 필리핀 법인의 SSD 생산사업 지분 100% 인수",
+    "日 언론 \"인수금액 300억엔 이상\"…내년 11월 완료",
+    "AI 수요 늘자 맡기던 SSD 조립을 직접 하기로"
+  ],
+  "caption": "키옥시아, 도시바 필리핀 SSD 공장·직원 1400명 인수\n\n일본 메모리 반도체 회사 키옥시아가 도시바의 필리핀 SSD 조립사업을 인수하는 계약을 맺었습니다. SSD는 컴퓨터와 서버에 데이터를 저장하는 장치로, 키옥시아가 만드는 낸드플래시(저장장치용 메모리)가 핵심 부품으로 들어갑니다. 키옥시아는 원래 도시바의 메모리 사업부였다가 2018년 독립했는데, 그때 필리핀 공장은 도시바에 남았고 이후 키옥시아는 데이터센터·기업용 SSD 조립을 이 공장에 맡겨 왔습니다. 이 공장이 키옥시아 SSD 조립 외주 물량의 절반가량을 담당하고 있습니다. AI 인프라용 SSD 수요가 늘자 키옥시아는 맡기던 조립 공정을 직접 운영해 생산을 더 유연하게 조절하려는 것입니다. 인수는 내년 11월 완료될 예정이며 직원 약 1400명도 함께 넘어가고, 일본 니혼게이자이신문은 인수금액을 300억엔 이상으로 추정했습니다. 도시바는 이 사업을 정리하고 데이터센터용 대용량 하드디스크(HDD) 사업에 집중합니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67085\n\n#반도체 #semiconductor #SSD #낸드 #메모리 #키옥시아 #도시바",
+  "photo_queries": [
+    "solid state drive",
+    "electronics assembly line",
+    "hard disk drives stack"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5180870",
+    "query": "hard disk drives stack",
+    "file": "ad80f628df.photo.jpg",
+    "download_url": "https://pixabay.com/get/g1da6b4d200337a816bd41f5ff2e5fcb9a1ed5c8d3268ca4361640520c71c2001de5d8e23a835bc671eb3d98f70f602dd1af26cda5b6df7e5a0b0af054763aae2_1280.jpg",
+    "page_url": "https://pixabay.com/photos/connection-data-detail-device-5180870/",
+    "photographer": "ds_30",
+    "photographer_url": "https://pixabay.com/users/ds_30-1795490/",
+    "alt": "connection, data, detail, device, digital, hardware, information, integrated, megabytes, microchip, microcircuit, microprocessor, technology, board, bobbin, capacitor, capacitors, card, cards, chip, chipset, circuit, circuits, complexity, components",
+    "width": 3008,
+    "height": 2000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: ds_30 / Pixabay"
+  }
+}

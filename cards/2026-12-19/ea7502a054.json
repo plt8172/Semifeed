@@ -1,0 +1,35 @@
+{
+  "id": "ea7502a054",
+  "link": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
+  "source": "TrendForce",
+  "category": "AI·설계",
+  "published_at": "2026-12-18T15:24+09:00",
+  "headline": "칩 설계 상위 10곳 매출 81% 급증, 엔비디아가 65%",
+  "bullets": [
+    "3분기 세계 10대 팹리스 매출 1685억7000만달러",
+    "엔비디아 1090억달러로 104% 늘어…브로드컴 2위",
+    "AI GPU·맞춤형 칩·네트워크 칩 수요가 성장 견인"
+  ],
+  "caption": "칩 설계 상위 10곳 매출 81% 급증, 엔비디아가 65%\n\n시장조사업체 트렌드포스에 따르면 올해 3분기 세계 상위 10개 팹리스 기업의 매출 합계가 1685억7000만달러로 1년 전보다 81% 늘었습니다. 팹리스는 공장 없이 반도체를 설계만 하고 생산은 TSMC 같은 파운드리에 맡기는 회사를 말합니다. 1위 엔비디아는 매출 약 1090억8000만달러로 104% 늘어 상위 10곳 매출의 65% 가까이를 차지했고, 새 AI 칩 '베라 루빈'이 출시 첫 분기에만 200억달러를 벌었습니다. 2위 브로드컴은 구글 같은 고객사를 위해 맞춤형 AI 칩(XPU)을 만들어 주는 사업 덕에 246억달러가 넘는 매출을 냈고, 3위는 AMD였습니다. AI 데이터센터가 늘면서 칩뿐 아니라 칩끼리 데이터를 주고받게 하는 네트워크 칩 회사들도 함께 성장했습니다. 다만 트렌드포스는 미국이 첨단 칩 수출 통제를 원격 접속으로까지 넓힌 것이 앞으로 데이터센터 건설에 영향을 줄 수 있고, PC·스마트폰용 칩 회사들은 메모리 가격 상승 때문에 단기적으로 어려움을 겪을 수 있다고 봤습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261218-13365.html\n\n#반도체 #semiconductor #팹리스 #AI반도체 #엔비디아 #브로드컴 #칩설계",
+  "photo_queries": [
+    "graphics card gpu",
+    "processor socket closeup",
+    "network switch ports"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "424812",
+    "query": "processor socket closeup",
+    "file": "ea7502a054.photo.jpg",
+    "download_url": "https://pixabay.com/get/g4b0177a5cefc954efd524296138f2104f4f1a06e95391bc14d6a1ba95222828bb2eff46d8605749ff76816de7b3ae9f7cf7f44c7eccdaf6566fbc3c7783b69bf_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cpu-processor-computer-chip-pc-424812/",
+    "photographer": "TobiasD",
+    "photographer_url": "https://pixabay.com/users/TobiasD-206193/",
+    "alt": "cpu, processor, microchip, chip, computer, hardware, semiconductor, silicon, circuit, technology, electronic, component, socket, pin, contact, gold, macro, closeup, motherboard, computing",
+    "width": 3968,
+    "height": 2232,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: TobiasD / Pixabay"
+  }
+}

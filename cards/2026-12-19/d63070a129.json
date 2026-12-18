@@ -1,0 +1,35 @@
+{
+  "id": "d63070a129",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67079",
+  "source": "디일렉",
+  "category": "패키징",
+  "published_at": "2026-12-18T18:04+09:00",
+  "headline": "대덕전자, 반도체 기판 증설에 올해만 1.8조원 쏟는다",
+  "bullets": [
+    "5040억원 추가 투자 공시…올해 누적 1조8290억원",
+    "FC-BGA·FC-CSP·메모리 기판 생산능력 확충",
+    "증설 끝나면 기판 생산능력 기존보다 20~30% 증가"
+  ],
+  "caption": "대덕전자, 반도체 기판 증설에 올해만 1.8조원 쏟는다\n\n국내 인쇄회로기판 업체 대덕전자가 반도체 기판 생산설비에 5040억원을 추가로 투자한다고 공시했습니다. 반도체 기판은 칩을 올려 메인보드와 전기 신호를 주고받게 해 주는 받침판으로, 칩이 고성능일수록 더 정밀하고 층이 많은 기판이 필요합니다. 대덕전자는 올해 5월, 7월, 10월에 이어 이번까지 네 차례에 걸쳐 1조8290억원의 시설 투자를 결정했으며, 이는 2020년부터 고성능 칩용 기판(FC-BGA) 사업에 들인 5400억원의 3배가 넘습니다. 이렇게 투자를 늘리는 것은 AI 반도체를 중심으로 기판 수요가 급증했기 때문이며, 회사는 여러 글로벌 빅테크와 장기공급계약을 협의한 것으로 알려졌습니다. 경기도 안산과 시흥 사업장에 설비를 넣어 새 FC-BGA 라인은 내년 2분기, 스마트폰·메모리용 기판(FC-CSP) 라인은 내년 3분기 가동을 목표로 합니다. 투자가 모두 끝나면 기판 생산능력이 지금보다 20~30% 늘어날 것으로 회사는 보고 있습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67079\n\n#반도체 #semiconductor #반도체기판 #FCBGA #패키징 #대덕전자 #PCB",
+  "photo_queries": [
+    "bga chip package",
+    "pcb drilling machine",
+    "circuit board inspection"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "648598",
+    "query": "circuit board inspection",
+    "file": "d63070a129.photo.jpg",
+    "download_url": "https://pixabay.com/get/gad7390edf7bbeff02ce3d30d8152f8bdd7c238b0944966a0aa57bef946ce1be3ea27596b643f7a4f74244e22bb65dc4a1ba96fd7d362b29cddda51b022b72670_1280.jpg",
+    "page_url": "https://pixabay.com/photos/camera-circuit-boards-electronics-648598/",
+    "photographer": "beear",
+    "photographer_url": "https://pixabay.com/users/beear-797783/",
+    "alt": "camera, circuit-board, electronics, disassembled, open, close-up, technology, repair, lens, sensor, wire, component, device, macro, hardware, module, engineering, inspection, recycling, broken",
+    "width": 3888,
+    "height": 2592,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: beear / Pixabay"
+  }
+}

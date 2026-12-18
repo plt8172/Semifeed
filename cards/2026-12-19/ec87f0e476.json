@@ -1,0 +1,35 @@
+{
+  "id": "ec87f0e476",
+  "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+  "source": "Tom's Hardware",
+  "category": "메모리",
+  "published_at": "2026-12-19T06:00+09:00",
+  "headline": "마이크론 매출 366% 급증, 2028년 물량도 절반 팔렸다",
+  "bullets": [
+    "석 달 매출 636억달러, 순이익 472억달러 기록",
+    "매출총이익률 86.7%…메모리 가격 오른 덕",
+    "CEO \"D램·낸드 공급 부족, 2028년쯤까지 계속\""
+  ],
+  "caption": "마이크론 매출 366% 급증, 2028년 물량도 절반 팔렸다\n\n미국 메모리 반도체 회사 마이크론이 2027회계연도 1분기(석 달) 매출 636억달러를 기록했다고 발표했습니다. 1년 전 같은 기간 136억달러에서 366% 늘어난 것이고, 순이익은 472억달러, 매출총이익률은 86.7%에 이르렀습니다. 이렇게 실적이 뛴 것은 AI 데이터센터가 메모리를 대량으로 사들이면서 공급이 부족해지고 가격이 크게 올랐기 때문입니다. 특히 HBM(고대역폭메모리, D램을 여러 층 쌓아 AI 서버에 쓰는 메모리)은 내년 물량까지 거의 다 팔렸고, 2028년에 공급할 수 있는 양의 절반가량도 이미 판매됐다고 합니다. 산자이 메로트라 CEO는 D램과 낸드플래시(저장장치용 메모리) 부족이 2028년 무렵까지 이어질 것이라고 말했습니다. 메모리를 사야 하는 기업과 소비자에게는 비싼 가격과 물량 부족이 당분간 계속된다는 뜻이며, 마이크론은 스마트폰 업체에 파는 물량은 줄어들 것으로 예상했습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028\n\n#반도체 #semiconductor #메모리 #D램 #HBM #마이크론 #AI반도체",
+  "photo_queries": [
+    "ram memory modules",
+    "silicon wafer semiconductor",
+    "server memory slots"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4813085",
+    "query": "ram memory modules",
+    "file": "ec87f0e476.photo.jpg",
+    "download_url": "https://pixabay.com/get/g85449a8e7bc13a25412ebec4e362e6657e8dcfd19d4908c90063a0bc01c3fd5afd43ff689aa2ebb60bfafe853ceff534acdd24d95ba6bd4dda2c0025509f2004_1280.jpg",
+    "page_url": "https://pixabay.com/photos/memory-ram-computer-technology-4813085/",
+    "photographer": "LAWJR",
+    "photographer_url": "https://pixabay.com/users/LAWJR-4448871/",
+    "alt": "memory, ram, computer, technology, electronics, electronic, chip, module, circuit, board, chips, ddr3, data, digital, hardware, brown computer, brown laptop, brown data, brown memory, ram, ram, ram, ram, ram, ddr3",
+    "width": 5184,
+    "height": 3888,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: LAWJR / Pixabay"
+  }
+}
