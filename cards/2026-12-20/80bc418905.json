@@ -1,0 +1,35 @@
+{
+  "id": "80bc418905",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67094",
+  "source": "디일렉",
+  "category": "메모리",
+  "published_at": "2026-12-19T14:56+09:00",
+  "headline": "삼성전자, 1년 만에 D램 매출 세계 1위 되찾을 전망",
+  "bullets": [
+    "카운터포인트, 올해 D램 점유율 삼성 38%·SK하이닉스 28% 전망",
+    "지난해엔 SK하이닉스가 HBM 앞세워 35%로 1위",
+    "HBM 점유율 격차도 1년 새 33%p→9%p로 좁혀져"
+  ],
+  "caption": "삼성전자, 1년 만에 D램 매출 세계 1위 되찾을 전망\n\nD램은 컴퓨터·스마트폰·서버가 작업 중인 데이터를 잠시 담아 두는 메모리 반도체입니다. 시장조사업체 카운터포인트리서치는 올해 세계 D램 시장에서 삼성전자가 매출 점유율 38%로 SK하이닉스(28%)를 제치고 연간 1위를 되찾을 것으로 내다봤습니다. 지난해에는 SK하이닉스가 35%로 삼성전자(34%)를 앞섰는데, AI 칩에 들어가는 고대역폭메모리(HBM, D램을 여러 층 쌓아 데이터를 빠르게 주고받게 만든 메모리)에서 앞선 덕분이었습니다. 삼성전자는 지난해 4분기 분기 1위를 되찾은 뒤 올해 3분기까지 4개 분기 연속 1위를 지켰고, HBM 점유율도 35%로 높여 SK하이닉스(44%)와의 격차를 9%p까지 좁혔습니다. 중국 창신메모리(CXMT)의 점유율도 9%로 오를 전망입니다. 카운터포인트는 미국의 대중국 규제와 수요 둔화 우려가 있지만 메모리 공급 부족과 가격 상승은 이어질 것으로 봤습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67094\n\n#반도체 #semiconductor #D램 #메모리 #HBM #삼성전자 #SK하이닉스",
+  "photo_queries": [
+    "memory chips closeup",
+    "silicon wafer semiconductor",
+    "semiconductor cleanroom"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1137487",
+    "query": "memory chips closeup",
+    "file": "80bc418905.photo.jpg",
+    "download_url": "https://pixabay.com/get/g56d64b6a610ba670a21fc9a04f304832958ae650cbb0bc560cd64cb3b291d7691161533d7dc0db5ae26a857363e3a1c5422efd4d6d6fa1ccd0781301a5518856_1280.jpg",
+    "page_url": "https://pixabay.com/photos/tech-ram-gpu-technology-computer-1137487/",
+    "photographer": "Recklessstudios",
+    "photographer_url": "https://pixabay.com/users/Recklessstudios-1884442/",
+    "alt": "circuit-board, motherboard, microchip, chip, processor, memory, ram, hardware, electronics, computer, pcb, component, technology, semiconductor, closeup, macro, silicon, solder, board, integrated-circuit",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Recklessstudios / Pixabay"
+  }
+}

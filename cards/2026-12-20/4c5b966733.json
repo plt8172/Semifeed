@@ -1,0 +1,35 @@
+{
+  "id": "4c5b966733",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67092",
+  "source": "디일렉",
+  "category": "패키징",
+  "published_at": "2026-12-19T14:52+09:00",
+  "headline": "삼성전기, 엔비디아 차세대 AI 칩 기판 발주 받았다",
+  "bullets": [
+    "루빈 GPU용 FC-BGA 샘플 투입식 열고 발주 공식화",
+    "샘플 검증 거쳐 내년 하반기 양산 돌입 계획",
+    "세종·베트남 기판 공장 증설에 약 8조원 투자"
+  ],
+  "caption": "삼성전기, 엔비디아 차세대 AI 칩 기판 발주 받았다\n\n삼성전기가 엔비디아의 차세대 AI 칩(GPU) '루빈'에 들어갈 반도체 기판 샘플 생산을 시작하고, 엔비디아의 발주를 공식화했습니다. FC-BGA는 칩과 메인보드를 이어 주는 반도체 패키지 기판으로, AI 칩처럼 고성능 칩일수록 중요성이 커지는 부품입니다. 18일 세종사업장에서 열린 샘플 투입식에는 엔비디아 부사장 등이 직접 찾아 신공장 건설 현장을 둘러봤고, 샘플 검증을 거쳐 내년 하반기 양산에 들어갈 계획입니다. 두 회사는 앞서 공동 투자로 세종·부산에 AI 반도체용 기판 전용 라인을 짓기로 했고, 협력 범위를 전자기기 필수 부품인 적층세라믹커패시터(MLCC)까지 넓혔습니다. 삼성전기는 세종과 베트남 공장 증설에 약 8조원을 투자하고 있으며, 2028년에는 엔비디아용 물량이 전체 기판 생산능력의 상당 부분을 차지할 것으로 예상됩니다. AI 칩 수요가 칩을 받쳐 주는 기판 같은 부품 업체로까지 이어지고 있다는 뜻입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67092\n\n#반도체 #semiconductor #패키징 #기판 #FCBGA #삼성전기 #엔비디아 #AI반도체",
+  "photo_queries": [
+    "chip package substrate",
+    "bga solder balls",
+    "pcb factory production"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "453758",
+    "query": "chip package substrate",
+    "file": "4c5b966733.photo.jpg",
+    "download_url": "https://pixabay.com/get/gbe8632869b2705a8adf9cc87a778889fd7b05913305b9bcf5ec4567bdb6d67a0c6a7c1d047eed650247a4cee8074c75f7e86ad5cef212f135b8ee104ebe376b0_1280.jpg",
+    "page_url": "https://pixabay.com/photos/board-electronics-computer-453758/",
+    "photographer": "blickpixel",
+    "photographer_url": "https://pixabay.com/users/blickpixel-52945/",
+    "alt": "circuit-board, printed-circuit-board, pcb, electronics, microchip, chip, circuit, trace, solder, solder-point, motherboard, hardware, technology, computer, processor, green, macro, closeup, engineering, connection",
+    "width": 2250,
+    "height": 1529,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: blickpixel / Pixabay"
+  }
+}

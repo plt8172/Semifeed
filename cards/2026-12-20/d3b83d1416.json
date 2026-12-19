@@ -1,0 +1,35 @@
+{
+  "id": "d3b83d1416",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+  "source": "Tom's Hardware",
+  "category": "파운드리",
+  "published_at": "2026-12-20T00:20+09:00",
+  "headline": "테슬라 칩 연구 공장 비용, 8개월 만에 30억→80억달러",
+  "bullets": [
+    "텍사스주 \"테슬라 반도체 R&D 공장에 80억달러 투자\"",
+    "4월 머스크가 말한 30억달러보다 167% 늘어",
+    "북미 최대 반도체 연구단지보다 넓은 18만5800㎡"
+  ],
+  "caption": "테슬라 칩 연구 공장 비용, 8개월 만에 30억→80억달러\n\n테슬라가 텍사스 기가팩토리 인근에 짓는 반도체 연구개발(R&D) 공장의 예상 비용이 80억달러로 늘었다고 텍사스 주지사실이 밝혔습니다. 일론 머스크는 지난 4월 이 공장 비용을 약 30억달러로 예상했는데, 8개월도 안 돼 167% 늘어난 것입니다. 이 공장은 칩 설계와 시제품 제작, 공정 기술 개발과 검증을 맡는 시설로, 면적이 약 18만5800㎡에 이르러 북미 최대 반도체 연구단지인 미국 올버니 나노테크 단지보다 넓습니다. 테슬라와 주 정부는 사업 범위나 생산능력이 바뀌었는지는 밝히지 않았습니다. 연구용 공장이라도 상업 공장에 쓰는 거의 모든 종류의 장비가 필요하고, 실험용 장비까지 갖춰야 해 비용이 커질 수 있습니다. 이 공장은 머스크가 추진하는 대규모 칩 생산 계획 '테라팹'의 기술 기반이 될 시설로, 2027년 상반기 장비 가동을 시작하고 2028년 3분기쯤 본격 생산을 목표로 하고 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex\n\n#반도체 #semiconductor #파운드리 #팹 #테슬라 #테라팹 #반도체공장",
+  "photo_queries": [
+    "semiconductor fab construction",
+    "cleanroom wafer equipment",
+    "industrial construction crane"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3089884",
+    "query": "cleanroom wafer equipment",
+    "file": "d3b83d1416.photo.jpg",
+    "download_url": "https://pixabay.com/get/gcd1c893bf6e4b87a2ff3198225ae1a8db63cbd95ce6478788e5ea21c7bc5424af07a8dfe10f03c52eaf666fe855171a45e883d3aaeaf2ae0b7d587777799a8ab_1280.jpg",
+    "page_url": "https://pixabay.com/photos/hospital-indoors-medicine-3089884/",
+    "photographer": "OsloMetX",
+    "photographer_url": "https://pixabay.com/users/OsloMetX-7322944/",
+    "alt": "laboratory, cleanroom, technician, protective-clothing, biosafety-cabinet, research, science, medical, pharmaceutical, equipment, sterile, sample, testing, indoors, workstation, keyboard, safety, healthcare, analysis, biotechnology",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: OsloMetX / Pixabay"
+  }
+}

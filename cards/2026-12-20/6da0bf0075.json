@@ -1,0 +1,35 @@
+{
+  "id": "6da0bf0075",
+  "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+  "source": "Tom's Hardware",
+  "category": "메모리",
+  "published_at": "2026-12-20T01:20+09:00",
+  "headline": "메모리 품귀에 日업체, 새 게이밍 PC에 중고 램 넣는다",
+  "bullets": [
+    "日 유니트콤, 인증 중고 16GB DDR4 램 넣은 PC 출시",
+    "CPU·그래픽카드·저장장치는 새 부품…약 1112달러부터",
+    "대형 PC 업체가 새 제품에 중고 램 쓴 첫 사례 중 하나"
+  ],
+  "caption": "메모리 품귀에 日업체, 새 게이밍 PC에 중고 램 넣는다\n\n일본 PC 제조사 유니트콤이 '인증 리퍼비시(검수한 중고) 메모리'를 넣은 새 게이밍 PC를 내놨습니다. 램(RAM)은 컴퓨터가 작업 중인 데이터를 잠시 담아 두는 부품으로, D램 반도체로 만듭니다. 메모리 공급 부족으로 램 가격이 크게 오르자, 새 PC에 중고 메모리를 넣는 방식까지 등장한 것입니다. 이 제품은 자체 기준으로 검사한 중고 16GB DDR4 램 한 개에 새 AMD 프로세서·그래픽카드·저장장치를 조합했고, 가격은 약 1112달러(17만9800엔)부터입니다. 기존에도 소비자가 램을 따로 가져오게 하는 업체는 있었지만, 대형 PC 업체가 새 제품에 중고 램을 넣은 것은 드문 사례입니다. 램은 원래 고장이 적은 부품이라 큰 문제는 없을 수 있지만, 중고 부품에도 기존 1년 보증이 적용되는지는 밝혀지지 않았습니다. 일부 스마트폰 업체도 비슷한 방식을 검토하고 있다는 점에서, 메모리 부족이 저가 전자제품 시장까지 바꾸고 있다는 신호로 볼 수 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112\n\n#반도체 #semiconductor #메모리 #D램 #램 #PC #메모리부족",
+  "photo_queries": [
+    "computer memory stick",
+    "gaming pc interior",
+    "computer repair workbench"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2350080",
+    "query": "gaming pc interior",
+    "file": "6da0bf0075.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd54ddaef7a5f67e5183f6d5cce55dabb8e8fffc297625a14f226060394ea976fb1354264120f9e4b67b6f7843c768fc45bf1d6d4bc7da187ecf8d0ee3cb9b081_1280.jpg",
+    "page_url": "https://pixabay.com/photos/pc-computer-computer-part-2350080/",
+    "photographer": "Fifaliana-joy",
+    "photographer_url": "https://pixabay.com/users/Fifaliana-joy-3257067/",
+    "alt": "computer, pc, desktop, tower, case, motherboard, processor, cpu, cooler, heatsink, fan, air-cooling, hardware, component, interior, electronic, technology, gaming, black, led",
+    "width": 4865,
+    "height": 3243,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Fifaliana-joy / Pixabay"
+  }
+}

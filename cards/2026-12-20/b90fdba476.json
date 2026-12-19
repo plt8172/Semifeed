@@ -1,0 +1,35 @@
+{
+  "id": "b90fdba476",
+  "link": "https://www.etnews.com/20261219000062",
+  "source": "전자신문",
+  "category": "정책·공급망",
+  "published_at": "2026-12-19T17:40+09:00",
+  "headline": "청와대 \"삼성·SK 미국 반도체 투자, 강제 아니다\"",
+  "bullets": [
+    "한미정상회담 뒤 \"반도체 투자는 3500억달러 대미투자와 별개\"",
+    "기업 경영상 판단일 뿐 정부 차원 추가 의무 아니라는 취지",
+    "미국산 에너지 구매도 수요·상황 따라 결정할 사안"
+  ],
+  "caption": "청와대 \"삼성·SK 미국 반도체 투자, 강제 아니다\"\n\n청와대가 삼성전자와 SK하이닉스 등 한국 반도체 기업의 미국 투자는 정부가 약속한 3500억달러 규모 대미투자와 별개라고 밝혔습니다. 청와대 고위관계자는 미국 플로리다주 마러라고 리조트에서 열린 한미정상회담을 마친 뒤 취재진에게 반도체 투자는 기업이 경영상 판단에 따라 결정하는 것이라고 설명했습니다. 정부가 기업에 추가 투자를 의무로 지우는 것은 아니라는 취지입니다. 미국은 자국 안에 반도체 생산을 늘리려 해외 기업의 투자를 끌어들이고 있어, 한국 기업의 미국 공장 투자가 정부 간 약속과 어떻게 연결되는지 관심이 컸습니다. 청와대는 미국산 에너지 구매 역시 수요와 상황에 따라 결정할 사안이라고 덧붙였습니다. 이번 발언은 반도체 투자 결정의 주체가 정부가 아니라 기업이라는 점을 분명히 한 것으로, 앞으로 기업들의 투자 판단이 어떻게 나올지 주목됩니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261219000062\n\n#반도체 #semiconductor #반도체정책 #대미투자 #한미정상회담 #삼성전자 #SK하이닉스",
+  "photo_queries": [
+    "factory building exterior",
+    "liquefied natural gas tanker",
+    "silicon chip closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1310766",
+    "query": "silicon chip closeup",
+    "file": "b90fdba476.photo.jpg",
+    "download_url": "https://pixabay.com/get/g53419a24e0368f139e86160db955cc1fe2d64db3a85c07d5b35382c565a8da46b71000adcf9c5542ff9578305407c948e5cc2696d6972e5cb3312b4e3fe579bb_1280.jpg",
+    "page_url": "https://pixabay.com/photos/amd-cpu-processor-microprocessor-1310766/",
+    "photographer": "ElasticComputeFarm",
+    "photographer_url": "https://pixabay.com/users/ElasticComputeFarm-1865639/",
+    "alt": "cpu, processor, microprocessor, chip, microchip, pin-grid, hardware, computer, electronic, semiconductor, circuit, component, socket, technology, digital, silicon, gold, metal, isolated, closeup",
+    "width": 4928,
+    "height": 3264,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: ElasticComputeFarm / Pixabay"
+  }
+}
