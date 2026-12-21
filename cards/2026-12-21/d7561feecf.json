@@ -1,0 +1,35 @@
+{
+  "id": "d7561feecf",
+  "link": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-21T01:31+09:00",
+  "headline": "美, 'AI 칩 빼돌렸다'며 일본 기업 3곳 제재 명단에",
+  "bullets": [
+    "美 상무부, 도쿄 AI 기업 3곳을 수출 통제 명단에 추가",
+    "이번에 추가된 47곳 중 일부…AI 칩 우회 유통 관여 이유",
+    "엔비디아 B300 같은 첨단 AI 칩 구매가 어려워져"
+  ],
+  "caption": "美, 'AI 칩 빼돌렸다'며 일본 기업 3곳 제재 명단에\n\n미국 상무부가 일본 도쿄의 AI 기업 우비투스, 비주얼테크놀로지, NHP솔루션 3곳을 '거래 제한 명단(Entity List)'에 올렸습니다. 이 명단에 오르면 미국 기술이 들어간 통제 품목을 사려면 정부 허가를 받아야 해서, 엔비디아 B300 같은 최신 AI 칩을 사기가 매우 어려워집니다. 미국은 이들 기업이 AI 칩을 다른 곳으로 빼돌리는 데 관여했다고 밝혔지만, 어떤 거래였는지와 칩이 최종적으로 어디로 갔는지는 공개하지 않았습니다. 세 회사는 이번에 명단에 추가된 47곳에 포함됐습니다. 우비투스는 2024년 엔비디아로부터 투자를 받았고, 일본 경제산업성 지원으로 엔비디아 칩을 쓰는 데이터센터를 짓고 있던 회사입니다. 미국의 가까운 동맹국 기업까지 제재 대상이 되면서, 중국으로 흘러가는 AI 칩을 막으려는 미국의 단속이 더 넓어지고 있음을 보여 줍니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling\n\n#반도체 #semiconductor #수출통제 #AI칩 #엔비디아 #미중갈등 #공급망",
+  "photo_queries": [
+    "ai server hardware",
+    "customs cargo inspection",
+    "computer hardware warehouse"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "8097838",
+    "query": "ai server hardware",
+    "file": "d7561feecf.photo.jpg",
+    "download_url": "https://pixabay.com/get/g04b00cd7f2f571dd7ec13890a66d221fcc304af45d06711540310a504961dc2d143c35dff682990904d126dc0dcdfc436e80cc9f11dd7ea4d3a82a6d49cf21c9_1280.jpg",
+    "page_url": "https://pixabay.com/photos/internet-information-service-system-8097838/",
+    "photographer": "cookieone",
+    "photographer_url": "https://pixabay.com/users/cookieone-14478386/",
+    "alt": "internet, information, service, system, room, technology, center, business, rack, hardware, database, computer, data, supercomputer, server, cyber, datacenter, digital, big data, web, 3d, cloud, networking, hosting, security, database, database, supercomputer, supercomputer, datacenter, hosting, hosting, hosting, hosting, hosting",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: cookieone / Pixabay"
+  }
+}

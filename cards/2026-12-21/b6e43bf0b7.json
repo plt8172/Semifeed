@@ -1,0 +1,35 @@
+{
+  "id": "b6e43bf0b7",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67157",
+  "source": "디일렉",
+  "category": "메모리",
+  "published_at": "2026-12-21T16:49+09:00",
+  "headline": "삼성전자, 내년 AI용 메모리 점유율 40%로 1위 전망",
+  "bullets": [
+    "카운터포인트, 내년 HBM 출하 점유율 삼성 40%·SK 37% 예상",
+    "올해는 SK하이닉스 46%로 1위, 삼성은 31% 전망",
+    "HBM4 공급 본격화…HBM 부족에 D램 수급 불균형 지속"
+  ],
+  "caption": "삼성전자, 내년 AI용 메모리 점유율 40%로 1위 전망\n\n시장조사업체 카운터포인트리서치가 내년 고대역폭메모리(HBM) 출하량에서 삼성전자가 40%를 차지해 SK하이닉스(37%)를 앞설 것이라고 전망했습니다. HBM은 D램 여러 장을 수직으로 쌓아 데이터를 한꺼번에 많이 주고받도록 만든 메모리로, 엔비디아 같은 AI 칩 옆에 붙어 AI 학습과 추론에 쓰입니다. 올해는 SK하이닉스가 46%로 1위를 지키고 삼성전자는 31%에 머물 것으로 보이지만, 6세대 제품인 HBM4 공급이 본격화하면서 내년에는 순위가 뒤바뀔 수 있다는 분석입니다. 마이크론은 내년 23%를 차지할 것으로 예상됐습니다. 카운터포인트는 미국의 대중국 GPU 수출 제한에도 HBM 공급이 수요에 크게 못 미쳐 D램 수급 불균형이 이어질 것으로 내다봤습니다. 다만 이는 시장조사업체의 전망치로, 실제 점유율은 각 회사의 공급 실적에 따라 달라질 수 있습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67157\n\n#반도체 #semiconductor #HBM #메모리 #D램 #삼성전자 #SK하이닉스 #HBM4",
+  "photo_queries": [
+    "graphics card memory chips",
+    "silicon wafer semiconductor",
+    "chip packaging machine"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "581598",
+    "query": "silicon wafer semiconductor",
+    "file": "b6e43bf0b7.photo.jpg",
+    "download_url": "https://pixabay.com/get/gca2553f596b7adbb564b7007321759fd4267e1b24f4ebb4e300ca7e95983f0d9f39a7e7d0bed1fc10ef999845395028e92d3cd5f73f9df5322b6d46537b971ca_1280.jpg",
+    "page_url": "https://pixabay.com/photos/electronics-components-chips-581598/",
+    "photographer": "Magnascan",
+    "photographer_url": "https://pixabay.com/users/Magnascan-653134/",
+    "alt": "circuit-board, microchip, integrated-circuit, electronics, hardware, computer, motherboard, processor, semiconductor, circuitry, technology, pcb, component, silicon, digital, green, closeup, connection, engineering, board",
+    "width": 3264,
+    "height": 2448,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Magnascan / Pixabay"
+  }
+}
