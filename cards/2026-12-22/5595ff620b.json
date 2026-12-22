@@ -1,0 +1,36 @@
+{
+  "id": "5595ff620b",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67251",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-22T17:15+09:00",
+  "headline": "포스코퓨처엠, 북미로 갈 배터리 핵심 소재 양산 시작",
+  "bullets": [
+    "포항 공장서 전력 저장용 LFP 양극재 양산품 출하",
+    "기존 삼원계 생산라인을 개조해 양산 체계 구축",
+    "미국 규제에 따른 비중국산 소재 수요에 대응해 추가 전환"
+  ],
+  "caption": "포스코퓨처엠, 북미로 갈 배터리 핵심 소재 양산 시작\n\n포스코퓨처엠이 22일 포항 공장에서 리튬인산철(LFP) 양극재 양산품을 출하했습니다. 양극재는 배터리의 용량과 성능을 좌우하는 핵심 소재이고, LFP는 니켈이나 코발트 대신 철을 쓰는 방식입니다. 이번 제품은 지난 10월 국내 배터리 회사와 맺은 중장기 공급계약 물량으로, 전기를 모아 두었다가 필요할 때 꺼내 쓰는 북미의 에너지저장장치(ESS)용 배터리에 들어갑니다. 회사는 기존의 다른 양극재 생산라인을 고쳐 양산 체계를 갖췄습니다. 미국이 '금지외국기관' 규제를 두면서 중국산이 아닌 배터리 소재를 찾는 수요가 생기자, 이에 맞춰 생산라인을 더 바꿀 계획입니다. 내년 초까지 국내 배터리 3사에 공급하고, 전기차용 차세대 제품은 2028년 양산을 목표로 하고 있습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67251\n\n#반도체 #semiconductor #포스코퓨처엠 #배터리 #LFP #양극재 #ESS",
+  "photo_queries": [
+    "lithium battery cells",
+    "battery energy storage container",
+    "solar farm power grid"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3387882",
+    "query": "electrical engineering",
+    "file": "5595ff620b.photo.jpg",
+    "download_url": "https://pixabay.com/get/ge67e725f09804a714dadd1fe1781e0d9635b12f74d1b3074453712f1519b6d72edb2bb30173f400f8bf118c1208951819f95582e1ec8c529b46c2b6fc5b48d4a_1280.jpg",
+    "page_url": "https://pixabay.com/photos/transmission-tower-electric-tower-3387882/",
+    "photographer": "analogicus",
+    "photographer_url": "https://pixabay.com/users/analogicus-8164369/",
+    "alt": "transmission-tower, electricity-pylon, power-line, power-grid, electricity, energy, utility, infrastructure, steel, metal, lattice, industrial, engineering, tower, cable, voltage, perspective, upward, sky, geometry",
+    "width": 5184,
+    "height": 3232,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: analogicus / Pixabay",
+    "category": "industry"
+  }
+}

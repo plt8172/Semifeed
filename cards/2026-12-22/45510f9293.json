@@ -1,0 +1,35 @@
+{
+  "id": "45510f9293",
+  "link": "https://spectrum.ieee.org/chinese-memory-industry",
+  "source": "IEEE Spectrum",
+  "category": "메모리",
+  "published_at": "2026-12-22T00:00+09:00",
+  "headline": "10년 전 존재감 없던 중국 D램, 세계 매출 10% 차지",
+  "bullets": [
+    "中 CXMT, 올해 2분기 세계 D램 매출의 10% 차지",
+    "샤오미 폴더블폰에 최신 LPDDR6 D램을 가장 먼저 공급",
+    "첨단 노광장비를 못 들여와 AI용 메모리는 아직 과제"
+  ],
+  "caption": "10년 전 존재감 없던 중국 D램, 세계 매출 10% 차지\n\n중국 메모리 회사들이 세계 시장에서 빠르게 자리를 넓히고 있습니다. 시장조사업체 카운터포인트리서치에 따르면 CXMT는 올해 2분기 세계 D램 매출의 10%를 차지했습니다. D램은 스마트폰과 PC가 작업 중인 데이터를 잠시 담아 두는 메모리로, 삼성전자·SK하이닉스·마이크론 세 회사가 시장을 이끌어 왔습니다. 2016년 이전만 해도 중국 기업은 이 시장에서 존재감이 거의 없었지만, 지방정부의 자금 지원으로 초기 손실을 버티며 기술과 생산 능력을 키웠습니다. 9월에는 샤오미 폴더블폰에 최신 규격인 LPDDR6 D램을 세계에서 가장 먼저 공급했습니다. 다만 미국 주도의 수출 통제로 가장 앞선 반도체 제조 장비인 극자외선(EUV) 노광장비는 들여올 수 없습니다. 이 때문에 AI 칩에 붙는 고성능 메모리(HBM)에서는 불리하다는 평가가 나옵니다.\n\n출처: IEEE Spectrum\nhttps://spectrum.ieee.org/chinese-memory-industry\n\n#반도체 #semiconductor #D램 #CXMT #중국반도체 #메모리반도체 #LPDDR6",
+  "photo_queries": [
+    "smartphone motherboard repair",
+    "smartphone disassembled parts",
+    "chip manufacturing machine"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3635263",
+    "query": "smartphone motherboard repair",
+    "file": "45510f9293.photo.jpg",
+    "download_url": "https://pixabay.com/get/g20b830859c2f920a625fa7e4e9d14313fc5f7538235714fc2bef8d83d8ecb87516d044444cb456972dfeb654d05fe199c613bbe064e08559418282047c32a7c2_1280.jpg",
+    "page_url": "https://pixabay.com/photos/iphone-inside-technology-circuit-3635263/",
+    "photographer": "ClickerHappy",
+    "photographer_url": "https://pixabay.com/users/ClickerHappy-324082/",
+    "alt": "iphone, inside, technology, circuit, phone, tech, interior, electric, machine, open, modern",
+    "width": 6016,
+    "height": 4016,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: ClickerHappy / Pixabay"
+  }
+}
