@@ -18,6 +18,8 @@ CARDS_BASE_URL = "https://raw.githubusercontent.com/plt8172/Semifeed/main/cards"
 AUTO_PUBLISH = "true"
 AUTO_PUBLISH_DELAY_MIN = "10"
 AUTOPOST_QUEUE_URL = "https://raw.githubusercontent.com/plt8172/Semifeed/main/state/autopost.json"
+# 릴스(type "reel" 카드)는 Instagram이 이 주소의 /media/<날짜>/<id>.mp4에서 영상을 받아 간다.
+PUBLIC_URL = "https://semifeed.plutofeed.workers.dev"
 
 # 처리 상태, 대기 중인 게시, 갱신된 Instagram 토큰을 저장한다.
 # `npx wrangler kv namespace create STATE`로 만든 id로 바꾼다.

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>Semifeed reel: number</title>
+  <style>
+    /* 숫자 릴스. 카드 레이아웃 photo.html을 1080×1920(9:16)으로 늘린 것이다.
+       색·글꼴·여백·그라데이션·글자 크기 비율은 카드와 같게 두고, 움직임은 나타나기(페이드·살짝 올라오기)만 쓴다.
+       릴스 화면은 위쪽 약 220px(상단 메뉴)와 아래쪽 약 380px(캡션·버튼), 오른쪽 약 140px(좋아요 등)이 가려지므로
+       글자는 그 안쪽에만 둔다. 시간 t의 화면은 window.seek(t)가 처음부터 다시 계산한다 (scripts/reel.py가 프레임마다 부른다). */
+    @font-face {
+      font-family: Pretendard;
+      src: url("../../fonts/PretendardVariable.woff2") format("woff2-variations");
+      font-weight: 45 920;
+      font-display: block;
+    }
+
+    :root {
+      --canvas: #0b0f14;
+      --text: #ffffff;
+      --text-soft: rgba(255, 255, 255, 0.86);
+      --text-muted: rgba(255, 255, 255, 0.62);
+      --pad: 72px;
+      --pad-right: 150px;
+      --photo-h: 1040px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { margin: 0; background: #02070b; }
+
+    body { font-family: Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; -webkit-font-smoothing: antialiased; }
+
+    .reel {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      color: var(--text);
+      background: linear-gradient(160deg, #1d2b38 0%, var(--canvas) 70%);
+    }
+
+    .photo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: var(--photo-h);
+      object-fit: cover;
+      transform-origin: 50% 40%;
+    }
+
+    .shade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.55) 0px,
+        rgba(0, 0, 0, 0.1) 380px,
+        rgba(0, 0, 0, 0) 480px,
+        rgba(11, 15, 20, 0.8) 820px,
+        var(--canvas) var(--photo-h),
+        var(--canvas) 100%
+      );
+    }
+
+    .topbar {
+      position: absolute;
+      top: 236px;
+      left: var(--pad);
+      right: var(--pad);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      font-size: 24px;
+      font-weight: 700;
+      text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
+    }
+
+    .brand { letter-spacing: 0.16em; }
+
+    .meta { display: flex; gap: 14px; color: var(--text-soft); font-weight: 600; }
+
+    .meta .dot { color: var(--text-muted); }
+
+    /* 본문 묶음은 아래(캡션 영역 위)에 붙어 위로 자란다. 카드의 .story와 같다. */
+    .story {
+      position: absolute;
+      left: var(--pad);
+      right: var(--pad-right);
+      bottom: 400px;
+      max-height: 1080px;
+      overflow: hidden;
+    }
+
+    .number {
+      margin: 0;
+      font-size: 196px;
+      font-weight: 820;
+      line-height: 1.05;
+      letter-spacing: -0.05em;
+      white-space: nowrap;
+      transform-origin: left bottom;
+    }
+
+    .number .note {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text-soft);
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    /* 훅 문장과 제목은 같은 자리에서 바뀐다 (겹쳐 두고 투명도만 바꾼다). */
+    .lines { position: relative; margin-top: 26px; }
+
+    .hook, h1 {
+      margin: 0;
+      font-size: 68px;
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.045em;
+      word-break: keep-all;
+    }
+
+    h1 { position: absolute; left: 0; right: 0; top: 0; max-height: 262px; overflow: hidden; }
+
+    .bullets {
+      display: grid;
+      gap: 18px;
+      margin: 34px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .bullets li {
+      position: relative;
+      padding-left: 28px;
+      color: var(--text-soft);
+      font-size: 36px;
+      font-weight: 500;
+      line-height: 1.45;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
+    .bullets li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 0.64em;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--text-muted);
+    }
+
+    .ending {
+      margin: 40px 0 0;
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 1.4;
+      letter-spacing: -0.03em;
+      word-break: keep-all;
+    }
+
+    .footer {
+      position: absolute;
+      left: var(--pad);
+      right: var(--pad-right);
+      bottom: 336px;
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      color: var(--text-muted);
+      font-size: 22px;
+      font-weight: 500;
+    }
+
+    .footer strong { color: var(--text-soft); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <article class="reel" aria-label="Semifeed 숫자 릴스">
+    <img class="photo" data-field="image" src="" alt="" hidden>
+    <div class="shade"></div>
+
+    <header class="topbar">
+      <span class="brand">SEMIFEED</span>
+      <span class="meta">
+        <span data-field="category">AI·설계</span>
+        <span class="dot">·</span>
+        <time data-field="published-at">2026.12.23</time>
+      </span>
+    </header>
+
+    <main class="story">
+      <div class="lead">
+        <p class="number"><span class="note" data-field="number-note">최대</span><span data-field="number">220억달러</span></p>
+        <div class="lines">
+          <p class="hook" data-field="hook">인텔이 中 빅테크에서 받은 AI 칩 구매 약속</p>
+          <h1 data-field="headline">인텔, 中에 AI 칩 최대 220억달러어치 팔기로 했나</h1>
+        </div>
+      </div>
+      <ul class="bullets" data-field="bullets">
+        <li>로이터 "알리바바 등 中 기업이 200만개 넘게 구매 의사"</li>
+        <li>엔비디아 중국용 칩 출하 중단이 인텔에 기회로</li>
+        <li>확정 주문은 아직…美 수출 통제와 생산 능력이 변수</li>
+      </ul>
+      <p class="ending" data-field="ending">인텔 주식 가진 친구에게 보내 주세요</p>
+    </main>
+
+    <footer class="footer">
+      <span>출처 · <strong data-field="source">Tom's Hardware</strong> · <span data-field="status">보도</span></span>
+      <span data-field="image-credit"></span>
+    </footer>
+  </article>
+
+  <script>
+    // 시간표 (초). scripts/reel.py가 window.TIMING으로 덮어쓸 수 있다.
+    window.TIMING = window.TIMING || { hookEnd: 3.0, swap: 0.6, bulletStart: 4.4, bulletGap: 3.4, endingAfter: 0.6, tail: 3.6, fade: 0.45 };
+
+    const clamp = (x) => Math.max(0, Math.min(1, x));
+    const ease = (x) => 1 - Math.pow(1 - clamp(x), 3);
+
+    function layoutTimes() {
+      const T = window.TIMING;
+      const items = [...document.querySelectorAll('.bullets li')];
+      const bullets = items.map((_, i) => T.bulletStart + i * T.bulletGap);
+      const ending = (bullets.length ? bullets[bullets.length - 1] + T.bulletGap : T.bulletStart) + T.endingAfter - T.bulletGap * 0.35;
+      const total = ending + T.tail;
+      return { bullets, ending, total };
+    }
+
+    // 나타나기: 투명 → 불투명, 아래에서 살짝 올라온다.
+    function reveal(el, start, dy = 24) {
+      const k = ease((window.__t - start) / window.TIMING.fade);
+      el.style.opacity = k;
+      el.style.transform = `translateY(${(1 - k) * dy}px)`;
+    }
+
+    window.duration = () => layoutTimes().total;
+
+    window.seek = (t) => {
+      window.__t = t;
+      const T = window.TIMING;
+      const times = layoutTimes();
+
+      // 사진은 처음부터 끝까지 아주 천천히 다가온다.
+      const photo = document.querySelector('.photo');
+      photo.style.transform = `scale(${1 + 0.06 * clamp(t / times.total)})`;
+
+      // 첫 프레임부터 숫자와 훅이 다 보인다 (첫 화면이 곧 썸네일이다). 숫자는 처음 0.4초 동안만 살짝 줄어든다.
+      const number = document.querySelector('.number');
+      const swap = ease((t - T.hookEnd) / T.swap);
+      const pop = 1 + 0.04 * (1 - ease(t / 0.4));
+      number.style.transform = `scale(${pop * (1 - 0.38 * swap)})`;
+
+      document.querySelector('.hook').style.opacity = 1 - swap;
+      const h1 = document.querySelector('h1');
+      h1.style.opacity = swap;
+      h1.style.transform = `translateY(${(1 - swap) * 24}px)`;
+      // 훅과 제목 중 긴 쪽이 자리를 차지하게 한다.
+      document.querySelector('.lines').style.minHeight = `${Math.max(h1.scrollHeight, 0)}px`;
+
+      // 훅 동안에는 아직 비어 있는 요약 자리만큼 숫자·훅을 아래로 내려 화면 가운데쯤에 둔다. 제목으로 바뀌며 제자리로 올라간다.
+      const below = document.querySelector('.bullets').offsetHeight + document.querySelector('.ending').offsetHeight + 74;
+      document.querySelector('.lead').style.transform = `translateY(${Math.min(below, 520) * (1 - swap)}px)`;
+
+      document.querySelectorAll('.bullets li').forEach((li, i) => reveal(li, times.bullets[i]));
+      reveal(document.querySelector('.ending'), times.ending);
+    };
+
+    window.seek(0);
+  </script>
+</body>
+</html>

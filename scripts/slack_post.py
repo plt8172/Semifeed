@@ -17,6 +17,8 @@ Instagram도 같은 URL에서 이미지를 받아 가므로, Slack에서 보이�
 
 버튼 value는 카드 경로 키("2026-10-19/381bbabb74")다. Worker는 이 키로
 raw URL의 <id>.json(캡션)과 <id>.jpg(이미지)를 찾는다.
+릴스(scripts/reel.py가 만든 <id>-reel.json, `type: "reel"`)도 같은 방식으로 보낸다. 미리보기는 표지(<id>-reel.jpg)이고
+Worker는 <id>-reel.mp4를 릴스로 올린다.
 
 필요한 Slack 권한: chat:write (봇이 채널에 초대돼 있어야 한다).
 종료 코드: 0 = 전부 전송, 1 = 하나 이상 실패.
@@ -57,8 +59,14 @@ def raw_url(config: dict, key: str, ext: str) -> str:
     return f"https://raw.githubusercontent.com/{repo}/{branch}/cards/{key}.{ext}"
 
 
+def is_reel(card: dict) -> bool:
+    return card.get("type") == "reel"
+
+
 def validate(card: dict, image_path: Path) -> list[str]:
     errors = [f"missing field: {k}" for k in ("id", "headline", "caption", "link") if not card.get(k)]
+    if is_reel(card) and not image_path.with_suffix(".mp4").is_file():
+        errors.append(f"reel video not rendered: {image_path.with_suffix('.mp4')}")
     caption = card.get("caption", "")
     if len(caption) > CAPTION_LIMIT:
         errors.append(f"caption {len(caption)} chars > {CAPTION_LIMIT}")
@@ -92,7 +100,7 @@ def build_message(channel: str, card: dict, key: str, image_url: str, auto_delay
     blocks = [
         {"type": "image", "image_url": image_url, "alt_text": card["headline"]},
         {"type": "section", "text": {"type": "mrkdwn", "text": f"*캡션 미리보기*\n{caption}"}},
-        {"type": "context", "elements": [{"type": "mrkdwn", "text": f"원문: <{card['link']}|{card.get('source') or '기사 링크'}> · 카드 `{key}`"}]},
+        {"type": "context", "elements": [{"type": "mrkdwn", "text": f"원문: <{card['link']}|{card.get('source') or '기사 링크'}> · {'🎬 릴스' if is_reel(card) else '카드'} `{key}`"}]},
     ]
     if auto_delay is not None:
         status = f"🤖 {auto_delay}분쯤 뒤부터 자동으로 게시됩니다 (여러 장이면 5분 간격). 올리지 않으려면 [반려]를 누르세요."
@@ -109,6 +117,8 @@ def build_message(channel: str, card: dict, key: str, image_url: str, auto_delay
         ],
     })
     prefix = "자동 게시 예정" if auto_delay is not None else "게시 승인 요청"
+    if is_reel(card):
+        prefix += " (릴스)"
     return {
         "channel": channel,
         "text": f"{prefix}: {card['headline']}",  # 알림·접근성용 대체 텍스트
@@ -169,7 +179,7 @@ def main() -> int:
         image_url = raw_url(config, key, "jpg")
         errors = validate(card, card_path.with_suffix(".jpg"))
         if not errors and not args.dry_run and not args.skip_url_check:
-            for ext in ("jpg", "json"):
+            for ext in ("jpg", "json", "mp4") if is_reel(card) else ("jpg", "json"):
                 if not wait_until_public(raw_url(config, key, ext)):
                     errors.append(f"not public yet (push first?): {raw_url(config, key, ext)}")
         if errors:

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import worker, { Env, handleAction, processPending, startNextAuto } from "../src/index";
+import worker, { Env, handleAction, processPending, serveMedia, startNextAuto } from "../src/index";
 import { cardBlocks, verifySlackSignature } from "../src/slack";
 
 const SECRET = "test-signing-secret";
@@ -68,6 +68,7 @@ function mockFetch(containerStatuses: string[]) {
     const url = String(input);
     calls.push({ url, method: init?.method ?? "GET", body: init?.body ? String(init.body) : "" });
     const json = (data: unknown) => new Response(JSON.stringify(data), { status: 200 });
+    if (url.endsWith("-reel.json")) return json({ caption: "릴스 캡션", type: "reel" });
     if (url.endsWith(".json")) return json({ caption: "캡션 #반도체" });
     if (url.includes("chat.update")) return json({ ok: true });
     if (url.endsWith("/1784/media")) return json({ id: "container1" });
@@ -153,6 +154,31 @@ describe("handleAction", () => {
     expect(updates.at(-1).blocks[0]).toEqual({ type: "image", block_id: "img", image_url: "https://raw.example/cards/x.jpg", alt_text: "t" });
     expect(updates.at(-1).blocks.some((b: { block_id?: string }) => b.block_id === "semifeed_review")).toBe(false);
     expect(env.STATE.data.get(`card:${KEY}`)).toBe("published");
+  });
+
+  it("publishes a reel card as REELS with the Worker media URL and the cover image", async () => {
+    const calls = mockFetch(["IN_PROGRESS", "FINISHED"]);
+    const env = { ...makeEnv(), PUBLIC_URL: "https://semifeed.example.dev/" };
+    const key = "2026-12-23/24a98f7e9d-reel";
+    await handleAction(env, "approve", key, payload("approve", key) as never, fastPoll);
+
+    const params = new URLSearchParams(calls.find((c) => c.url.endsWith("/1784/media"))!.body);
+    expect(params.get("media_type")).toBe("REELS");
+    expect(params.get("video_url")).toBe(`https://semifeed.example.dev/media/${key}.mp4`);
+    expect(params.get("cover_url")).toBe(`https://raw.example/cards/${key}.jpg`);
+    expect(params.get("share_to_feed")).toBe("true");
+    expect(params.get("image_url")).toBeNull();
+    expect(params.get("caption")).toBe("릴스 캡션");
+    expect(env.STATE.data.get(`card:${key}`)).toBe("published");
+  });
+
+  it("fails a reel card when PUBLIC_URL is missing instead of posting it as an image", async () => {
+    const calls = mockFetch([]);
+    const env = makeEnv();
+    const key = "2026-12-23/24a98f7e9d-reel";
+    await handleAction(env, "approve", key, payload("approve", key) as never, fastPoll);
+    expect(calls.some((c) => c.url.endsWith("/1784/media"))).toBe(false);
+    expect(env.STATE.data.get(`card:${key}`)).toBe("failed");
   });
 
   it("does not publish twice", async () => {
@@ -288,6 +314,12 @@ describe("startNextAuto", () => {
   const NOW = Date.parse("2026-12-07T00:00:00Z");
   const minutesAgo = (m: number) => new Date(NOW - m * 60_000).toISOString();
   const KEY2 = "2026-10-19/second";
+  // 게시 진행 중 12시간 제한은 실제 시계(Date.now)로 잰다. NOW에 맞춰 두지 않으면 날짜가 지나며 테스트가 깨진다.
+  beforeEach(() => {
+    vi.useFakeTimers({ toFake: ["Date"], shouldAdvanceTime: true });
+    vi.setSystemTime(NOW);
+  });
+  afterEach(() => vi.useRealTimers());
 
   /** mockFetch에 자동 게시 대기열 응답을 더한다. */
   function withQueue(items: unknown[], statuses: string[] = ["FINISHED", "FINISHED"]) {
@@ -390,6 +422,33 @@ describe("startNextAuto", () => {
     await processPending(env);
     expect(published(later)).toBe(1);
     expect(slackUpdates(later).at(-1).text).toContain("🤖 자동 게시");
+  });
+});
+
+describe("serveMedia", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("re-serves the repo video as video/mp4 and passes Range through", async () => {
+    const seen: { url: string; range: string | null }[] = [];
+    vi.stubGlobal("fetch", vi.fn(async (input: string, init?: RequestInit) => {
+      seen.push({ url: String(input), range: new Headers(init?.headers).get("Range") });
+      return new Response("partial", { status: 206, headers: { "Content-Type": "application/octet-stream", "Content-Length": "7", "Content-Range": "bytes 0-6/100" } });
+    }));
+    const res = await serveMedia(makeEnv(), new Request("https://w.example/media/2026-12-23/24a98f7e9d-reel.mp4", { headers: { Range: "bytes=0-6" } }));
+    expect(res.status).toBe(206);
+    expect(res.headers.get("Content-Type")).toBe("video/mp4");
+    expect(res.headers.get("Content-Range")).toBe("bytes 0-6/100");
+    expect(seen).toEqual([{ url: "https://raw.example/cards/2026-12-23/24a98f7e9d-reel.mp4", range: "bytes=0-6" }]);
+  });
+
+  it("only serves well-formed media paths", async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal("fetch", fetchMock);
+    for (const path of ["/media/../state/autopost.mp4", "/media/2026-12-23/x.jpg", "/other"]) {
+      const res = await serveMedia(makeEnv(), new Request(`https://w.example${path}`));
+      expect(res.headers.get("Content-Type")).not.toBe("video/mp4");
+    }
+    expect(fetchMock).not.toHaveBeenCalled();
   });
 });
 
