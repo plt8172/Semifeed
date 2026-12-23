@@ -1,0 +1,248 @@
+<!doctype html><meta charset="utf-8">
+<link rel="stylesheet" href="../../kit/kit.css">
+<img id="scope" src="media/scope.jpg" style="position:absolute;left:70px;top:470px;width:940px;opacity:0">
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script src="../../kit/kit.js"></script>
+<script>
+// 앨리어싱: 무대 하나. 바퀴(실제로 1초에 29바퀴, 영상은 1초에 30장) → 사진마다 멈춰 보는 슬로 화면 →
+// 같은 점을 지나는 빠른 신호와 느린 신호 → 실제로 접히는 음 높이 그래프 → 필터 → 다시 바퀴.
+// 음 높이·필터 수식(F0, F1, DUR, FS, CUT, ORDER)은 make_audio.py와 같다. 그림과 소리가 같은 계산이다.
+const R = Reel, { ramp, lerp, clamp, g, path, seg, text, span, glow, C } = R;
+const svg = R.$("#s"), img = R.$("#scope"), GA = R.GLOW_A, GB = R.GLOW_B;
+const at = R.at, word = R.word, TN = R.TNUM;
+
+// ---------- 시각 ----------
+const tC1 = at("c1"), tR1 = at("r1a"), tR2 = at("r2a"), tR2b = at("r2b"), tR3 = at("r3a"),
+  tR3b = at("r3b"), tR4 = at("r4"), tS2 = at("s2"), tS3 = at("s3"), tS4 = at("s4"), tS5 = at("s5"),
+  tN1 = at("n1"), tD1 = at("d2"), tD3 = at("d3"), tD4 = at("d4"), tF1 = at("f1"), tF5 = at("f5"), tE1 = at("e1");
+const cRaw = R.clipTime("d2"), cFlt = R.clipTime("f3");
+const HOOK = "바퀴가 왜 거꾸로 돌까";
+const HEAD = [{ t: 0, chap: "", title: HOOK },
+  { t: tC1, chap: "01 · 사진", title: "영상은 사진 넘기기" },
+  { t: tR1, chap: "01 · 사진", title: "사진 사이에 몇 바퀴?" },
+  { t: tS2, chap: "02 · 신호", title: "띄엄띄엄 재면" },
+  { t: tN1, chap: "02 · 신호", title: "앨리어싱" },
+  { t: tD1, chap: "03 · 소리", title: "재면서 음을 올리면" },
+  { t: tF1, chap: "04 · 해법", title: "재기 전에 거르기" },
+  { t: tE1, chap: "", title: HOOK }];
+
+// ---------- 바퀴 ----------
+const FPS = 30, RPS = 29;                    // 카메라 1초에 30장, 바퀴 1초에 29바퀴 → 한 장마다 348°
+const rad = (d) => (d * Math.PI) / 180;
+const pt = (cx, cy, r, a) => [cx + r * Math.sin(rad(a)), cy - r * Math.cos(rad(a))];   // 0° = 12시, 시계 방향
+function arc(cx, cy, r, a0, a1, col, w, extra = "") {
+  const n = Math.max(2, Math.ceil(Math.abs(a1 - a0) / 3));
+  let d = "";
+  for (let i = 0; i <= n; i++) { const [x, y] = pt(cx, cy, r, lerp(a0, a1, i / n)); d += (i ? "L" : "M") + x.toFixed(1) + "," + y.toFixed(1); }
+  return path(d, col, w, extra);
+}
+function wheel(cx, cy, r, ang) {
+  let s = `<circle cx="${cx}" cy="${cy}" r="${r - 11}" fill="none" stroke="${C.dim}" stroke-width="22"/>`;
+  s += `<circle cx="${cx}" cy="${cy}" r="${r - 24}" fill="none" stroke="${C.fg}" stroke-width="4"/>`;
+  for (let i = 0; i < 5; i++) {
+    const a = ang + i * 72, [x0, y0] = pt(cx, cy, r * 0.13, a), [x1, y1] = pt(cx, cy, r - 26, a);
+    s += seg(x0, y0, x1, y1, i ? C.fg : C.a, i ? 6 : 8);
+  }
+  const [mx, my] = pt(cx, cy, r - 11, ang);
+  s += `<circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="13" fill="${C.a}"/>`;
+  s += `<circle cx="${cx}" cy="${cy}" r="${(r * 0.13).toFixed(1)}" fill="none" stroke="${C.fg}" stroke-width="5"/>`;
+  return s;
+}
+// 실제 속도로 도는 바퀴. 영상이 1초에 30장이므로 이 영상 자체가 거꾸로 도는 것처럼 찍힌다
+const realAngle = (t) => (t * RPS * 360) % 360;
+function road(t, cy, r, o) {
+  const y = cy + r + 4, P = 120, off = (t * 690) % P;
+  let s = "";
+  for (let x = 70 - off; x < 1010; x += P) s += seg(Math.max(70, x), y, Math.min(1010, x + 60), y, C.mu, 5);
+  return g(o, s);
+}
+
+// 사진마다 멈춰 보는 슬로 화면: 한 장이 HOLD초 동안 보이고, 그 사이 실제로 돈 길(주황)이 자란다
+const HOLD = 0.6;
+const ROUNDS = [{ t0: tR1, d: 36, rps: 3 }, { t0: tR2, d: 360, rps: 30 }, { t0: tR3, d: 348, rps: 29 }];
+ROUNDS.forEach((r, i) => { r.t1 = i < 2 ? ROUNDS[i + 1].t0 : tS2; r.base = i ? ROUNDS[i - 1].base + Math.floor((r.t0 - ROUNDS[i - 1].t0) / HOLD + 1e-6) * ROUNDS[i - 1].d : 0; });
+const shortest = (d) => ((((d + 180) % 360) + 360) % 360) - 180;
+const fmtDeg = (d) => (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + "°";
+
+function wheelPart(t) {
+  // 크기·위치: 훅(크게, 도로) ↔ 슬로 화면(조금 작게)
+  const kIn = ramp(t, tC1, tC1 + 0.6) * (1 - ramp(t, tE1 - 0.6, tE1));
+  const cx = 540, cy = lerp(830, 850, kIn), r = lerp(250, 195, kIn);
+  const out = 1 - ramp(t, tS2, word("s2", "칩"));                          // 신호 장으로 넘어가며 사라짐
+  const back = ramp(t, tE1 - 0.3, tE1 + 0.3);                      // 끝에서 다시 나타남
+  const o = t < tE1 - 0.3 ? out : back;
+  if (o <= 0.004) return "";
+  let s = "";
+  const rd = t >= tR1 && t < tS3 ? ROUNDS.filter((x) => t >= x.t0).pop() : null;
+  if (!rd) {
+    s += wheel(cx, cy, r, realAngle(t)) + road(t, cy, r, 1 - kIn);
+    // 훅: 차는 앞으로 / 실제로는 1초에 29바퀴
+    s += g(ramp(t, word("h1", "도는"), word("h1", "도는") + 0.3) * (1 - kIn), text(540, 1210, "앞으로 →", 40, { f: C.mu, w: 600 }));
+    const lab = Math.max(R.vis(t, word("h3", "카메라"), tC1 + 0.4), ramp(t, at("e2"), at("e2") + 0.4));
+    s += g(lab * (1 - kIn), text(540, 532, `실제로는 1초에 ${span("29바퀴", C.a)}`, 42, { w: 700 }));
+    s += g(R.vis(t, word("c1", "30장"), tR1 + 0.3), text(540, 1215, `카메라는 1초에 ${span("30장", C.b)}`, 46, { w: 800 }));
+    return g(o, s);
+  }
+  // 슬로 화면
+  const u = (t - rd.t0) / HOLD, k = Math.floor(u), f = u - k;
+  const snap = rd.base + k * rd.d;
+  const R2 = r + 34, R3 = r + 64;
+  s += wheel(cx, cy, r, snap);
+  // 사진이 찍히는 순간: 네 귀퉁이가 번쩍
+  const fl = 1 - ramp(t, rd.t0 + k * HOLD, rd.t0 + k * HOLD + 0.22);
+  const B = r + 84, L = 44;
+  let cor = "";
+  for (const [sx, sy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) {
+    const x = cx + sx * B, y = cy + sy * B;
+    cor += path(`M${x},${y - sy * L}L${x},${y}L${x - sx * L},${y}`, C.fg, 5);
+  }
+  s += g(0.25 + 0.75 * fl, cor);
+  // 다음 사진까지 실제로 도는 길 (주황, 밖)
+  s += arc(cx, cy, R2, snap, snap + f * rd.d, C.a, 8, glow(GA, 8));
+  const [gx, gy] = pt(cx, cy, R2, snap + f * rd.d);
+  s += `<circle cx="${gx.toFixed(1)}" cy="${gy.toFixed(1)}" r="9" fill="${C.a}"/>`;
+  // 앞 사진에서 이번 사진으로 보이는 움직임 (파랑, 더 밖)
+  const seen = shortest(rd.d);
+  if (k >= 1 && seen !== 0) s += g(1 - 0.6 * f, arc(cx, cy, R3, snap - seen, snap, C.b, 8, glow(GB, 8)));
+  // 위: 이번 판의 조건
+  const lo = ramp(t, rd.t0, rd.t0 + 0.3);
+  s += g(lo, text(540, 520, `바퀴 1초에 ${span(rd.rps + "바퀴", C.a)} · 사진 1초에 ${span("30장", C.b)}`, 40, { w: 700 }));
+  // 아래: 실제로 돈 각도 vs 보이는 움직임
+  const showA = ramp(t, rd.t0 + 0.2, rd.t0 + 0.5);
+  const nextLine = rd === ROUNDS[0] ? word("r1a", "조금씩") : rd === ROUNDS[1] ? tR2b : tR3b;
+  const showB = ramp(t, nextLine, nextLine + 0.3);
+  const hi = t >= tR4 ? 0.5 + 0.5 * Math.abs(Math.sin((t - tR4) * 3)) : 1;
+  s += g(showA, text(300, 1160, "실제로 돈 각도", 34, { f: C.mu, w: 600 }) + text(300, 1236, fmtDeg(rd.d), 70, { f: C.a, w: 800, x: TN }));
+  s += g(showB, text(780, 1160, "사진에 보이는 움직임", 34, { f: C.mu, w: 600 }) + g(hi, text(780, 1236, fmtDeg(seen), 70, { f: C.b, w: 800, x: TN })));
+  return g(o, s);
+}
+
+// ---------- 신호 ----------
+const X0 = 70, X1 = 1010, NS = 20, FAST = 19, PH = 0.6;           // 20번 재는 동안 19번 떨리는 신호 → 1번 떨리는 신호로 보인다
+const fast = (x) => Math.sin(2 * Math.PI * FAST * x + PH);
+const slow = (x) => Math.sin(PH - 2 * Math.PI * x);                 // 같은 점을 지나는 느린 신호 (부호가 뒤집혀 거꾸로 간다)
+function signalPart(t) {
+  // 오실로스코프 사진 (Dave Clausen, CC BY 2.0)
+  const ph = R.vis(t, word("s2", "칩"), tS3 + 0.5, 0.45);
+  img.style.opacity = ph.toFixed(3);
+  img.style.transform = `scale(${lerp(1.04, 1, ramp(t, word("s2", "칩"), tS3 + 0.5)).toFixed(4)})`;
+  let s = g(ph, text(540, 1218, "사진: Dave Clausen, CC BY 2.0 (잘라서 사용)", 26, { f: C.mu, w: 500 }));
+  const o = ramp(t, tS3 - 0.1, tS3 + 0.4) * (1 - ramp(t, tD1, tD1 + 0.45));
+  if (o <= 0.004) return s;
+  const kS = ramp(t, tS5, tS5 + 0.6);
+  const mid = lerp(820, 720, kS), amp = lerp(230, 165, kS);
+  // 가운데 선
+  let p = seg(X0, mid, X1, mid, C.dim, 2);
+  // 빠른 신호
+  const kf = ramp(t, tS3, tS3 + 1.0), dimF = 1 - 0.55 * ramp(t, word("s4", "느린"), word("s4", "느린") + 0.5);
+  p += g(dimF, path(R.plot(fast, X0, X1, mid, amp, 1400, 0, kf), C.a, 4));
+  p += g(ramp(t, tS3 + 0.2, tS3 + 0.6), text(X0, mid - amp - 40, "빠른 신호", 38, { f: C.a, a: "start" }));
+  // 재는 점
+  const tDot = word("s3", "드물게");
+  for (let n = 0; n <= NS; n++) {
+    const x = n / NS, a = ramp(t, tDot + n * 0.04, tDot + n * 0.04 + 0.2);
+    if (a <= 0) continue;
+    const px = X0 + (X1 - X0) * x, py = mid - fast(x) * amp;
+    p += g(a, seg(px, mid, px, py, C.mu, 2) + `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${(13 * R.pop(t, tDot + n * 0.04)).toFixed(1)}" fill="${C.fg}"/>`);
+  }
+  // 같은 점을 지나는 느린 신호
+  const tSl = word("s4", "느린"), ks = ramp(t, tSl, tSl + 1.0);
+  p += path(R.plot(slow, X0, X1, mid, amp, 300, 0, ks), C.b, 7, ks > 0 && ks < 1 ? glow(GB, 10) : "");
+  p += g(ramp(t, tSl + 0.3, tSl + 0.7), text(X1, mid - amp - 40, "느린 신호", 38, { f: C.b, a: "end" }));
+  s += g(o, p);
+  // 숫자: 1초에 1,000번 재면 990번 → 10번
+  const n1 = ramp(t, word("s5", "1,000번"), word("s5", "1,000번") + 0.3), n2 = ramp(t, word("s5", "990번"), word("s5", "990번") + 0.3),
+    n3 = ramp(t, word("s5", "10번"), word("s5", "10번") + 0.3);
+  let q = g(n1, text(540, 1000, `1초에 ${span("1,000번", C.fg)} 잴 때`, 40, { f: C.mu, w: 700 }));
+  q += g(n2, text(300, 1135, "990번", 84, { f: C.a, w: 800, x: TN }) + text(300, 1200, "진짜 떨림", 34, { f: C.mu, w: 600 }));
+  q += g(n3, text(540, 1118, "→", 60, { f: C.mu }) + text(780, 1135, "10번", 84, { f: C.b, w: 800, x: TN }) + text(780, 1200, "보이는 떨림", 34, { f: C.mu, w: 600 }));
+  s += g(o, q);
+  return s;
+}
+
+// ---------- 음 높이 그래프 (make_audio.py와 같은 수치) ----------
+const FS = 8000, F0 = 1000, F1 = 7000, DUR = 2.4, CUT = 3400, ORDER = 8;
+const fTrue = (s) => F0 + (F1 - F0) * s / DUR;
+const fHeard = (f) => Math.abs(f - FS * Math.round(f / FS));
+const gainLP = (f) => 1 / Math.sqrt(1 + (f / CUT) ** (2 * ORDER));
+const GX0 = 190, GX1 = 990, GY0 = 1150, GY1 = 580;
+const gx = (s) => GX0 + (GX1 - GX0) * s / DUR, gy = (f) => GY0 - (GY0 - GY1) * f / FS;
+function line(fn, s0, s1, col, w, extra = "") {
+  if (s1 <= s0) return "";
+  let d = "";
+  const n = Math.max(2, Math.ceil((s1 - s0) / DUR * 240));
+  for (let i = 0; i <= n; i++) { const s = lerp(s0, s1, i / n); d += (i ? "L" : "M") + gx(s).toFixed(1) + "," + gy(fn(s)).toFixed(1); }
+  return path(d, col, w, extra);
+}
+function chartPart(t) {
+  const o = ramp(t, tD1 + 0.2, tD1 + 0.7) * (1 - ramp(t, tF5, tF5 + 0.45));
+  if (o <= 0.004) return "";
+  let s = seg(GX0, GY0, GX1, GY0, C.dim, 3) + seg(GX0, GY0, GX0, GY1, C.dim, 3);
+  for (const f of [0, 4000, 8000]) s += text(GX0 - 18, gy(f) + 11, R.num(f), 30, { f: C.mu, a: "end", w: 600, x: TN });
+  s += text(GX0 - 18, GY1 - 40, "Hz", 30, { f: C.mu, a: "end", w: 600 });
+  s += text(GX1, GY0 + 50, "시간 →", 30, { f: C.mu, a: "end", w: 600 });
+  // 8,000의 절반
+  const tHalf = word("d4", "절반"), kh = ramp(t, tHalf, tHalf + 0.35);
+  s += seg(GX0, gy(4000), GX1, gy(4000), kh > 0 ? C.fg : C.dim, 3, `stroke-dasharray="14 12" opacity="${lerp(0.7, 1, kh)}"`);
+  s += g(kh, text(GX1, gy(4000) - 18, "8,000의 절반", 34, { a: "end", w: 700 }));
+  // 1회차: 거르지 않고 잼
+  const p1 = clamp((t - cRaw.t0) / DUR, 0, 1) * DUR;
+  const fade1 = 1 - 0.8 * ramp(t, word("f1", "걸러"), word("f1", "걸러") + 0.5);
+  const kFake = ramp(t, word("d4", "가짜"), word("d4", "가짜") + 0.35);
+  let a = line(fTrue, 0, p1, C.mu, 3, `stroke-dasharray="10 10"`);
+  a += line((x) => fHeard(fTrue(x)), 0, Math.min(p1, DUR / 2), C.a, 7);
+  if (p1 > DUR / 2) a += line((x) => fHeard(fTrue(x)), DUR / 2, p1, kFake > 0.5 ? C.b : C.a, 7, kFake > 0 ? glow(GB, 10 * kFake) : "");
+  if (p1 > 0 && p1 < DUR) a += `<circle cx="${gx(p1).toFixed(1)}" cy="${gy(fHeard(fTrue(p1))).toFixed(1)}" r="14" fill="${C.a}" ${glow(GA, 14)}/>`;
+  const kEnd = ramp(t, cRaw.t1 - 0.2, cRaw.t1 + 0.2);
+  a += g(kEnd, text(gx(DUR) - 10, gy(F1) - 22, "넣은 음", 34, { f: C.mu, a: "end", w: 700 }));
+  a += g(kEnd * (1 - kFake), text(gx(DUR) - 10, gy(F0) + 56, "들리는 음", 34, { f: C.a, a: "end", w: 700 }));
+  a += g(kFake, text(gx(DUR) - 10, gy(F0) + 60, "가짜 소리", 40, { f: C.b, a: "end", w: 800 }));
+  s += g(fade1, a);
+  // 필터: 3,400 Hz 위를 막는다
+  const tFl = word("f1", "걸러"), kF = ramp(t, tFl, tFl + 0.4);
+  s += g(kF, seg(GX0, gy(CUT), GX1, gy(CUT), C.a, 4) + text(GX1, gy(CUT) + 46, "필터: 이 위로는 막기", 34, { f: C.a, a: "end", w: 700 }));
+  // 2회차: 거른 다음 잼. 선의 진하기 = 필터를 지난 세기
+  const p2 = clamp((t - cFlt.t0) / DUR, 0, 1) * DUR;
+  if (p2 > 0) {
+    const N = 60;
+    let b = "";
+    for (let i = 0; i < N; i++) {
+      const s0 = (i / N) * DUR, s1 = Math.min(((i + 1) / N) * DUR + 0.01, p2);
+      if (s0 >= p2) break;
+      const gn = gainLP(fTrue(s0));
+      b += g(gn, line((x) => fHeard(fTrue(x)), s0, s1, C.a, 7));
+      b += g(0.6, line(fTrue, s0, s1, C.mu, 3, `stroke-dasharray="10 10"`));
+    }
+    if (p2 < DUR) { const gn = gainLP(fTrue(p2)); b += g(gn, `<circle cx="${gx(p2).toFixed(1)}" cy="${gy(fHeard(fTrue(p2))).toFixed(1)}" r="14" fill="${C.a}" ${glow(GA, 14)}/>`); }
+    s += b;
+  }
+  return g(o, s);
+}
+
+// ---------- 칩 앞의 필터 ----------
+function chipPart(t) {
+  const o = ramp(t, tF5 + 0.2, tF5 + 0.7) * (1 - ramp(t, tE1 - 0.5, tE1));
+  if (o <= 0.004) return "";
+  const ph = t * 1.4, W0 = 170, W1 = 910;
+  const sl = (x) => Math.sin(2 * Math.PI * (2 * x - ph));
+  const mix = (x) => 0.65 * sl(x) + 0.35 * Math.sin(2 * Math.PI * (19 * x - ph * 4));
+  let s = text(540, 545, "들어오는 신호", 34, { f: C.mu, w: 600 });
+  s += path(R.plot(mix, W0, W1, 625, 55, 600), C.fg, 4);
+  s += seg(540, 690, 540, 730, C.mu, 3);
+  s += `<rect x="390" y="735" width="300" height="88" rx="10" fill="none" stroke="${C.a}" stroke-width="5"/>` + text(540, 795, "필터", 46, { f: C.a, w: 800 });
+  s += seg(540, 828, 540, 868, C.mu, 3);
+  s += path(R.plot(sl, W0, W1, 930, 55, 300), C.fg, 4);
+  s += seg(540, 995, 540, 1035, C.mu, 3);
+  s += `<rect x="390" y="1040" width="300" height="88" rx="10" fill="none" stroke="${C.fg}" stroke-width="5"/>` + text(540, 1100, "ADC", 46, { w: 800 });
+  s += text(720, 1098, "소리를 숫자로 바꾸는 칩", 30, { f: C.mu, a: "start", w: 600 });
+  let dots = "";
+  for (let i = 0; i <= 24; i++) { const x = i / 24, px = W0 + (W1 - W0) * x; dots += `<circle cx="${px.toFixed(1)}" cy="${(1200 - sl(x) * 32).toFixed(1)}" r="7" fill="${C.b}"/>`; }
+  s += dots;
+  return g(o, s);
+}
+
+Reel.stage((t) => {
+  svg.innerHTML = wheelPart(t) + signalPart(t) + chartPart(t) + chipPart(t);
+  R.header(t, HEAD);
+});
+</script>
