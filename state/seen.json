@@ -26,14 +26,12 @@
     "https://etnews.com/20261219000062": "2026-12-20T08:37:55+09:00",
     "https://etnews.com/20261220000012": "2026-12-22T19:32:54+09:00",
     "https://etnews.com/20261222000425": "2026-12-22T19:32:54+09:00",
-    "https://semiengineering.com/chip-industry-week-in-review-165": "2026-11-23T08:37:03+09:00",
+    "https://etnews.com/20261223000273": "2026-12-23T19:32:09+09:00",
     "https://semiengineering.com/chip-industry-week-in-review-166": "2026-12-06T08:35:53+09:00",
     "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix": "2026-12-02T08:37:05+09:00",
     "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes": "2026-11-25T08:37:28+09:00",
     "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next": "2026-12-13T08:36:47+09:00",
     "https://spectrum.ieee.org/chinese-memory-industry": "2026-12-22T19:32:54+09:00",
-    "https://thelec.kr/news/articleView.html?idxno=65735": "2026-11-23T08:37:03+09:00",
-    "https://thelec.kr/news/articleView.html?idxno=65739": "2026-11-23T08:37:03+09:00",
     "https://thelec.kr/news/articleView.html?idxno=65796": "2026-11-24T08:37:08+09:00",
     "https://thelec.kr/news/articleView.html?idxno=65900": "2026-11-26T08:37:14+09:00",
     "https://thelec.kr/news/articleView.html?idxno=65989": "2026-11-27T08:36:45+09:00",
@@ -84,6 +82,7 @@
     "https://theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580": "2026-11-28T08:37:49+09:00",
     "https://theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466": "2026-12-15T08:36:00+09:00",
     "https://theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464": "2026-12-01T08:36:35+09:00",
+    "https://theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211": "2026-12-23T19:32:09+09:00",
     "https://theregister.com/systems/2026/11/24/us-blacklists-megaspeed-hours-after-jensen-huang-returns-to-nvidia/5311901": "2026-11-25T08:37:28+09:00",
     "https://theregister.com/systems/2026/11/25/huawei-and-crew-tout-homegrown-eda-tools-to-overcome-chinas-fab-deficit/5312205": "2026-11-26T08:37:14+09:00",
     "https://theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515": "2026-12-01T08:36:35+09:00",
@@ -95,6 +94,7 @@
     "https://tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits": "2026-12-14T08:35:06+09:00",
     "https://tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028": "2026-12-19T08:35:52+09:00",
     "https://tomshardware.com/pc-components/dram/penguin-shows-off-photonic-memory-box-at-sc26-that-can-expand-ai-accelerator-capacity-over-optical-links-device-sports-up-to-576gb-of-hbm3e-customer-samples-expected-in-2027": "2026-11-24T08:37:08+09:00",
+    "https://tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed": "2026-12-23T19:32:09+09:00",
     "https://tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": "2026-12-13T08:36:47+09:00",
     "https://tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112": "2026-12-20T08:37:55+09:00",
     "https://tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent": "2026-12-10T08:37:59+09:00",
@@ -102,6 +102,7 @@
     "https://tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions": "2026-12-22T19:32:54+09:00",
     "https://tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-08T08:38:25+09:00",
     "https://tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": "2026-12-17T08:36:44+09:00",
+    "https://tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators": "2026-12-23T19:32:09+09:00",
     "https://tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2": "2026-12-15T08:36:00+09:00",
     "https://tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": "2026-12-12T08:37:01+09:00",
     "https://tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls": "2026-11-27T08:36:45+09:00",
@@ -131,6 +132,7 @@
     "https://trendforce.com/presscenter/news/20261208-13345.html": "2026-12-09T08:36:04+09:00",
     "https://trendforce.com/presscenter/news/20261209-13347.html": "2026-12-12T08:37:01+09:00",
     "https://trendforce.com/presscenter/news/20261210-13349.html": "2026-12-11T08:37:03+09:00",
-    "https://trendforce.com/presscenter/news/20261218-13365.html": "2026-12-19T08:35:52+09:00"
+    "https://trendforce.com/presscenter/news/20261218-13365.html": "2026-12-19T08:35:52+09:00",
+    "https://trendforce.com/presscenter/news/20261223-13370.html": "2026-12-23T19:32:09+09:00"
   }
 }

@@ -1,0 +1,35 @@
+{
+  "id": "48e3de7ef2",
+  "link": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2026-12-23T04:20+09:00",
+  "headline": "美 의회 통과한 중국 칩 통제법, 대부분 이미 있던 규제",
+  "bullets": [
+    "기존 수출 통제를 법률로 못 박은 수준이라는 분석",
+    "구형 노광장비 판매·정비 제한과 밀수 단속은 강화",
+    "트럼프 대통령 서명 남아…H200 수출 예외는 유지"
+  ],
+  "caption": "美 의회 통과한 중국 칩 통제법, 대부분 이미 있던 규제\n\n미국 의회가 중국의 첨단 반도체 접근을 막는 법안을 통과시켰지만, 실제로 달라지는 것은 많지 않다는 분석이 나왔습니다. 영국 IT 매체 더레지스터는 AI 칩과 반도체 장비에 관한 핵심 조항 상당수가 미국 상무부가 이미 시행 중인 수출 통제와 비슷하다고 짚었습니다. 정부 규정이던 내용을 법률로 옮긴 셈입니다. 정부 승인을 받으면 엔비디아의 AI 칩 H200을 중국에 팔 수 있게 한 예외도 그대로 남았습니다. 새로 강해지는 부분도 있습니다. 빛으로 반도체 회로를 그리는 노광장비 가운데, 중국이 지금까지 활용해 온 구형 장비의 판매와 정비를 더 폭넓게 제한합니다. 칩 밀수 단속과 위반 시 처벌도 강화됩니다. 앞으로 정부가 더 강력한 칩의 수출을 허용하려 할 때 의회의 감독을 더 받게 된다는 점도 변화입니다. 법안은 트럼프 대통령이 서명해야 효력이 생깁니다.\n\n출처: The Register\nhttps://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211\n\n#반도체 #semiconductor #수출통제 #미중갈등 #AI칩 #노광장비 #엔비디아",
+  "photo_queries": [
+    "us capitol building",
+    "photolithography yellow light cleanroom",
+    "integrated circuit macro"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1273914",
+    "query": "us capitol building",
+    "file": "48e3de7ef2.photo.jpg",
+    "download_url": "https://pixabay.com/get/g4916ee314fa03639291f6fae13484bf9df73332558b7b0fe7d8e60e9b74223d13e77977aef08af6e1320459b7802c336ef41f5108e6174265ca05fb2aad77d5d_1280.jpg",
+    "page_url": "https://pixabay.com/photos/us-capitol-washington-dc-government-1273914/",
+    "photographer": "Proulain",
+    "photographer_url": "https://pixabay.com/users/Proulain-2265751/",
+    "alt": "us capitol, capitol, capitol-building, washington, washington-dc, government, congress, landmark, architecture, neoclassical, dome, facade, federal, politics, democracy, united-states, american, historic, tree, cityscape",
+    "width": 2048,
+    "height": 1536,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Proulain / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "24a98f7e9d",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+  "source": "Tom's Hardware",
+  "category": "AI·설계",
+  "published_at": "2026-12-22T23:42+09:00",
+  "headline": "인텔, 中에 AI 칩 최대 220억달러어치 팔기로 했나",
+  "bullets": [
+    "로이터 \"알리바바 등 中 기업이 200만개 넘게 구매 의사\"",
+    "엔비디아 중국용 칩 출하 중단이 인텔에 기회로",
+    "확정 주문은 아직…美 수출 통제와 생산 능력이 변수"
+  ],
+  "caption": "인텔, 中에 AI 칩 최대 220억달러어치 팔기로 했나\n\n인텔이 중국 대형 IT 기업들에서 160억~220억달러 규모의 AI 칩 구매 약속을 받았다고 로이터가 보도했습니다. 알리바바, 바이트댄스, 텐센트가 '크레센트 아일랜드'라는 인텔의 새 AI 칩을 200만개 넘게 사겠다는 뜻을 밝혔다는 내용입니다. 이 칩은 이미 만들어진 AI가 질문에 답하는 과정인 '추론'에 주로 쓰입니다. 엔비디아가 미국 수출 통제를 제대로 지키는지 의심받는 가운데 중국 기업들이 주문했던 칩의 출하를 멈추면서 인텔에 기회가 생겼습니다. AI 칩 시장에서 엔비디아에 밀려 있던 인텔에는 첫 대형 성과가 될 수 있습니다. 하지만 아직 확정된 주문은 아닙니다. 공개된 칩 성능이 미국의 수출 허가 기준을 넘어 중국용 제품이 따로 필요할 수 있고, 중국 정부가 자국 업체를 보호하려고 수입을 막을 가능성도 있습니다. 양산은 내년 2분기에 시작될 예정이며, 연간 생산량이 수요에 못 미칠 수 있다는 점도 숙제입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators\n\n#반도체 #semiconductor #인텔 #AI칩 #GPU #수출통제 #엔비디아",
+  "photo_queries": [
+    "graphics card closeup",
+    "computer chip gold pins",
+    "supercomputer cabinets"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5881458",
+    "query": "computer chip gold pins",
+    "file": "24a98f7e9d.photo.jpg",
+    "download_url": "https://pixabay.com/get/gf4ac48b4b6900902bc78ad879ac174aacf19874d812a3ede2f6afbbf1a9872c74ba7e420af7592c8a87dfe892851cf64705755601fa95a75b140f6ce69ea2aa1_1280.jpg",
+    "page_url": "https://pixabay.com/photos/microchip-chip-processor-integrated-5881458/",
+    "photographer": "dexmac",
+    "photographer_url": "https://pixabay.com/users/dexmac-12233086/",
+    "alt": "microprocessor, processor, microchip, integrated circuit, semiconductor, computer hardware, electronics, computer component, gold pin, contact pin, silicon chip, pin grid, macro, close-up, technology, computing, hardware, gold, black, precision engineering",
+    "width": 5444,
+    "height": 3624,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: dexmac / Pixabay"
+  }
+}

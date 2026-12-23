@@ -1,0 +1,35 @@
+{
+  "id": "51d2452f07",
+  "link": "https://www.etnews.com/20261223000273",
+  "source": "전자신문",
+  "category": "기업·실적",
+  "published_at": "2026-12-23T16:30+09:00",
+  "headline": "삼성전자, 내년 영업이익 목표 580조원으로 잡았다",
+  "bullets": [
+    "내년 영업이익 예상치 580조원 안팎, 경영진에 보고",
+    "올해 예상 영업이익보다 50% 높은 공격적인 목표",
+    "AI 투자 확대에 따른 탄탄한 메모리 수요가 배경"
+  ],
+  "caption": "삼성전자, 내년 영업이익 목표 580조원으로 잡았다\n\n삼성전자가 내년에 580조원 안팎의 영업이익을 내겠다는 목표를 세운 것으로 알려졌습니다. 영업이익은 물건을 팔아 번 돈에서 재료비와 인건비 같은 비용을 뺀, 본업으로 남긴 돈입니다. 이 숫자는 회사가 공식 발표한 실적 전망이 아니라, 내년 사업 계획을 짜는 글로벌 전략 회의를 준비하면서 내부적으로 계산해 주요 경영진에게 보고한 수치입니다. 목표를 높게 잡은 배경에는 메모리 반도체가 있습니다. 메모리는 데이터를 저장하는 칩으로, AI 서비스를 돌리는 데이터센터에 대량으로 들어갑니다. 내년에도 전 세계 AI 투자가 올해보다 크게 늘 것으로 전망되고, 고객사와 미리 물량을 약속하는 장기공급계약도 맺어 둔 만큼 달성 가능성이 높다는 평가가 나옵니다. 다만 AI 시장의 불확실성 때문에 메모리 성장세가 둔화할 수 있다는 우려도 함께 있습니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261223000273\n\n#반도체 #semiconductor #삼성전자 #메모리반도체 #영업이익 #AI반도체",
+  "photo_queries": [
+    "ram chips green module",
+    "smartphone production factory",
+    "semiconductor engineer laboratory"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1911693",
+    "query": "ram chips green module",
+    "file": "51d2452f07.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd1782df012e0eb518b34aa3b7a621018009a888f32b0ad151edb623097e231858f238a7d361b23bf2fe3885bfffcc19bd31eb62d873f56cc67d1def7757beac0_1280.jpg",
+    "page_url": "https://pixabay.com/photos/printed-circuit-board-1911693/",
+    "photographer": "stux",
+    "photographer_url": "https://pixabay.com/users/stux-12364/",
+    "alt": "ram, memory, module, dimm, so-dimm, computer, hardware, electronics, chip, circuit, circuit-board, pcb, green, technology, component, data, storage, upgrade, closeup, laptop",
+    "width": 5472,
+    "height": 3648,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: stux / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "3bbbb8c967",
+  "link": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-23T05:24+09:00",
+  "headline": "PC 부품 820만달러어치 훔친 혐의로 美서 15명 기소",
+  "bullets": [
+    "캘리포니아·애리조나의 창고와 화물트럭 노린 혐의",
+    "2024년 12월엔 창고 한 곳서 700만달러어치 도난",
+    "9명 신원 확인, 6명은 도주 중…내년 1월 법정 출석"
+  ],
+  "caption": "PC 부품 820만달러어치 훔친 혐의로 美서 15명 기소\n\n미국 연방 검찰이 820만달러어치 컴퓨터 부품을 훔친 혐의로 15명을 재판에 넘겼습니다. 공소 내용에 따르면 이들은 약 6년에 걸쳐 캘리포니아와 애리조나의 창고와 화물트럭을 미리 살펴본 뒤 컴퓨터와 그래픽카드 등을 노렸습니다. 그래픽카드는 화면을 그리는 부품이지만 AI 계산에도 쓰이는 비싼 부품입니다. 2024년 12월에는 창고 한 곳에서 700만달러어치가 사라졌고, 시카고의 창고에서도 500만달러가 넘는 부품을 훔치려다 실패한 것으로 조사됐습니다. 트럭에서 물건을 빼내다 운전기사에게 들키자 위협했다는 혐의도 있습니다. 부품 값이 오르면서 비슷한 절도도 늘고 있는데, 지난달에도 캘리포니아에서 1100만달러가 넘는 엔비디아 칩이 도난당했습니다. 아직 재판 전이라 혐의가 확정된 것은 아니며, 붙잡힌 피고인들은 내년 1월 13일 법정에 섭니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed\n\n#반도체 #semiconductor #그래픽카드 #GPU #PC부품 #공급망",
+  "photo_queries": [
+    "warehouse pallets shelves",
+    "semi truck highway cargo",
+    "desktop computer parts"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5209516",
+    "query": "desktop computer parts",
+    "file": "3bbbb8c967.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd018dafac5fb17de798b433f2ea35987b0dda9af83b39797da606dd7608e4d5de5064d443f7adc92f5348b303375d2a1b00a52d921304d8a641513565db05ae6_1280.jpg",
+    "page_url": "https://pixabay.com/photos/power-supply-case-computer-5209516/",
+    "photographer": "16671105",
+    "photographer_url": "https://pixabay.com/users/16671105-16671105/",
+    "alt": "power, supply, case, computer",
+    "width": 3456,
+    "height": 2304,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 16671105 / Pixabay"
+  }
+}
