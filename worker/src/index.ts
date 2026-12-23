@@ -1,6 +1,7 @@
 // Semifeed 승인·게시 Worker
 //
-// fetch:     Slack [승인][반려] 버튼 콜백. 서명을 검증하고 바로 200을 돌려준 뒤
+// fetch:     GET /media/<날짜>/<id>.mp4는 릴스 영상을 video/mp4로 내보낸다 (Instagram이 받아 간다).
+//            POST는 Slack [승인][반려] 버튼 콜백. 서명을 검증하고 바로 200을 돌려준 뒤
 //            (Slack은 3초 안에 응답을 요구한다) 게시는 waitUntil에서 이어서 한다.
 // scheduled: 5분마다 Instagram 처리가 늦었던 게시를 마무리하고, 자동 게시 대기열(state/autopost.json)에서
 //            게시할 때가 된 카드를 한 장 시작한다. 매일 한 번 토큰을 갱신한다.
@@ -21,11 +22,16 @@ export interface Env {
   AUTO_PUBLISH_DELAY_MIN?: string;
   /** slack_post.py가 쓰는 자동 게시 대기열의 raw URL. */
   AUTOPOST_QUEUE_URL?: string;
+  /** 이 Worker의 공개 주소. 릴스 영상을 Instagram에 video/mp4로 건네는 /media/ 경로에 쓴다. */
+  PUBLIC_URL?: string;
   STATE: KVNamespace;
 }
 
 // 버튼 value: "<날짜>/<카드 id>". 경로 조작을 막기 위해 형식을 엄격히 제한한다.
 const KEY_PATTERN = /^\d{4}-\d{2}-\d{2}\/[A-Za-z0-9_-]{1,64}$/;
+// GET /media/<날짜>/<id>.mp4: 저장소의 릴스 영상을 Content-Type video/mp4로 다시 내보낸다.
+// raw.githubusercontent.com은 mp4를 application/octet-stream으로 주기 때문이다.
+const MEDIA_PATH = /^\/media\/(\d{4}-\d{2}-\d{2}\/[A-Za-z0-9_-]{1,64})\.mp4$/;
 const REFRESH_CRON = "0 18 * * *";
 // 무료 플랜의 waitUntil은 응답 후 약 30초까지 이어진다. 그 안에서 끝내고 나머지는 Cron에 넘긴다.
 const POLL_DEADLINE_MS = 20_000;
@@ -56,6 +62,8 @@ interface Pending {
   /** 이미지 컨테이너. 만들기 전에 한도에 걸렸으면 비어 있다. */
   containerId?: string;
   caption?: string;
+  /** 카드 JSON의 type. "reel"이면 <key>.mp4를 릴스로 올린다. */
+  kind?: "image" | "reel";
   /** media_publish를 부른 시각. 이후에는 다시 발행하기 전에 이미 게시됐는지부터 확인한다. */
   publishAttemptedAt?: number;
   /** 호출 한도 초과를 Slack에 알린 시각. */
@@ -83,6 +91,7 @@ interface SlackAction {
 
 export default {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+    if (request.method === "GET" || request.method === "HEAD") return serveMedia(env, request);
     if (request.method !== "POST") return new Response("semifeed worker", { status: 200 });
 
     const body = await request.text();
@@ -151,7 +160,7 @@ export async function handleAction(
   const done = await advance(env, pending, poll);
   if (!done && !pending.rateLimitedAt) {
     // Instagram 처리가 늦으면 5분 Cron이 이어받는다.
-    await update(`⏳ Instagram이 이미지를 처리하는 중입니다. 몇 분 안에 자동으로 게시됩니다 · <@${user}> 승인`);
+    await update(`⏳ Instagram이 이미지·영상을 처리하는 중입니다. 몇 분 안에 자동으로 게시됩니다 · <@${user}> 승인`);
   }
 }
 
@@ -164,8 +173,16 @@ async function advance(env: Env, pending: Pending, poll: { deadlineMs: number; i
     const instagram = new InstagramClient(await currentToken(env), env.IG_USER_ID, env.IG_API_VERSION);
 
     if (!pending.containerId) {
-      if (pending.caption === undefined) pending.caption = (await fetchCard(env, pending.key)).caption;
-      pending.containerId = await instagram.createContainer(`${env.CARDS_BASE_URL}/${pending.key}.jpg`, pending.caption);
+      if (pending.caption === undefined || pending.kind === undefined) {
+        const card = await fetchCard(env, pending.key);
+        pending.caption = card.caption;
+        pending.kind = card.kind;
+      }
+      const cover = `${env.CARDS_BASE_URL}/${pending.key}.jpg`;
+      pending.containerId =
+        pending.kind === "reel"
+          ? await instagram.createReelContainer(mediaUrl(env, pending.key), pending.caption, cover)
+          : await instagram.createContainer(cover, pending.caption);
       await savePending(env, pending);
     }
     for (;;) {
@@ -284,7 +301,9 @@ export async function startNextAuto(env: Env, poll = CRON_POLL, now = Date.now()
     const pending: Pending = { key: item.key, channel: item.channel, ts: item.ts, user: "", blocks: previewBlocks(env, item.key), createdAt: now };
     await savePending(env, pending);
     try {
-      pending.caption = (await fetchCard(env, item.key)).caption;
+      const card = await fetchCard(env, item.key);
+      pending.caption = card.caption;
+      pending.kind = card.kind;
       pending.blocks = previewBlocks(env, item.key, pending.caption);
       await savePending(env, pending);
     } catch (error) {
@@ -333,12 +352,35 @@ export async function refreshStoredToken(env: Env): Promise<void> {
   console.log("instagram token refreshed, expires in", refreshed.expiresIn, "s");
 }
 
-async function fetchCard(env: Env, key: string): Promise<{ caption: string }> {
+async function fetchCard(env: Env, key: string): Promise<{ caption: string; kind: "image" | "reel" }> {
   const response = await fetch(`${env.CARDS_BASE_URL}/${key}.json`, { cf: { cacheTtl: 0 } });
   if (!response.ok) throw new Error(`카드 메타데이터를 읽지 못했습니다 (${response.status})`);
-  const card = (await response.json()) as { caption?: string };
+  const card = (await response.json()) as { caption?: string; type?: string };
   if (!card.caption) throw new Error("카드에 caption이 없습니다");
-  return { caption: card.caption };
+  const kind = card.type === "reel" ? "reel" : "image";
+  if (kind === "reel" && !env.PUBLIC_URL) throw new Error("릴스를 올리려면 wrangler.toml에 PUBLIC_URL이 있어야 합니다");
+  return { caption: card.caption, kind };
+}
+
+function mediaUrl(env: Env, key: string): string {
+  return `${env.PUBLIC_URL!.replace(/\/$/, "")}/media/${key}.mp4`;
+}
+
+/** 릴스 영상을 저장소에서 받아 video/mp4로 내보낸다. 정해진 형식의 경로만 받는다. */
+export async function serveMedia(env: Env, request: Request): Promise<Response> {
+  const match = MEDIA_PATH.exec(new URL(request.url).pathname);
+  if (!match) return new Response("semifeed worker", { status: 200 });
+  const headers: Record<string, string> = {};
+  const range = request.headers.get("Range");
+  if (range) headers.Range = range;
+  const upstream = await fetch(`${env.CARDS_BASE_URL}/${match[1]}.mp4`, { headers });
+  if (!upstream.ok) return new Response("not found", { status: 404 });
+  const out = new Headers({ "Content-Type": "video/mp4", "Accept-Ranges": "bytes", "Cache-Control": "public, max-age=300" });
+  for (const name of ["Content-Length", "Content-Range"]) {
+    const value = upstream.headers.get(name);
+    if (value) out.set(name, value);
+  }
+  return new Response(request.method === "HEAD" ? null : upstream.body, { status: upstream.status, headers: out });
 }
 
 function sleep(ms: number): Promise<void> {

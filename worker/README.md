@@ -13,6 +13,10 @@ Cron 5분마다: 진행 중인 게시 마무리 → 진행 중인 게시가 없�
 
 - 올리기 싫은 카드는 10분 안에 Slack에서 [반려]를 누르면 됩니다. [지금 게시]는 기다리지 않고 바로 올립니다.
 - 실패하면 KV에 `failed`로 남겨 자동으로 다시 시도하지 않고, 메시지에 버튼을 되살립니다 (원인을 확인한 뒤 [승인]).
+- 릴스: 카드 JSON에 `type: "reel"`이 있으면(`scripts/reel.py`가 만든 `<id>-reel.json`) 이미지 대신 릴스로 올립니다.
+  Instagram `/media`에 `media_type=REELS`, `video_url=<PUBLIC_URL>/media/<날짜>/<id>.mp4`, `cover_url=<id>.jpg의 raw URL`, `share_to_feed=true`.
+  `GET /media/<날짜>/<id>.mp4`는 저장소의 영상을 `video/mp4`로 다시 내보냅니다 (raw URL은 `application/octet-stream`이라서).
+  영상은 처리에 몇 분 걸려 보통 다음 Cron들이 이어서 마무리합니다.
 - 끄기: `wrangler.toml`의 `AUTO_PUBLISH = "false"`로 푸시하고, `config/semifeed.json`의 `auto_publish`를 `false`로 바꾸면 예전처럼 승인 요청으로 돌아갑니다.
 
 ## 동작

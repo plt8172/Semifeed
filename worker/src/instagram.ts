@@ -1,5 +1,5 @@
 // Instagram API with Instagram Login (graph.instagram.com) 호출.
-// 이미지 게시는 컨테이너 생성 → 처리 완료 확인 → 발행 세 단계다.
+// 이미지·릴스 게시는 컨테이너 생성 → 처리 완료 확인 → 발행 세 단계다.
 
 export type ContainerStatus = "FINISHED" | "IN_PROGRESS" | "ERROR" | "EXPIRED" | "PUBLISHED";
 
@@ -12,6 +12,14 @@ export class InstagramClient {
 
   async createContainer(imageUrl: string, caption: string): Promise<string> {
     const result = await this.call("POST", `${this.userId}/media`, { image_url: imageUrl, caption });
+    return result.id as string;
+  }
+
+  /** 릴스 컨테이너. 영상은 Instagram이 video_url에서 받아 가 처리하므로 이미지보다 FINISHED까지 오래 걸린다. */
+  async createReelContainer(videoUrl: string, caption: string, coverUrl?: string): Promise<string> {
+    const params: Record<string, string> = { media_type: "REELS", video_url: videoUrl, caption, share_to_feed: "true" };
+    if (coverUrl) params.cover_url = coverUrl;
+    const result = await this.call("POST", `${this.userId}/media`, params);
     return result.id as string;
   }
 
