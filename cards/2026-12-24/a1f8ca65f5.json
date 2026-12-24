@@ -1,0 +1,35 @@
+{
+  "id": "a1f8ca65f5",
+  "link": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+  "source": "The Register",
+  "category": "기업·실적",
+  "published_at": "2026-12-24T03:29+09:00",
+  "headline": "엔비디아, 젠슨 황 갑자기 없어도 회사 돌릴 비상팀 만든다",
+  "bullets": [
+    "젠슨 황 CEO, 이사회와 '임시 최고운영팀' 구상 공개",
+    "CEO 유고 때 분기 실적·사업 운영을 이어 가는 역할",
+    "후계자는 미리 정하지 않겠다는 입장은 유지"
+  ],
+  "caption": "엔비디아, 젠슨 황 갑자기 없어도 회사 돌릴 비상팀 만든다\n\n엔비디아가 젠슨 황 최고경영자(CEO)가 갑자기 자리를 비우는 상황에 대비해 회사를 이끌 비상팀을 두기로 했습니다. 황 CEO가 이번 주 팟캐스트에 나와 이사회와 함께 '임시 최고운영팀'이라는 방안을 마련했다고 직접 밝혔습니다. 엔비디아는 AI 학습과 서비스에 쓰이는 반도체를 만드는 회사로, 정해진 후계자가 없다는 점이 오래전부터 약점으로 꼽혔습니다. 황 CEO는 지난 11월 사임했다가 발표 11일 만에 복귀했고, 그 사이 주가가 급락하면서 주주들의 걱정이 커졌습니다. 비상팀은 미리 지정해 두었다가 CEO가 일을 할 수 없게 되면 사업을 끊김 없이 이어 가는 역할을 맡습니다. 다만 후계자를 정하는 것은 아닙니다. 황 CEO는 10~20년 뒤 회사에 가장 알맞은 CEO가 누구인지는 지금 아무도 알 수 없다며, 후보군을 넓게 키우는 편이 낫다고 설명했습니다.\n\n출처: The Register\nhttps://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310\n\n#반도체 #semiconductor #엔비디아 #젠슨황 #AI반도체 #경영승계 #빅테크",
+  "photo_queries": [
+    "processor chip closeup",
+    "computer motherboard macro",
+    "data center corridor"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7388620",
+    "query": "data center corridor",
+    "file": "a1f8ca65f5.photo.jpg",
+    "download_url": "https://pixabay.com/get/g6c18898cf2cef47dfa136f27d40d82b643402af310fa39979079d7f1a7782d71d0ec9ec5100cb7b596dc91607df2770a8e8b83a29614ed16baced6431cca1478_1280.jpg",
+    "page_url": "https://pixabay.com/photos/data-center-technology-server-7388620/",
+    "photographer": "MightyFineBros",
+    "photographer_url": "https://pixabay.com/users/MightyFineBros-17490253/",
+    "alt": "data center, technology, server, network, internet, server farm, infrastructure, cloud, fraud, hacker, cyber, web 3, security, protection, data center, data center, data center, data center, data center, server",
+    "width": 4800,
+    "height": 2700,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: MightyFineBros / Pixabay"
+  }
+}

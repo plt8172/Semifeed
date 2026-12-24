@@ -1,0 +1,36 @@
+{
+  "id": "27c91fd18e",
+  "link": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-24T01:40+09:00",
+  "headline": "중국 기업들, 수출 통제된 엔비디아 칩 5억달러어치 계약",
+  "bullets": [
+    "2023년~올해 8월 계약 23건, 총 5억1210만달러",
+    "최소 1억7750만달러어치는 중국에 실제로 납품",
+    "수출 허가를 받은 곳도 있어 위법 여부는 불분명"
+  ],
+  "caption": "중국 기업들, 수출 통제된 엔비디아 칩 5억달러어치 계약\n\n미국이 중국 수출을 통제해 온 엔비디아 AI 칩을 중국 기업들이 5억달러 넘게 사기로 계약한 기록이 확인됐습니다. 미국 CBS뉴스가 홍콩·상하이·선전·대만 증권거래소의 공시를 뒤져 찾아낸 내용입니다. AI 칩은 챗봇 같은 인공지능을 학습시키고 돌리는 데 쓰이는 고성능 반도체로, 미국은 안보를 이유로 최신 제품의 중국 판매를 제한하고 있습니다. 계약 목록에는 중국 수출이 한 번도 승인된 적 없는 최신 칩 B300도 들어 있었습니다. 다만 일부 기업은 정식 수출 허가를 받은 것으로 보여, 어떤 계약이 규정을 어겼는지는 밝혀지지 않았습니다. 규제가 있어도 중국의 AI 칩 수요가 꺾이지 않았다는 뜻이어서, 미국 정치권의 추가 통제 논의와 맞물려 관심을 끌고 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls\n\n#반도체 #semiconductor #엔비디아 #AI칩 #수출통제 #미중갈등 #GPU",
+  "photo_queries": [
+    "graphics card fans",
+    "cargo containers port",
+    "stacked network servers"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "9365237",
+    "query": "printed circuit board",
+    "file": "27c91fd18e.photo.jpg",
+    "download_url": "https://pixabay.com/get/gbe7478317280279ad1bebc62dfa3672b9575c5a8d2a5618af318bcb527997eceb07af0c403644f232f6820c8481c7bb0b9629292ede7e10f5cf81127c90ef748_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-electronic-phone-samsung-9365237/",
+    "photographer": "Surprising_Media",
+    "photographer_url": "https://pixabay.com/users/Surprising_Media-11873433/",
+    "alt": "circuit, electronic, phone, samsung, connectors, smd, components, technology, printed circuit board",
+    "width": 4726,
+    "height": 2988,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Surprising_Media / Pixabay",
+    "category": "computer"
+  }
+}

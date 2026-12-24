@@ -1,0 +1,35 @@
+{
+  "id": "6af134feea",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67382",
+  "source": "디일렉",
+  "category": "전자·부품",
+  "published_at": "2026-12-24T17:24+09:00",
+  "headline": "LG 美 전기차 배터리, 중국산 대신 LS 소재 쓰나",
+  "bullets": [
+    "LG엔솔, 애리조나 공장서 LS 전구체 쓴 배터리 시험 중",
+    "최종 고객사는 미국 전기차 업체 리비안",
+    "중국산 소재 35% 넘으면 새해부터 美 세액공제 제외"
+  ],
+  "caption": "LG 美 전기차 배터리, 중국산 대신 LS 소재 쓰나\n\nLG에너지솔루션이 미국 애리조나 공장에서 만들 전기차 배터리에 LS 계열사의 국산 소재를 넣어 시험하고 있다고 디일렉이 업계를 인용해 보도했습니다. 이 소재는 전구체로, 배터리의 성능을 좌우하는 양극재를 만들기 직전 단계의 핵심 원료입니다. 지금까지 국내 업계는 전구체와 핵심 금속 원료의 90% 이상을 중국에 의존해 왔습니다. 그런데 새해부터 미국은 중국 등 금지 대상 기관의 소재 비중이 35%를 넘는 배터리에 생산 세액공제를 주지 않습니다. 세금 혜택을 받으려면 중국산을 줄여야 하는 상황이 된 것입니다. LS와 엘앤에프의 합작사가 군산 새만금에서 만든 전구체를 엘앤에프가 양극재로 가공해 공급했고, 내년 4월께 초도 양산이 시작될 예정입니다. 다만 공급이 최종 확정된 단계는 아니며, LG에너지솔루션은 관련 사항을 확인하기 어렵다고 밝혔습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67382\n\n#반도체 #semiconductor #배터리 #LG에너지솔루션 #LS #전구체 #전기차 #리비안",
+  "photo_queries": [
+    "cylindrical battery cells",
+    "electric car charging plug",
+    "lithium battery pack"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4382651",
+    "query": "electric car charging plug",
+    "file": "6af134feea.photo.jpg",
+    "download_url": "https://pixabay.com/get/g97dbdea136a63c1dd236025a0a0d508ac5fa30ee5226a17f003eeab1716fc752f35fa69178402f70e4785cc13a597662c852b6af23f5c4ef3e484943be1854cc_1280.jpg",
+    "page_url": "https://pixabay.com/photos/carsharing-electric-car-automobile-4382651/",
+    "photographer": "andreas160578",
+    "photographer_url": "https://pixabay.com/users/andreas160578-2383079/",
+    "alt": "carsharing, electric car, automobile, smart, small car, nuremberg, charging station, charge, electric car, electric car, electric car, electric car, electric car",
+    "width": 5760,
+    "height": 3840,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: andreas160578 / Pixabay"
+  }
+}

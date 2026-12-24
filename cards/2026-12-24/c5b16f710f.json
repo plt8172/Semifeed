@@ -1,0 +1,35 @@
+{
+  "id": "c5b16f710f",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-24T01:20+09:00",
+  "headline": "中 AI 데이터센터 34GW 짓기로 했는데, 전력망이 발목",
+  "bullets": [
+    "네이멍구에 34GW 규모 약정, 완공은 약 4GW",
+    "발전 설비는 300GW지만 변전소 용량이 거의 한계",
+    "전용 전력망을 다 지어도 7.6GW만 감당 가능"
+  ],
+  "caption": "中 AI 데이터센터 34GW 짓기로 했는데, 전력망이 발목\n\n중국 네이멍구에 AI 데이터센터를 짓겠다는 약속이 34GW까지 불어났지만, 전기를 실어 나를 설비가 따라가지 못하고 있습니다. 시장조사업체 세미애널리시스의 분석입니다. 네이멍구는 석탄과 바람, 햇빛이 풍부해 전기료가 중국 대도시의 절반 수준이고, 날씨가 서늘해 서버를 식히기도 쉬워 데이터센터가 몰렸습니다. 문제는 발전소가 아니라 변전소입니다. 변전소는 발전소에서 온 높은 전압의 전기를 쓸 수 있게 낮춰 나눠 주는 시설인데, 데이터센터 단지에 전기를 대는 주요 변전소가 이미 거의 꽉 찼습니다. 새 변전소가 올해 말부터 가동될 예정이지만 개별 단지로 이어지는 소형 변전소가 늦어져 내년이 특히 어려울 수 있다고 합니다. 투자 약정은 의향서에 가까워 34GW가 모두 지어진다는 뜻은 아닙니다. AI 경쟁에서 칩만큼 전력망도 중요해졌다는 점을 보여 주는 사례입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity\n\n#반도체 #semiconductor #AI데이터센터 #전력망 #변전소 #중국 #전력인프라",
+  "photo_queries": [
+    "electrical substation transformer",
+    "wind turbines grassland",
+    "high voltage power lines"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3196696",
+    "query": "electrical substation transformer",
+    "file": "c5b16f710f.photo.jpg",
+    "download_url": "https://pixabay.com/get/ga12ae0b45835f7d2d2822af193d9d26b42500c5e29c53ddc2d93c36fde11fbc8e69e022f60d113428185b2d5a20a886410ad681679151b447ead8706c8ddd805_1280.jpg",
+    "page_url": "https://pixabay.com/photos/industry-perfomance-heaven-3196696/",
+    "photographer": "Photomat",
+    "photographer_url": "https://pixabay.com/users/Photomat-7904557/",
+    "alt": "substation, electricity, power, energy, high-voltage, grid, transformer, switchgear, transmission, distribution, infrastructure, industrial, engineering, technology, insulator, cable, utility, electrical, outdoor, metal",
+    "width": 3649,
+    "height": 2433,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Photomat / Pixabay"
+  }
+}
