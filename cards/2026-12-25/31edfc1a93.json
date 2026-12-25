@@ -1,0 +1,36 @@
+{
+  "id": "31edfc1a93",
+  "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+  "source": "The Register",
+  "category": "기업·실적",
+  "published_at": "2026-12-25T03:28+09:00",
+  "headline": "SK하이닉스, AI·반도체 펀드에 100억달러 넣는다",
+  "bullets": [
+    "내년 1~12월 분기마다 현금으로 나눠 투입",
+    "펀드 운용은 회사가 아닌 외부에서 맡아",
+    "목적은 AI 산업 성장 참여와 투자 수익 확대"
+  ],
+  "caption": "SK하이닉스, AI·반도체 펀드에 100억달러 넣는다\n\nSK하이닉스가 내년에 AI와 반도체에 투자하는 펀드에 100억달러를 넣겠다고 공시했습니다. 돈은 내년 1월부터 12월까지 분기마다 현금으로 나눠 들어가고, 운용은 외부에서 맡습니다. 회사가 밝힌 목적은 AI 산업의 장기 성장에 참여하고 투자 수익을 높이는 것입니다. SK하이닉스는 HBM을 가장 많이 만드는 회사입니다. HBM은 D램을 여러 층으로 쌓아 데이터를 아주 빠르게 주고받게 한 메모리로, AI 계산용 칩에 꼭 필요하지만 공급이 부족합니다. 메모리를 파는 데서 그치지 않고 AI 산업 자체에도 돈을 대겠다는 움직임으로 볼 수 있습니다. 다만 이 펀드가 어떤 기업에 투자할지, 스타트업도 대상인지는 아직 밝혀지지 않았습니다.\n\n출처: The Register\nhttps://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424\n\n#반도체 #semiconductor #SK하이닉스 #HBM #AI투자 #메모리반도체",
+  "photo_queries": [
+    "silicon wafer semiconductor",
+    "motherboard ram slots",
+    "network switch ports lights"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5315089",
+    "query": "semiconductor",
+    "file": "31edfc1a93.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd3295ceeb4ca13f19c62563c1a1e0508e112a1565734baefb523f6fac46bff33526f7a6980b0ea5a25c2e2080ea90e3643bfdad6f1236143a73b4e32403bcb63_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-electric-trace-computer-5315089/",
+    "photographer": "analogicus",
+    "photographer_url": "https://pixabay.com/users/analogicus-8164369/",
+    "alt": "circuit, electric, trace, computer, circuit board, hardware, mechanical engineering, processor, semiconductor, e waste, connection, component, microchip, technology, printed circuit board, digital, soldered, networking, circuit, circuit board, circuit board, semiconductor, semiconductor, semiconductor, semiconductor, semiconductor, microchip",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: analogicus / Pixabay",
+    "category": "science"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "5a479d3371",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67398",
+  "source": "디일렉",
+  "category": "파운드리",
+  "published_at": "2026-12-24T19:58+09:00",
+  "headline": "TSMC, 반도체 위탁생산 매출 75% 가져갔다",
+  "bullets": [
+    "3분기 TSMC 매출 467억달러, 1년 새 41% 증가",
+    "나머지 위탁생산 전문 업체는 합쳐서 156억달러",
+    "4분기 증가분의 약 90%도 TSMC 몫으로 전망"
+  ],
+  "caption": "TSMC, 반도체 위탁생산 매출 75% 가져갔다\n\n올해 3분기 전 세계 순수 파운드리 매출의 75%를 대만 TSMC 한 곳이 차지했다는 조사 결과가 나왔습니다. 파운드리는 다른 회사가 설계한 반도체를 대신 만들어 주는 위탁생산 사업이고, '순수 파운드리'는 이 일만 전문으로 하는 회사들을 말합니다. 시장조사업체 카운터포인트리서치는 AI 반도체 주문이 늘면서 시장이 1년 전보다 36% 커졌다고 집계했습니다. 특히 TSMC는 회로를 아주 가늘게 새기는 3나노 공정이 웨이퍼 매출의 33%를 차지하며 성장을 이끌었습니다. 삼성전자의 파운드리 매출은 40억달러로 추산됐습니다. 삼성전자처럼 자체 칩도 만드는 회사까지 넣은 더 넓은 기준에서는 TSMC가 43%, 삼성전자가 4%였습니다. 시장이 커져도 그 몫이 대부분 1위 업체로 가고 있어, 경쟁사들이 격차를 좁히기 쉽지 않은 상황입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67398\n\n#반도체 #semiconductor #TSMC #파운드리 #삼성전자 #3나노",
+  "photo_queries": [
+    "semiconductor cleanroom worker",
+    "silicon chip die macro",
+    "industrial robot arm factory"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2791671",
+    "query": "industrial robot arm factory",
+    "file": "5a479d3371.photo.jpg",
+    "download_url": "https://pixabay.com/get/g461376b597c703cd4bd8708ac79af341914942b5957027c9eae0703d83848d0f9a0425d978e5d0bd6dbc0411da016f3ecc32056097b3cbd9230475e9e0417797_1280.jpg",
+    "page_url": "https://pixabay.com/photos/robot-arm-technology-robot-arm-2791671/",
+    "photographer": "jarmoluk",
+    "photographer_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "alt": "robot, robotic-arm, gripper, automation, robotics, industrial, machinery, manufacturing, technology, engineering, factory, equipment, mechanical, orange, cable, wire, precision, industry, machine, science",
+    "width": 3000,
+    "height": 2000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: jarmoluk / Pixabay"
+  }
+}

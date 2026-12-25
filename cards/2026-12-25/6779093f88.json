@@ -1,0 +1,35 @@
+{
+  "id": "6779093f88",
+  "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-25T06:30+09:00",
+  "headline": "美 수출 규제에 엔비디아 AI 칩, 중고 시장서 남아돈다",
+  "bullets": [
+    "중국에 팔 길 막힌 재판매업자들, 재고 떠안아",
+    "중고 거래 규모는 연 10억달러 정도로 추산",
+    "칩을 담보로 한 대출도 많아 값 변동은 부담"
+  ],
+  "caption": "美 수출 규제에 엔비디아 AI 칩, 중고 시장서 남아돈다\n\n미국이 AI 칩의 중국 수출을 더 조이면서, 엔비디아 칩을 되파는 업자들이 팔 곳을 잃고 재고를 떠안고 있습니다. 새 규제는 중개업자를 거쳐 중국 기업에 칩을 넘기는 길까지 제한합니다. 미국의 AI 칩 거래 사이트 GPU마트의 창업자는 갑자기 공급이 몰린 '공급 충격' 상태라고 설명했습니다. 여기서 말하는 칩은 GPU로, 원래 그래픽 처리용이지만 많은 계산을 한꺼번에 할 수 있어 AI를 학습시키고 돌리는 데 쓰입니다. 이런 칩을 담보로 잡고 빌려준 돈이 수십억달러에 이르기 때문에, 중고 값이 크게 흔들리면 돈을 댄 투자자에게도 부담이 될 수 있습니다. 다만 중고 거래는 한 해 10억달러 정도로 전체 AI 칩 시장에 비하면 작아서, 분석가들은 충격이 크게 번지지는 않을 것으로 보고 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers\n\n#반도체 #semiconductor #엔비디아 #AI칩 #GPU #수출규제 #미중갈등",
+  "photo_queries": [
+    "graphics card gpu",
+    "cardboard boxes storage warehouse",
+    "server rack blue light"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "8118380",
+    "query": "server rack blue light",
+    "file": "6779093f88.photo.jpg",
+    "download_url": "https://pixabay.com/get/gf32b7f3f59a3e146f2f910539e2775001ab00db34eb6c20c59e45f9984e32d0feff6375b77764c6c58abe3f43f23f9cbe342b5bb67da99b8151e44b3ffd096dc_1280.jpg",
+    "page_url": "https://pixabay.com/photos/technology-network-storage-industry-8118380/",
+    "photographer": "cookieone",
+    "photographer_url": "https://pixabay.com/users/cookieone-14478386/",
+    "alt": "technology, network, storage, industry, server, system, connection, data, data center, hardware, networking, information, service, room, business, digital, power, station, indoors, computing, computer, concept, internet, support, drive",
+    "width": 6016,
+    "height": 4016,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: cookieone / Pixabay"
+  }
+}
