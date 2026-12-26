@@ -1,0 +1,35 @@
+{
+  "id": "248210752e",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67363",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-24T16:39+09:00",
+  "headline": "이녹스리튬, 국내 배터리 기업에 핵심 원료 공급 시작",
+  "bullets": [
+    "고순도 수산화리튬, 최종 품질 승인 받고 양산 공급",
+    "고객사는 비공개, 디일렉은 삼성SDI 유력 보도",
+    "오창공장 생산능력은 연 2만t, 전기차 40만대분"
+  ],
+  "caption": "이녹스리튬, 국내 배터리 기업에 핵심 원료 공급 시작\n\n이녹스리튬이 국내 주요 배터리 기업에 고순도 수산화리튬을 양산 공급하기 시작했습니다. 수산화리튬은 배터리의 용량과 성능을 좌우하는 양극재를 만들 때 들어가는 핵심 원료로, 주로 전기차용 고성능 배터리에 쓰입니다. 회사는 지난 2월 평가용 샘플을 처음 보낸 뒤 4월부터 최종 승인용 제품을 공급하며 단계별로 품질 검증을 거쳤습니다. 고객사 이름은 공개하지 않았지만, 디일렉은 삼성SDI가 유력하다고 전했습니다. 충북 오창공장은 1년에 2만t을 만들 수 있고, 이는 전기차 약 40만대에 들어갈 규모입니다. 국내 고객을 확보하면서 공장 가동률도 높아질 전망입니다. 배터리 원료는 중국 의존도가 높다는 지적이 이어져 온 분야인데, 이 회사는 국내 생산과 비중국산 원료를 앞세워 배터리·양극재·완성차 업체로 고객을 넓힐 계획입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67363\n\n#반도체 #semiconductor #배터리 #수산화리튬 #이녹스리튬 #전기차 #2차전지",
+  "photo_queries": [
+    "lithium battery cells",
+    "lithium mine salt flat",
+    "electric car battery pack"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "106353",
+    "query": "lithium battery cells",
+    "file": "248210752e.photo.jpg",
+    "download_url": "https://pixabay.com/get/g81be0817522d5c59a0d05ace110c7dfa7de27728becd5d08f01b9b05fda1aae5140b9ee99962ab88ec24bfcefad8675a4239bd517424f838c87c8a67108a4d25_1280.jpg",
+    "page_url": "https://pixabay.com/photos/battery-of-clock-batteries-energy-106353/",
+    "photographer": "saulhm",
+    "photographer_url": "https://pixabay.com/users/saulhm-31267/",
+    "alt": "button-cell, battery, watch-battery, coin-cell, silver, metal, lithium, electronic, power, energy, small, round, isolated, closeup, macro, minimal, gray, mercury-free, positive, voltage",
+    "width": 4288,
+    "height": 3216,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: saulhm / Pixabay"
+  }
+}

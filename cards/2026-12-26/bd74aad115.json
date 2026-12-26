@@ -1,0 +1,35 @@
+{
+  "id": "bd74aad115",
+  "link": "https://www.etnews.com/20261226000045",
+  "source": "전자신문",
+  "category": "기업·실적",
+  "published_at": "2026-12-26T16:38+09:00",
+  "headline": "엔비디아, 올해 AI 기업들에 최소 93조원 투자했다",
+  "bullets": [
+    "AI 개발사·데이터센터 기업에 최소 700억달러",
+    "자사 제품을 쓰는 생태계를 다지려는 행보",
+    "내년에는 투자 속도를 조절할 것이란 전망 우세"
+  ],
+  "caption": "엔비디아, 올해 AI 기업들에 최소 93조원 투자했다\n\nAI 칩 1위 기업 엔비디아가 올해 전 세계 AI 개발사와 데이터센터 관련 기업에 최소 700억달러, 우리 돈 약 93조4000억원을 투자한 것으로 나타났습니다. 미국 방송 CNBC가 스타트업 투자 데이터 업체 딜룸의 자료를 인용해 전한 수치입니다. 데이터센터는 AI를 학습시키고 돌리는 서버를 모아 둔 시설로, 엔비디아 칩이 가장 많이 쓰이는 곳입니다. 엔비디아가 이런 기업에 돈을 넣는 것은 자사 칩과 소프트웨어를 쓰는 생태계를 더 단단히 다지려는 움직임으로 풀이됩니다. 다만 신용등급 하향과 회사 안팎의 위험 요인이 겹치면서, 내년에는 투자 속도를 늦출 것이라는 전망이 우세합니다. 칩을 파는 회사가 동시에 고객이 속한 업계의 큰손 투자자이기도 한 만큼, 투자 속도가 바뀌면 AI 업계의 자금 흐름에도 영향이 있을 수 있습니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261226000045\n\n#반도체 #semiconductor #엔비디아 #AI투자 #데이터센터 #AI반도체",
+  "photo_queries": [
+    "graphics card fan",
+    "data center construction",
+    "supercomputer cabinets"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "92369",
+    "query": "supercomputer cabinets",
+    "file": "bd74aad115.photo.jpg",
+    "download_url": "https://pixabay.com/get/g62b55f17314f3be88cff578b3c06f409c4e9337dde7aab2957bd7289fb1dc6fd25b9befa91f4ead7e1f9e691d9ad9a1f_1280.jpg",
+    "page_url": "https://pixabay.com/photos/modern-furniture-supercomputer-92369/",
+    "photographer": "12019",
+    "photographer_url": "https://pixabay.com/users/12019-12019/",
+    "alt": "supercomputer, mainframe, server, datacenter, computer, technology, computing, machine, electronics, interior, indoors, cabinet, processor, hardware, network, digital, gray, retro, scientific, equipment",
+    "width": 2884,
+    "height": 2268,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 12019 / Pixabay"
+  }
+}

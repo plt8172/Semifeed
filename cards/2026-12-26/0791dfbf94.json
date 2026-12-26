@@ -1,0 +1,35 @@
+{
+  "id": "0791dfbf94",
+  "link": "https://www.etnews.com/20261226000047",
+  "source": "전자신문",
+  "category": "정책·공급망",
+  "published_at": "2026-12-26T17:00+09:00",
+  "headline": "엔비디아 AI 칩, 美 서버회사 거쳐 중국에 밀반출됐나",
+  "bullets": [
+    "뉴욕타임스, 슈퍼마이크로가 핵심 역할을 했다고 보도",
+    "동남아 위장 기업에 물량을 공급했다는 내용",
+    "무역 데이터와 법원 문서 등을 검토한 결과"
+  ],
+  "caption": "엔비디아 AI 칩, 美 서버회사 거쳐 중국에 밀반출됐나\n\n미국 서버 제조사 슈퍼마이크로가 엔비디아 AI 칩이 중국으로 몰래 빠져나가는 과정에서 핵심 역할을 했다는 뉴욕타임스 보도가 나왔습니다. 서버는 데이터센터에 들어가는 대형 컴퓨터이고, 슈퍼마이크로는 엔비디아 칩을 넣은 서버를 만들어 파는 회사입니다. 미국은 첨단 AI 칩이 중국의 군사력과 AI 개발에 쓰이는 것을 막으려고 수출을 통제하고 있습니다. 보도에 따르면 슈퍼마이크로가 동남아시아의 위장 기업에 물량을 공급하면서 이 통제를 피해 가는 통로가 됐다는 것입니다. 두 회사는 1993년 실리콘밸리에서 각각 창업해 33년간 우호적인 관계를 이어 왔습니다. 이번 내용은 언론이 자료를 검토해 보도한 단계입니다. 칩을 직접 파는 것만 막아서는 완제품 서버와 제3국을 거치는 길까지 막기 어렵다는 점을 보여 주는 사례로 읽힙니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261226000047\n\n#반도체 #semiconductor #엔비디아 #슈퍼마이크로 #AI칩 #수출통제",
+  "photo_queries": [
+    "cargo container port",
+    "server motherboard processor",
+    "air freight warehouse"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "19980",
+    "query": "server motherboard processor",
+    "file": "0791dfbf94.photo.jpg",
+    "download_url": "https://pixabay.com/get/g3e4904250f5b869e45d4a7a9b7a7400869ed69318186d1abf7c9773f982fb1a34f3b403c20ee47c4c92e2c1b22a7dd15_1280.jpg",
+    "page_url": "https://pixabay.com/photos/micro-chip-computer-circuit-19980/",
+    "photographer": "PublicDomainPictures",
+    "photographer_url": "https://pixabay.com/users/PublicDomainPictures-14/",
+    "alt": "microchip, processor, cpu, microprocessor, integrated-circuit, semiconductor, chip, hardware, electronic, component, technology, computing, pin-grid, socket, motherboard, circuit, data, server, gray, closeup",
+    "width": 2794,
+    "height": 2370,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: PublicDomainPictures / Pixabay"
+  }
+}

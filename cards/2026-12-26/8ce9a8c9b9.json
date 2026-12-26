@@ -1,0 +1,35 @@
+{
+  "id": "8ce9a8c9b9",
+  "link": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+  "source": "TrendForce",
+  "category": "메모리",
+  "published_at": "2026-12-24T15:00+09:00",
+  "headline": "삼성전자, 내년 AI 메모리 매출 SK하이닉스 제치나",
+  "bullets": [
+    "트렌드포스, 2027년 삼성의 HBM 매출 1위 전망",
+    "출하량과 판매 가격이 함께 오르는 것이 배경",
+    "메모리 3사 모두 생산 늘리고 차세대로 전환 중"
+  ],
+  "caption": "삼성전자, 내년 AI 메모리 매출 SK하이닉스 제치나\n\n시장조사업체 트렌드포스가 2027년에는 삼성전자가 SK하이닉스를 제치고 HBM 매출 세계 1위를 되찾을 것으로 전망했습니다. HBM은 메모리 칩을 여러 층으로 쌓아 데이터를 한꺼번에 많이 주고받게 만든 고성능 메모리로, AI 칩 바로 옆에 붙어 계산할 데이터를 빠르게 넘겨주는 역할을 합니다. 트렌드포스는 삼성전자의 출하량과 판매 가격이 함께 오르는 점을 이유로 들었습니다. 삼성전자·SK하이닉스를 포함한 주요 D램 3사는 모두 HBM 생산 능력을 늘리면서 차세대 제품으로 넘어가는 속도를 높이고 있습니다. 그런데 회사마다 주요 고객과 계약 가격 전략이 달라, 매출 점유율 순위가 바뀔 수 있다는 분석입니다. 한국 두 회사가 1위를 놓고 겨루는 시장이라 국내 반도체 업계에도 의미가 큽니다. 다만 아직은 조사업체의 전망이며 실제 결과는 달라질 수 있습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261224-13372.html\n\n#반도체 #semiconductor #삼성전자 #SK하이닉스 #HBM #메모리반도체 #AI반도체",
+  "photo_queries": [
+    "memory chip macro",
+    "silicon wafer semiconductor",
+    "computer motherboard ram slots"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5722983",
+    "query": "memory chip macro",
+    "file": "8ce9a8c9b9.photo.jpg",
+    "download_url": "https://pixabay.com/get/gb2fe8b675ec001021f654ae16f7913eb136c779baa8dd0ad742c2f927bc3e3dd0348f4747a9078d07ea1790cd6b3ac978ece67ac00bfeb33ee23587bd6a96693_1280.jpg",
+    "page_url": "https://pixabay.com/photos/semiconductor-ic-integrated-circuit-5722983/",
+    "photographer": "manseok_Kim",
+    "photographer_url": "https://pixabay.com/users/manseok_Kim-1005494/",
+    "alt": "semiconductor, ic, integrated circuit, electronic, part, electronic parts, circuit, electric, technology, peak, macro, affix, semiconductor, semiconductor, semiconductor, semiconductor, semiconductor, integrated circuit, integrated circuit, electronic, electronic, electronic, electronic, electronic parts, electronic parts",
+    "width": 5472,
+    "height": 3648,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: manseok_Kim / Pixabay"
+  }
+}
