@@ -1,0 +1,35 @@
+{
+  "id": "88c7bd7c00",
+  "link": "https://www.etnews.com/20261224000111",
+  "source": "전자신문",
+  "category": "정책·공급망",
+  "published_at": "2026-12-27T17:00+09:00",
+  "headline": "중국 가전회사, 한국 철도 데이터센터 냉각 설비 따냈다",
+  "bullets": [
+    "마이디어, 국내 철도 데이터센터에 냉각 설비 공급",
+    "데이터센터용으로는 중국 기업의 첫 국내 공급 사례로 알려져",
+    "TV·로봇청소기 넘어 산업용 냉각 시장까지 진출"
+  ],
+  "caption": "중국 가전회사, 한국 철도 데이터센터 냉각 설비 따냈다\n\n중국 가전 기업 마이디어가 한국 철도 데이터센터에 들어갈 냉각 설비를 수주했습니다. 데이터센터는 수많은 서버를 한곳에 모아 24시간 돌리는 시설이라 열이 많이 나고, 이 열을 제때 식히지 못하면 장비가 느려지거나 멈출 수 있습니다. 그래서 차가운 물을 만들어 건물과 전산실의 열을 빼내는 대형 냉동기, 즉 칠러가 핵심 설비로 꼽힙니다. 마이디어는 반기보고서에서 자기부상 원심식 칠러로 서버가 빽빽하게 들어찬 전산실의 열 문제를 해결했다고 설명했습니다. 자기부상 방식은 회전축을 자석의 힘으로 띄워 마찰을 줄이는 기술로, 전기를 아끼는 데 유리합니다. 중국 기업이 데이터센터용 냉각 설비를 국내에 공급하는 것은 이번이 처음으로 알려졌습니다. TV와 로봇청소기로 익숙한 중국 가전업계가 한국의 산업용 설비 시장까지 들어오면서, 국내 냉각 설비 업계의 경쟁 상대도 늘어나게 됐습니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261224000111\n\n#반도체 #semiconductor #데이터센터 #냉각 #칠러 #마이디어 #공급망",
+  "photo_queries": [
+    "industrial chiller pipes",
+    "cooling tower building",
+    "railway control room"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4161383",
+    "query": "industrial chiller pipes",
+    "file": "88c7bd7c00.photo.jpg",
+    "download_url": "https://pixabay.com/get/g00dbbc0a9aed527e29a48b437fa8f9cc47cd520dd22dc054fefd7202de0cebfaa02eec74bc568951ce748ba071ddca8a3b020c3bdae07d436941242e0eb06242_1280.jpg",
+    "page_url": "https://pixabay.com/photos/pipes-ventilation-metal-lines-4161383/",
+    "photographer": "Tama66",
+    "photographer_url": "https://pixabay.com/users/Tama66-1032521/",
+    "alt": "pipes, ventilation, metal, lines, heating, energy, industry, heat, air conditioning, black white, pipes, pipes, pipes, pipes, pipes, ventilation, ventilation, metal, metal, heating, energy, energy, industry, industry, industry, air conditioning, air conditioning, air conditioning",
+    "width": 5817,
+    "height": 3870,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Tama66 / Pixabay"
+  }
+}

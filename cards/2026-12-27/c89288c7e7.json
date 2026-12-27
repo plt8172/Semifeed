@@ -1,0 +1,35 @@
+{
+  "id": "c89288c7e7",
+  "link": "https://www.etnews.com/20261223000320",
+  "source": "전자신문",
+  "category": "패키징",
+  "published_at": "2026-12-27T17:00+09:00",
+  "headline": "반도체 포장 공정, 둥근 판 대신 네모난 판으로 바뀌나",
+  "bullets": [
+    "사각 패널에서 칩을 포장하는 PLP, 새해 본격 확대 전망",
+    "TSMC 등 제조사와 자체 AI 칩 만드는 빅테크가 채택",
+    "소재·부품·장비 업계도 함께 성장할 것으로 관측"
+  ],
+  "caption": "반도체 포장 공정, 둥근 판 대신 네모난 판으로 바뀌나\n\n반도체를 완성하는 마지막 단계인 패키징에서 새로운 방식이 새해부터 본격적으로 퍼질 것이라는 전망이 나왔습니다. 패키징은 다 만든 칩을 보호하고 다른 부품과 전기가 통하도록 연결하는 작업으로, 쉽게 말해 칩을 포장하는 공정입니다. 지금까지 첨단 패키징은 주로 웨이퍼라고 부르는 둥근 판 위에서 이뤄졌는데, 패널레벨패키징(PLP)은 이를 네모난 판으로 바꾼 것입니다. 네모난 칩을 둥근 판에 늘어놓으면 가장자리에 버리는 공간이 생기지만, 네모난 판에서는 빈틈이 줄어 한 번에 더 많은 칩을 처리하기 좋습니다. 세계 최대 반도체 위탁생산 기업인 TSMC를 비롯한 제조사들이 이 공정에 뛰어들고 있고, 자체 AI 칩을 준비하는 빅테크들도 채택하고 있습니다. 수요가 늘면 공정에 필요한 소재와 부품, 장비를 만드는 기업들의 생태계도 함께 커질 것으로 업계는 보고 있습니다. 다만 아직은 전망인 만큼 실제 확산 속도는 지켜봐야 합니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261223000320\n\n#반도체 #semiconductor #패키징 #PLP #TSMC #AI반도체 #소부장",
+  "photo_queries": [
+    "circuit board production machine",
+    "chip soldering macro",
+    "glass panel factory"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1429542",
+    "query": "chip soldering macro",
+    "file": "c89288c7e7.photo.jpg",
+    "download_url": "https://pixabay.com/get/g84d1124a1a992867efeb43ad7f4e44645a82d8736d82d566d39886ab2c4cd9fbfab1742b1948eb2571b42f1a45b89840b6b4f3bd41a7487f8a2fb2569f57a489_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-board-printed-circuit-board-1429542/",
+    "photographer": "webandi",
+    "photographer_url": "https://pixabay.com/users/webandi-1460261/",
+    "alt": "circuit-board, microchip, chip, processor, electronic, electronics, hardware, technology, pcb, motherboard, mainboard, solder, soldering, connector, component, closeup, macro, green, digital, computer",
+    "width": 4714,
+    "height": 3143,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: webandi / Pixabay"
+  }
+}

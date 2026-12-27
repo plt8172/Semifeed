@@ -1,0 +1,35 @@
+{
+  "id": "a982544475",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+  "source": "디일렉",
+  "category": "메모리",
+  "published_at": "2026-12-27T12:44+09:00",
+  "headline": "SK하이닉스, 차세대 AI 메모리 업계 첫 양산 발표",
+  "bullets": [
+    "D램 8개를 쌓은 32GB HBM4E, 계획보다 앞당겨 생산",
+    "이번 물량은 내년 AI 칩 출시에 앞선 고객사 검증용",
+    "공급 부족에 D램을 덜 쓰는 8단 제품으로 수요 쏠려"
+  ],
+  "caption": "SK하이닉스, 차세대 AI 메모리 업계 첫 양산 발표\n\nSK하이닉스가 7세대 고대역폭메모리 HBM4E의 개발을 마치고 8단 제품 양산에 들어갔다고 27일 밝혔습니다. HBM은 D램 칩을 여러 층으로 쌓아 데이터를 한꺼번에 많이 주고받게 만든 메모리로, AI 칩 바로 옆에 붙어 계산할 데이터를 빠르게 넘겨줍니다. 층을 더 높이 쌓은 12단보다 8단이 먼저 나온 것은 메모리가 부족하기 때문입니다. 한 제품에 들어가는 D램이 적을수록 같은 물량으로 더 많은 AI 칩을 만들 수 있어, 고객 수요가 8단으로 옮겨 가고 있다는 것이 회사의 설명입니다. 다만 여기서 말하는 양산은 내년 고객사의 AI 칩 출시에 앞서 검증용 물량을 만드는 단계를 뜻하며, 대규모 공급은 고객사의 출시 일정에 맞춰 이뤄질 예정입니다. SK하이닉스는 데이터 처리 속도와 전력 효율 수치도 공개했는데, 업계에서는 경쟁사인 삼성전자를 의식해 차세대 시장에서도 주도권을 지키겠다는 자신감을 보인 것으로 해석합니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67410\n\n#반도체 #semiconductor #SK하이닉스 #HBM4E #HBM #메모리반도체 #AI반도체",
+  "photo_queries": [
+    "computer chip gold pins",
+    "ram memory stick closeup",
+    "silicon wafer reflection semiconductor"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5881460",
+    "query": "computer chip gold pins",
+    "file": "a982544475.photo.jpg",
+    "download_url": "https://pixabay.com/get/g4ed7bd5e1d367015d02c07c5e009e6c83204621a2805b949eb351baae82a8ec3dfa8a0a46a38214e64978ae8708d71258553a8463c3c303d0dbf4296c9930219_1280.jpg",
+    "page_url": "https://pixabay.com/photos/microchip-chip-processor-integrated-5881460/",
+    "photographer": "dexmac",
+    "photographer_url": "https://pixabay.com/users/dexmac-12233086/",
+    "alt": "microchip, chip, processor, integrated, electronics, computer technology, technology, computer",
+    "width": 4731,
+    "height": 3149,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: dexmac / Pixabay"
+  }
+}
