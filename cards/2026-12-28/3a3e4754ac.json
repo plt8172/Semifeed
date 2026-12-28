@@ -1,0 +1,35 @@
+{
+  "id": "3a3e4754ac",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-28T08:20+09:00",
+  "headline": "트럼프 \"中 칩 수출 규제, 3차 대전 부를 수도\" 경고",
+  "bullets": [
+    "공화당 의원들에 메시지, 중국의 대만 공격 가능성 거론",
+    "새 법은 고성능 AI 칩 규제 완화를 최소 18개월 막아",
+    "의회에 긴급 회동 요구, 법안 서명할지 불투명"
+  ],
+  "caption": "트럼프 \"中 칩 수출 규제, 3차 대전 부를 수도\" 경고\n\n도널드 트럼프 미국 대통령이 중국에 대한 새 반도체 수출 규제가 중국의 대만 공격으로 이어지고, 끝내 3차 세계대전을 부를 수도 있다고 공화당 의원들에게 경고했습니다. 미국 매체 악시오스가 의원들에게 전달된 메시지를 인용해 보도한 내용입니다. 문제가 된 것은 의회를 통과한 수출통제 현대화법으로, 첨단 칩과 반도체 장비가 중국으로 가는 길을 좁히는 법입니다. 대만은 세계 첨단 반도체 생산이 몰려 있는 곳이라, 이곳의 긴장은 전자제품과 AI 산업 전체의 공급 문제로 이어질 수 있습니다. 트럼프 대통령은 규제가 중국의 반도체 자립을 오히려 앞당길 것이라고도 주장했습니다. 앞서 법안에 서명하겠다고 했지만, 이번에 의회와의 긴급 회동을 요구하면서 실제로 서명할지는 불투명해졌습니다. 전쟁 가능성은 트럼프 대통령의 주장이며, 백악관 관계자는 이 법이 기존 정책을 상당 부분 유지한 것이라고 설명했습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress\n\n#반도체 #semiconductor #트럼프 #수출통제 #대만 #미중갈등 #AI칩",
+  "photo_queries": [
+    "container ship cargo port",
+    "silicon wafer semiconductor",
+    "processor chip closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "6849995",
+    "query": "container ship cargo port",
+    "file": "3a3e4754ac.photo.jpg",
+    "download_url": "https://pixabay.com/get/g7699ade0d2ecf13b83faf94c1cd5938eb8ae7cfabd6d4dc2923087168c9b63771e102fd7c57964c5fc3c38f304b9017e543dd3049914e6d195fe5f69a696e54a_1280.jpg",
+    "page_url": "https://pixabay.com/photos/hamburg-port-ship-container-6849995/",
+    "photographer": "Niklas9416",
+    "photographer_url": "https://pixabay.com/users/Niklas9416-4093236/",
+    "alt": "hamburg, port, ship, container, logistics, export, crane, transport, elbe, port, port, ship, container, logistics, logistics, logistics, logistics, logistics, export",
+    "width": 6000,
+    "height": 4000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Niklas9416 / Pixabay"
+  }
+}

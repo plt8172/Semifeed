@@ -1,0 +1,35 @@
+{
+  "id": "618dd4f1eb",
+  "link": "https://spectrum.ieee.org/analog-ai-chips",
+  "source": "IEEE Spectrum",
+  "category": "AI·설계",
+  "published_at": "2026-12-27T00:00+09:00",
+  "headline": "전기 덜 먹는다는 AI 칩, 내년 말 시제품 나온다",
+  "bullets": [
+    "미국 미식AI, 아날로그 방식 AI 칩 ‘뱅가드’ 준비",
+    "메모리 안에서 바로 계산해 데이터 옮기는 전력 절감",
+    "AI 학습은 못 하고 초대형 모델 처리도 아직 어려워"
+  ],
+  "caption": "전기 덜 먹는다는 AI 칩, 내년 말 시제품 나온다\n\n미국 반도체 회사 미식AI가 전력을 덜 쓰는 것을 목표로 한 AI 칩 뱅가드를 준비하고 있습니다. 내년 1분기에 설계를 마무리하고 연말쯤 시제품 생산을 시작할 계획입니다. 지금 AI에 주로 쓰이는 GPU는 계산하는 곳과 데이터를 저장하는 메모리가 떨어져 있어, 데이터를 옮기는 데 많은 전기와 시간을 씁니다. 뱅가드는 0과 1로 끊어 계산하는 디지털 방식 대신 전류의 크기를 이용하는 아날로그 방식으로 메모리 안에서 바로 계산해 이 과정을 줄입니다. 아날로그 방식은 온도나 전압에 따라 값이 흔들려 정확도가 낮다는 약점이 있었는데, 회사는 디지털 회로를 섞고 소프트웨어로 오차를 보정한다고 설명합니다. 데이터센터의 전력 소비가 AI 산업의 걸림돌로 떠오르면서 이런 시도가 다시 주목받고 있습니다. 다만 이미 학습된 AI를 실행하는 용도로만 쓸 수 있고, 실제로 얼마나 효과가 있을지는 아직 검증이 필요합니다.\n\n출처: IEEE Spectrum\nhttps://spectrum.ieee.org/analog-ai-chips\n\n#반도체 #semiconductor #AI칩 #아날로그반도체 #데이터센터 #전력 #미식AI",
+  "photo_queries": [
+    "analog circuit electronics",
+    "electricity meter power",
+    "flash memory chip board"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4525750",
+    "query": "analog circuit electronics",
+    "file": "618dd4f1eb.photo.jpg",
+    "download_url": "https://pixabay.com/get/g29b27e9d6733cf817535d9798f895f79d6b888b9247c8a546fdf7142adf2d96b6f94f138132bb912c4dfd6e20c446f025443c3f1de33b944cbbe0802b7f3e862_1280.jpg",
+    "page_url": "https://pixabay.com/photos/vacuum-tube-electronic-parts-4525750/",
+    "photographer": "Gray_Rhee",
+    "photographer_url": "https://pixabay.com/users/Gray_Rhee-11143452/",
+    "alt": "vacuum-tube, tube-amplifier, audio, amplifier, electronics, circuit, circuit-board, component, valve, hi-fi, stereo, analog, retro, wire, capacitor, transformer, knob, metal, closeup, technology",
+    "width": 4752,
+    "height": 3168,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Gray_Rhee / Pixabay"
+  }
+}

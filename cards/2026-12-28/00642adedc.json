@@ -1,0 +1,35 @@
+{
+  "id": "00642adedc",
+  "link": "https://www.etnews.com/20261228000334",
+  "source": "전자신문",
+  "category": "정책·공급망",
+  "published_at": "2026-12-28T16:29+09:00",
+  "headline": "한국 몫 최고급 그래픽카드, 중국 전자상가서 팔린다",
+  "bullets": [
+    "엔비디아 RTX 5090, 미국 규제로 중국 반입 금지 품목",
+    "선전 화창베이 매장서 한국발 완제품 거래 확인",
+    "한국이 밀수 경유지로 찍히면 제재받을 수 있다는 경고"
+  ],
+  "caption": "한국 몫 최고급 그래픽카드, 중국 전자상가서 팔린다\n\n한국에 들어온 엔비디아의 최상위 그래픽카드 RTX 5090이 중국으로 흘러 들어가고 있다는 보도가 나왔습니다. 국내 전자상가 유통업계에 따르면 중국 선전의 대형 전자상가 화창베이 매장에서 한국에서 온 완제품이 거래되고 있습니다. 그래픽카드는 원래 게임이나 영상 작업에 쓰는 부품이지만, 많은 계산을 한꺼번에 처리할 수 있어 AI를 돌리는 데도 쓰입니다. 미국은 고성능 반도체가 중국으로 들어가는 것을 막으려고 수출을 통제하고 있고, RTX 5090도 반입 금지 대상입니다. 정식으로 살 수 없는 제품인 만큼 다른 나라를 거치는 우회 경로가 생긴 셈입니다. 문제는 한국이 받을 수 있는 불이익입니다. 한국이 중국으로 가는 반도체 밀수의 경유지로 낙인찍히면 미국 수출통제의 영향을 직접 받을 수 있다는 경고가 나옵니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261228000334\n\n#반도체 #semiconductor #엔비디아 #RTX5090 #그래픽카드 #수출통제 #공급망",
+  "photo_queries": [
+    "graphics card gpu",
+    "electronics market components",
+    "computer hardware assembly"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "386669",
+    "query": "graphics card gpu",
+    "file": "00642adedc.photo.jpg",
+    "download_url": "https://pixabay.com/get/ge36bea85b7255324d8ee667261eb360e3e31cd65e9f8b4ed55ae7d9afd1a4495d9e0b9805effef458fc52bf793c684fdb8576dff64bc88dddff5180f51916183_1280.jpg",
+    "page_url": "https://pixabay.com/photos/motherboard-computer-pc-modding-386669/",
+    "photographer": "Henning_W",
+    "photographer_url": "https://pixabay.com/users/Henning_W-327613/",
+    "alt": "motherboard, computer, pc, hardware, electronics, circuit-board, component, water-cooling, cooling-tube, liquid-cooling, gpu, graphics-card, close-up, technology, processor, heatsink, cable, connector, desktop, modding",
+    "width": 3888,
+    "height": 2592,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Henning_W / Pixabay"
+  }
+}

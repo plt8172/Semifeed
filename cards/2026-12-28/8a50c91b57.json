@@ -1,0 +1,42 @@
+{
+  "id": "8a50c91b57",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67462",
+  "source": "디일렉",
+  "category": "기업·실적",
+  "published_at": "2026-12-28T17:38+09:00",
+  "headline": "반도체 검사 부품사 ISC, 분기 매출 첫 1000억원 예고",
+  "bullets": [
+    "4분기 매출 전망 920억원에서 1070억원으로 상향",
+    "북미 빅테크·차세대 AI 메모리용 검사 부품 주문 증가",
+    "영업이익 전망은 분기 333억원, 연간 1000억원 유지"
+  ],
+  "caption": "반도체 검사 부품사 ISC, 분기 매출 첫 1000억원 예고\n\n반도체 검사 부품을 만드는 ISC가 창사 이래 처음으로 분기 매출 1000억원을 넘길 것이라고 예고했습니다. 이 회사의 주력 제품은 테스트 소켓입니다. 완성된 칩을 검사장비에 전기적으로 연결해 제대로 작동하는지 확인할 때 쓰는 소모성 부품으로, 검사할 칩이 많아지면 수요도 함께 늘어납니다. 이번에는 북미 빅테크 제품용 주문과 함께 7세대 고대역폭메모리(HBM4E) 양산용 주문이 늘었습니다. HBM은 D램을 여러 층으로 쌓아 데이터를 한꺼번에 많이 주고받게 만든 메모리로, AI 칩 옆에 붙어 쓰입니다. 회사는 매출이 늘면 영업이익도 늘 것으로 보면서도, 성과급 같은 일회성 비용을 감안해 이익 전망은 보수적으로 그대로 두었습니다. AI 반도체 수요가 칩을 만드는 대기업을 넘어 검사 부품을 대는 국내 기업의 실적으로도 번지고 있음을 보여 줍니다. 다만 아직은 회사의 전망치이며, 확정 실적은 내년 초에 발표됩니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67462\n\n#반도체 #semiconductor #ISC #아이에스시 #테스트소켓 #HBM4E #AI반도체 #실적",
+  "photo_queries": [
+    "integrated circuit testing probe",
+    "cpu socket pins macro",
+    "electronic measuring instrument"
+  ],
+  "reel": {
+    "number": "1070억원",
+    "number_note": "석 달에",
+    "hook": "반도체 검사 부품사 ISC가 예고한 역대 최대 분기 매출",
+    "ending": "AI 칩이 늘면 검사 부품도 바빠져요. 내년 초 확정 실적과 비교하게 저장해 두세요",
+    "status": "전망"
+  },
+  "photo": {
+    "provider": "pixabay",
+    "id": "409582",
+    "query": "integrated circuit testing probe",
+    "file": "8a50c91b57.photo.jpg",
+    "download_url": "https://pixabay.com/get/g39b4c6947e3806c44a67c14d0cf8f38154cf1a62081ca818d086bc516114d74153b4d32801aaac5cf51b1ba3891a0ca1e72c5fba4c222e6a2a76e273c04f6c34_1280.jpg",
+    "page_url": "https://pixabay.com/photos/circuit-board-electronics-computer-409582/",
+    "photographer": "delphinmedia",
+    "photographer_url": "https://pixabay.com/users/delphinmedia-348407/",
+    "alt": "circuit-board, microchip, microcontroller, electronics, testing, measurement, probe, led, pcb, programming, engineering, education, laboratory, hardware, component, connector, cable, technology, embedded, training",
+    "width": 3888,
+    "height": 2592,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: delphinmedia / Pixabay"
+  }
+}
