@@ -1,0 +1,35 @@
+{
+  "id": "d074c681d1",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67576",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2026-12-29T17:09+09:00",
+  "headline": "SK하이닉스 협력사, 82% 웃돈 주고 소재 회사 인수한다",
+  "bullets": [
+    "창원기전, 엘티씨 지분 26.07%를 2000억원에 인수",
+    "주당 7만2616원으로 전일 종가보다 82.2% 높은 가격",
+    "세정장비·소재 자회사 두 곳의 경영권도 함께 확보"
+  ],
+  "caption": "SK하이닉스 협력사, 82% 웃돈 주고 소재 회사 인수한다\n\nSK하이닉스 반도체 공장의 전력 설비를 구축해 온 창원기전이 반도체·디스플레이 소재 회사 엘티씨를 인수합니다. 엘티씨 최대주주인 최호성 대표가 가진 지분 전부를 2000억원에 사는 계약으로, 잔금은 내년 2월 5일 치를 예정입니다. 시세보다 비싸게 사는 것은 회사를 운영할 권리까지 함께 넘겨받기 때문이며, 이렇게 얹어 주는 돈을 경영권 프리미엄이라고 부릅니다. 창원기전은 엘티씨와 함께 그 자회사인 엘에스이와 엘티씨에이엠의 경영권도 얻게 됩니다. 엘에스이는 반도체 원판인 웨이퍼에 묻은 불순물을 씻어 내는 장비를, 엘티씨에이엠은 웨이퍼 표면을 깎고 다듬는 데 쓰는 소재를 만듭니다. 공장에 전기를 대던 회사가 공장 안에서 쓰는 장비와 소재까지 사업을 넓히는 셈입니다. 창원기전은 그룹 차원의 시너지를 키우겠다고 밝혔습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67576\n\n#반도체 #semiconductor #창원기전 #엘티씨 #반도체소재 #반도체장비 #SK하이닉스",
+  "photo_queries": [
+    "electrical switchgear panel",
+    "chemical laboratory glassware liquid",
+    "power transformer substation"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1705947",
+    "query": "power transformer substation",
+    "file": "d074c681d1.photo.jpg",
+    "download_url": "https://pixabay.com/get/g5de1df5c89433ed9caef9461f7be8b0dc3b789d9409ae2efed8c63540a6cb24949b0b7935f751b788cc74dbfb598c903107f93970ad3768a57a27a4685e20cff_1280.jpg",
+    "page_url": "https://pixabay.com/photos/substation-electricity-high-voltage-1705947/",
+    "photographer": "maxmann",
+    "photographer_url": "https://pixabay.com/users/maxmann-665103/",
+    "alt": "substation, switchyard, electricity, power, high-voltage, transformer, insulator, grid, transmission, powerline, pylon, infrastructure, energy, industrial, utility, engineering, equipment, metal, outdoor, technology",
+    "width": 3840,
+    "height": 2560,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: maxmann / Pixabay"
+  }
+}

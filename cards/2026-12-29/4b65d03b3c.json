@@ -1,0 +1,35 @@
+{
+  "id": "4b65d03b3c",
+  "link": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+  "source": "TrendForce",
+  "category": "메모리",
+  "published_at": "2026-12-29T18:01+09:00",
+  "headline": "저장장치용 메모리값, 내년 초 3~8% 떨어진다는 전망",
+  "bullets": [
+    "트렌드포스, 내년 1분기 낸드 계약가격 3~8% 하락 전망",
+    "일반 D램은 3~8% 올라 상승세가 둔화할 것으로 예상",
+    "美 수출 통제와 스마트폰·PC 수요 부진이 함께 작용"
+  ],
+  "caption": "저장장치용 메모리값, 내년 초 3~8% 떨어진다는 전망\n\n시장조사업체 트렌드포스가 내년 1분기 메모리 반도체 가격이 품목에 따라 엇갈릴 것으로 내다봤습니다. 메모리는 크게 두 종류로, D램은 기기가 작동하는 동안 데이터를 잠시 담아 두는 부품이고 낸드플래시는 전원을 꺼도 사진과 파일이 남는 저장장치용 부품입니다. 스마트폰과 PC가 잘 팔리지 않아 제조사들이 재고부터 쓰고 있고, 미국의 새 수출 통제로 중국 클라우드 기업의 서버 구매도 줄었습니다. 북미 기업들이 남는 물량을 받아 주고 있지만, 낸드는 내년에 공급이 수요보다 많아질 것으로 예상됩니다. 낸드 제품 가운데 기업용 저장장치만 가격을 지킬 것으로 보입니다. 다만 이 수치는 메모리 회사와 대형 고객 사이의 계약가격 전망이어서, 매장에서 파는 전자제품 값이 그만큼 바뀐다는 뜻은 아닙니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261229-13376.html\n\n#반도체 #semiconductor #메모리반도체 #낸드플래시 #D램 #트렌드포스",
+  "photo_queries": [
+    "solid state drive ssd",
+    "smartphone disassembled parts",
+    "usb flash drive storage"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "3199488",
+    "query": "usb flash drive storage",
+    "file": "4b65d03b3c.photo.jpg",
+    "download_url": "https://pixabay.com/get/g17ece7d42bec8daafcb52ebb606ab0ae48e07a0667c80a2f41cafe6e021c64d33ae333a81186027a9109fe84fe2895de28a50a513ac3878bcd180584f1f919a9_1280.jpg",
+    "page_url": "https://pixabay.com/photos/data-transfer-connection-data-3199488/",
+    "photographer": "analogicus",
+    "photographer_url": "https://pixabay.com/users/analogicus-8164369/",
+    "alt": "usb-stick, flash-drive, usb, storage, data-storage, storage-medium, data, file, backup, security-copy, transfer, portable, device, technology, hardware, blue, metal, isolated, close-up",
+    "width": 2802,
+    "height": 1764,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: analogicus / Pixabay"
+  }
+}

@@ -2,10 +2,8 @@
   "links": {
     "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": "2026-12-04T08:35:51+09:00",
     "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26": "2026-12-02T08:37:05+09:00",
-    "https://eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield": "2026-11-29T08:37:50+09:00",
     "https://eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal": "2026-12-18T08:36:47+09:00",
     "https://eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips": "2026-12-10T08:37:59+09:00",
-    "https://eetimes.com/penguin-revives-retired-ddr4-for-ai-servers": "2026-11-29T08:37:50+09:00",
     "https://eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms": "2026-12-15T08:36:00+09:00",
     "https://eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york": "2026-12-08T08:38:25+09:00",
     "https://etnews.com/20261127000256": "2026-11-30T08:37:09+09:00",
@@ -34,8 +32,6 @@
     "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next": "2026-12-13T08:36:47+09:00",
     "https://spectrum.ieee.org/analog-ai-chips": "2026-12-28T19:33:39+09:00",
     "https://spectrum.ieee.org/chinese-memory-industry": "2026-12-22T19:32:54+09:00",
-    "https://thelec.kr/news/articleView.html?idxno=66026": "2026-11-29T08:37:50+09:00",
-    "https://thelec.kr/news/articleView.html?idxno=66037": "2026-11-29T08:37:50+09:00",
     "https://thelec.kr/news/articleView.html?idxno=66039": "2026-11-30T08:37:09+09:00",
     "https://thelec.kr/news/articleView.html?idxno=66092": "2026-12-01T08:36:35+09:00",
     "https://thelec.kr/news/articleView.html?idxno=66157": "2026-12-02T08:37:05+09:00",
@@ -72,6 +68,8 @@
     "https://thelec.kr/news/articleView.html?idxno=67398": "2026-12-25T19:33:09+09:00",
     "https://thelec.kr/news/articleView.html?idxno=67410": "2026-12-27T19:31:26+09:00",
     "https://thelec.kr/news/articleView.html?idxno=67462": "2026-12-28T19:33:39+09:00",
+    "https://thelec.kr/news/articleView.html?idxno=67565": "2026-12-29T19:32:19+09:00",
+    "https://thelec.kr/news/articleView.html?idxno=67576": "2026-12-29T19:32:19+09:00",
     "https://theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120": "2026-11-30T08:37:09+09:00",
     "https://theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510": "2026-12-15T08:36:00+09:00",
     "https://theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690": "2026-12-16T08:35:50+09:00",
@@ -91,6 +89,7 @@
     "https://tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage": "2026-12-03T08:38:19+09:00",
     "https://tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits": "2026-12-14T08:35:06+09:00",
     "https://tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028": "2026-12-19T08:35:52+09:00",
+    "https://tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies": "2026-12-29T19:32:19+09:00",
     "https://tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers": "2026-12-25T19:33:09+09:00",
     "https://tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed": "2026-12-23T19:32:09+09:00",
     "https://tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": "2026-12-13T08:36:47+09:00",
@@ -98,6 +97,7 @@
     "https://tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent": "2026-12-10T08:37:59+09:00",
     "https://tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers": "2026-12-15T08:36:00+09:00",
     "https://tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions": "2026-12-22T19:32:54+09:00",
+    "https://tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority": "2026-12-29T19:32:19+09:00",
     "https://tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-08T08:38:25+09:00",
     "https://tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": "2026-12-17T08:36:44+09:00",
     "https://tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators": "2026-12-23T19:32:09+09:00",
@@ -134,6 +134,7 @@
     "https://trendforce.com/presscenter/news/20261210-13349.html": "2026-12-11T08:37:03+09:00",
     "https://trendforce.com/presscenter/news/20261218-13365.html": "2026-12-19T08:35:52+09:00",
     "https://trendforce.com/presscenter/news/20261223-13370.html": "2026-12-23T19:32:09+09:00",
-    "https://trendforce.com/presscenter/news/20261224-13372.html": "2026-12-26T19:32:03+09:00"
+    "https://trendforce.com/presscenter/news/20261224-13372.html": "2026-12-26T19:32:03+09:00",
+    "https://trendforce.com/presscenter/news/20261229-13376.html": "2026-12-29T19:32:19+09:00"
   }
 }

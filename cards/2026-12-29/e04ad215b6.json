@@ -1,0 +1,35 @@
+{
+  "id": "e04ad215b6",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-29T03:38+09:00",
+  "headline": "트럼프 서명 없어도 AI 칩 中 수출 제한, 새해 첫날 법 된다",
+  "bullets": [
+    "트럼프, 수출통제 법안에 서명도 거부도 않겠다고 밝혀",
+    "고성능 AI 칩의 중국 수출 금지, 칩 위치 확인 의무화",
+    "상·하원 만장일치 통과, 성능 기준은 18개월간 못 바꿔"
+  ],
+  "caption": "트럼프 서명 없어도 AI 칩 中 수출 제한, 새해 첫날 법 된다\n\n트럼프 미국 대통령이 AI 칩과 반도체 장비의 중국 수출을 조이는 법안에 서명도, 거부권 행사도 하지 않겠다고 밝혔습니다. 미국에서는 대통령이 정해진 기간 안에 거부하지 않으면 서명 없이도 법안이 법이 될 수 있어, 이 법안은 1월 1일 법으로 확정될 예정입니다. 지금까지 정부가 규정으로 조절하던 수출 통제를 의회가 법으로 못 박는다는 점이 핵심입니다. 엔비디아의 상위 AI 칩은 중국에 팔 수 없게 되고, H200 같은 이전 세대 칩은 정부 허가를 받아야 합니다. 칩이 허가받지 않은 곳으로 갔는지 확인하는 장치도 의무가 됩니다. 미국산이 아닌 반도체 장비에도 사실상 미국 규제가 미치게 돼 네덜란드 장비회사 ASML과 유럽연합이 비판해 왔습니다. 트럼프 대통령은 기존 법만으로도 수출을 막을 권한이 충분하다는 입장입니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority\n\n#반도체 #semiconductor #AI반도체 #수출통제 #엔비디아 #미중갈등",
+  "photo_queries": [
+    "us capitol building",
+    "processor chip closeup",
+    "shipping containers stacked"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "516065",
+    "query": "us capitol building",
+    "file": "e04ad215b6.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd81347fc6fbe47a112a00a27f71b9ae8113bf354375db4ea89905c79ff86328410876e82f4838d5236a7e620f9e5b569bb6ff2eb72b64483ff7a240fddd00d7d_1280.jpg",
+    "page_url": "https://pixabay.com/photos/capitol-building-architecture-usa-516065/",
+    "photographer": "jensjunge",
+    "photographer_url": "https://pixabay.com/users/jensjunge-402508/",
+    "alt": "capitol, us-capitol, washington, washington-dc, usa, america, government, parliament, congress, senate, democracy, landmark, architecture, neoclassical, dome, facade, historic, travel, tourism, building",
+    "width": 4608,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: jensjunge / Pixabay"
+  }
+}

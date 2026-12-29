@@ -1,0 +1,35 @@
+{
+  "id": "dfa1bf9656",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67565",
+  "source": "디일렉",
+  "category": "패키징",
+  "published_at": "2026-12-29T17:05+09:00",
+  "headline": "SFA반도체, 834억원 들여 일부 제품 생산 7배로 늘린다",
+  "bullets": [
+    "천안 본사에 834억원 투자, 내년 11월 30일까지 진행",
+    "사무실 등 기존 시설을 생산라인으로 바꾸는 방식",
+    "고객 요구에 따른 서버·PC용 제품 증설이라고 설명"
+  ],
+  "caption": "SFA반도체, 834억원 들여 일부 제품 생산 7배로 늘린다\n\n반도체 후공정 업체 SFA반도체가 충남 천안 본사의 생산능력을 늘리는 데 약 834억원을 투자한다고 공시했습니다. 후공정은 다 만든 칩을 외부 충격에서 보호하도록 포장하고 전기가 통하는 단자를 연결한 뒤, 제대로 작동하는지 검사하는 단계입니다. SFA반도체는 이 일을 대신 맡아 주는 회사로, 삼성전자와 마이크론 등이 주요 고객입니다. 회사는 고객 요구에 맞춘 증설이며 서버와 PC에 들어가는 제품이 대상이라고 설명했지만, 어느 고객의 요구인지는 기사에서 밝혀지지 않았습니다. 생산능력이 7배가 되는 것도 회사 전체가 아니라 투자 대상 제품에 한한 이야기입니다. 이번 투자액은 지난해 본사 증설에 쓴 돈의 약 6.4배입니다. 올해 3분기까지 누적으로 약 189억원의 영업손실을 낸 상황에서 내린 결정이라는 점도 함께 볼 만합니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67565\n\n#반도체 #semiconductor #SFA반도체 #반도체패키징 #후공정 #천안",
+  "photo_queries": [
+    "integrated circuit package macro",
+    "cleanroom factory worker machine",
+    "smd pick and place"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4955429",
+    "query": "integrated circuit package macro",
+    "file": "dfa1bf9656.photo.jpg",
+    "download_url": "https://pixabay.com/get/g5c86ce63012ce0745bf7c11d56f6c540d7e7d37b4fe9e9872d7aa32f5f4a022061430b5309067f861fb2dd22645d2ad1eb18a9c32bd1945753249e709f5a6625_1280.jpg",
+    "page_url": "https://pixabay.com/photos/hardware-technology-motherboard-4955429/",
+    "photographer": "SlimeyFox",
+    "photographer_url": "https://pixabay.com/users/SlimeyFox-6041778/",
+    "alt": "motherboard, circuit-board, microchip, processor, chip, electronics, hardware, technology, semiconductor, pcb, computer, component, integrated-circuit, silicon, solder, connection, closeup, macro, green, engineering",
+    "width": 3648,
+    "height": 2736,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: SlimeyFox / Pixabay"
+  }
+}
