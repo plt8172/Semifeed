@@ -1,0 +1,35 @@
+{
+  "id": "c3a3adc851",
+  "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+  "source": "Tom's Hardware",
+  "category": "AI·설계",
+  "published_at": "2026-12-30T04:59+09:00",
+  "headline": "中 회사, 엔비디아 제품 겨냥한 96GB 그래픽카드 공개",
+  "bullets": [
+    "무어스레드 S180, 이론 성능은 RTX 5080급이라고 주장",
+    "메모리 96GB로 큰 AI 모델을 PC에서 돌리는 데 초점",
+    "독립 성능 검증은 아직, 실제 성능은 더 낮을 수 있어"
+  ],
+  "caption": "中 회사, 엔비디아 제품 겨냥한 96GB 그래픽카드 공개\n\n중국 그래픽칩 회사 무어스레드가 개발자 행사에서 새 고급형 그래픽카드 S180을 공개했습니다. 그래픽카드는 원래 게임 화면을 그리는 부품이지만, 많은 계산을 한꺼번에 처리할 수 있어 AI를 돌리는 데도 널리 쓰입니다. 이때 카드에 달린 전용 메모리가 클수록 더 큰 AI 모델을 통째로 올릴 수 있는데, S180은 이 메모리가 96GB로 비교 대상인 엔비디아 RTX 5080의 16GB보다 훨씬 큽니다. 회사는 특정 AI 모델을 실행할 때 RTX 5080보다 최대 2.9배 빠르다고 밝혔지만, 원문 매체는 이 차이가 주로 메모리 용량에서 나온 것으로 봤습니다. 같은 96GB를 갖춘 엔비디아의 전문가용 RTX Pro 6000은 S180보다 이론 성능이 크게 높습니다. 공개된 수치는 모두 회사가 내놓은 이론값이어서, 실제 실력은 독립적인 시험 결과가 나와야 알 수 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai\n\n#반도체 #semiconductor #그래픽카드 #GPU #무어스레드 #엔비디아 #AI반도체",
+  "photo_queries": [
+    "video card cooling fans",
+    "gaming computer interior",
+    "processor chip closeup dark"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "885177",
+    "query": "processor chip closeup dark",
+    "file": "c3a3adc851.photo.jpg",
+    "download_url": "https://pixabay.com/get/gfbd798b2ebd90339eb4e6255a3c85c9952154852a95505c1e61452d8239ecab94cc2afcf97d954fe937c6897a416992bd8660e8ebcf9d39c5c41d68792cd87de_1280.jpg",
+    "page_url": "https://pixabay.com/photos/motherboard-cpu-computer-processor-885177/",
+    "photographer": "FuzzyMannerz",
+    "photographer_url": "https://pixabay.com/users/FuzzyMannerz-1291525/",
+    "alt": "motherboard, computer, hardware, technology, circuit, pcb, processor, chip, mainboard, electronics, component, socket, ram-slot, heatsink, capacitor, connector, port, black, closeup, pc",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: FuzzyMannerz / Pixabay"
+  }
+}

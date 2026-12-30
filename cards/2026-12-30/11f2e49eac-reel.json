@@ -1,0 +1,39 @@
+{
+  "id": "11f2e49eac-reel",
+  "type": "reel",
+  "card": "11f2e49eac",
+  "link": "https://www.etnews.com/20261230000441",
+  "source": "전자신문",
+  "category": "장비·소재",
+  "published_at": "2026-12-30T17:28+09:00",
+  "headline": "SK하이닉스, 반도체 장비 사는 데 9조3135억원 쓴다",
+  "bullets": [
+    "네덜란드 ASML의 DUV 노광장비 구매를 30일 공시",
+    "2028년 말까지 약 2년간 나눠 들여오고 대금도 분할 지급",
+    "3월 EUV 계약을 합치면 올해 ASML 구매 결정액 21조원대"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7130603",
+    "query": "silicon wafer semiconductor cleanroom",
+    "file": "11f2e49eac.photo.jpg",
+    "download_url": "https://pixabay.com/get/g3495cc90e315b55fecdc9719d8d5fc13c500313f6841a649f1870c85a4a8968f38f32d67182c0d4c2bd4512324d979a4d1d3ad4bbb96a71ea9c62bacd2d4875f_1280.jpg",
+    "page_url": "https://pixabay.com/photos/future-science-and-technology-7130603/",
+    "photographer": "poto_qin",
+    "photographer_url": "https://pixabay.com/users/poto_qin-26729951/",
+    "alt": "microchip, processor, cpu, semiconductor, hardware, technology, electronics, circuit, component, chip, silicon, computer, computing, digital, macro, closeup, futuristic, blue, data, innovation",
+    "width": 3600,
+    "height": 2400,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: poto_qin / Pixabay"
+  },
+  "caption": "SK하이닉스, 반도체 장비 사는 데 9조3135억원 쓴다\n\nSK하이닉스가 네덜란드 장비 회사 ASML에서 약 9조3135억원어치의 노광장비를 사기로 했다고 공시했습니다. 노광장비는 빛으로 웨이퍼 위에 반도체 회로를 그려 넣는 핵심 설비입니다. 이번에 사는 DUV(심자외선) 장비는 가장 미세한 회로를 그리는 EUV(극자외선) 장비보다 빛의 파장이 길지만, D램과 낸드플래시 같은 메모리 전반을 만드는 데 여전히 꼭 필요합니다. AI 데이터센터 투자로 메모리 수요가 늘면서 반도체 회사들의 장비 확보 경쟁이 치열해졌고, 장비는 주문한 뒤 만들어 공급하는 데 시간이 걸립니다. 회사 측은 이 기간을 고려해 계약을 미리 맺고, 실제 장비는 생산 계획에 맞춰 순서대로 들여올 예정이라고 설명했습니다. 금액에는 설치·개조 비용도 포함돼 있으며, 유로로 치르는 계약이라 실제 원화 지출은 환율에 따라 달라질 수 있습니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261230000441\n\n#반도체 #semiconductor #SK하이닉스 #ASML #노광장비 #DUV #메모리반도체",
+  "reel": {
+    "number": "9.3조원",
+    "number_note": "약",
+    "hook": "SK하이닉스가 ASML 장비 구매에 쓰기로 한 돈",
+    "ending": "메모리 수요가 정말 이만큼 이어질까요? 하이닉스 다니는 친구에게 보내 주세요",
+    "status": "확정"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "e0ec04809c",
+  "link": "https://www.etnews.com/20261230000306",
+  "source": "전자신문",
+  "category": "정책·공급망",
+  "published_at": "2026-12-30T17:00+09:00",
+  "headline": "삼성·SK 중국 공장, 美 장비 반입 허가 31일 끝난다",
+  "bullets": [
+    "내년분 허가는 30일 보도 시점까지 승인 소식 없어",
+    "허가가 끊겨도 이미 설치된 장비는 계속 가동 가능",
+    "늦어지면 중국 공장 공정 전환 일정에 차질 우려"
+  ],
+  "caption": "삼성·SK 중국 공장, 美 장비 반입 허가 31일 끝난다\n\n삼성전자와 SK하이닉스가 중국 공장에 미국산 반도체 장비와 부품을 들여올 수 있는 1년짜리 허가가 31일 만료됩니다. 두 회사는 원래 '검증된 최종 사용자(VEU)'로 지정돼 건별 허가나 기한 없이 장비를 들여올 수 있었습니다. 하지만 미국 정부가 지난해 이 지위를 취소하면서, 필요한 장비와 부품의 종류와 양을 미리 신청해 해마다 심사받는 방식으로 바뀌었습니다. 미국은 첨단 반도체 기술이 중국으로 넘어가는 것을 막기 위해 장비 수출을 통제하고 있고, 한국 기업의 중국 공장도 그 영향을 받습니다. 업계 추정으로 이 공장들은 각 회사 메모리 생산량의 30~40%가량을 맡고 있어 허가 여부와 범위가 중요합니다. 지난해에도 만료 하루 전에야 승인이 나왔으며, 올해 결과는 아직 알려지지 않았습니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261230000306\n\n#반도체 #semiconductor #삼성전자 #SK하이닉스 #수출통제 #미중갈등 #메모리반도체",
+  "photo_queries": [
+    "industrial factory shanghai night",
+    "cargo containers crane harbor",
+    "cleanroom worker protective suit"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2791670",
+    "query": "electronics manufacturing",
+    "file": "e0ec04809c.photo.jpg",
+    "download_url": "https://pixabay.com/get/ga4ce102b7aa876d02faf5ac207153e3a4b2be306585f6f06c3d4744efbb20dc25ca0c46a5330751aa380b41681d33569fa04c4bf1764e136fa30d3b6e4c85ceb_1280.jpg",
+    "page_url": "https://pixabay.com/photos/robot-arm-technology-robot-arm-2791670/",
+    "photographer": "jarmoluk",
+    "photographer_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "alt": "robot, robotic-arm, robotics, automation, industrial, manufacturing, factory, machinery, engineering, technology, control-panel, emergency-stop, equipment, orange, laboratory, workshop, precision, mechanical, electronic, industry",
+    "width": 3000,
+    "height": 2000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: jarmoluk / Pixabay",
+    "category": "industry"
+  }
+}

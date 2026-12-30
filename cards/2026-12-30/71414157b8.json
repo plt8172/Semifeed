@@ -1,0 +1,35 @@
+{
+  "id": "71414157b8",
+  "link": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+  "source": "EE Times",
+  "category": "장비·소재",
+  "published_at": "2026-12-29T18:00+09:00",
+  "headline": "AI 열풍에 반도체 장비 부품, 받는 데 12개월까지 걸린다",
+  "bullets": [
+    "모션 제어 부품의 납기가 12개월까지 늘어",
+    "반도체 장비 업체들이 엔코더와 베어링을 기다리는 상황",
+    "AI 수요 증가 속도를 부품 공급사가 따라가지 못해"
+  ],
+  "caption": "AI 열풍에 반도체 장비 부품, 받는 데 12개월까지 걸린다\n\nAI 수요가 빠르게 늘면서 반도체 장비에 들어가는 정밀 부품까지 구하기 어려워졌다고 EE타임스가 전했습니다. 부족한 것은 기계를 정확하게 움직이고 멈추게 하는 '모션 제어' 부품으로, 주문한 뒤 받기까지 걸리는 기간이 12개월까지 늘었습니다. 대표적인 부품이 엔코더와 베어링입니다. 엔코더는 기계가 지금 어디에 있고 얼마나 움직였는지를 재는 센서이고, 베어링은 회전하거나 미끄러지는 부분을 떠받쳐 매끄럽게 움직이도록 돕습니다. 반도체 장비는 웨이퍼를 아주 정밀하게 옮기고 맞춰야 해서 이런 부품이 빠지면 완성하기 어렵습니다. AI 칩을 더 만들려면 장비가 필요하고, 장비를 만들려면 다시 작은 기계 부품이 필요한 셈입니다. AI 붐의 병목이 칩뿐 아니라 그 뒤의 부품 공급망에서도 나타나고 있다는 뜻입니다.\n\n출처: EE Times\nhttps://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/\n\n#반도체 #semiconductor #반도체장비 #엔코더 #베어링 #공급망 #AI반도체",
+  "photo_queries": [
+    "ball bearing steel macro",
+    "cnc machine precision",
+    "robot arm automation factory"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2648847",
+    "query": "ball bearing steel macro",
+    "file": "71414157b8.photo.jpg",
+    "download_url": "https://pixabay.com/get/g9470ce3ae79b014217a2f95c9d6f7139e24219c9c176760c83f17c0d42646950981db8229fca26270bf3700a309028c8a1dd02925ca5534370af2e65f278dd46_1280.jpg",
+    "page_url": "https://pixabay.com/photos/rolamento-simples-barato-2648847/",
+    "photographer": "juniorsilveirapirata",
+    "photographer_url": "https://pixabay.com/users/juniorsilveirapirata-3763126/",
+    "alt": "bearing, ball-bearing, metal, steel, mechanical, machine, industrial, component, hardware, engineering, equipment, roller, circular, round, gray, closeup, macro, isolated, minimal, technology",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: juniorsilveirapirata / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "6f8d3dc4be",
+  "link": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+  "source": "TrendForce",
+  "category": "전자·부품",
+  "published_at": "2026-12-30T15:17+09:00",
+  "headline": "美 블랙프라이데이, 지출 10% 늘었는데 전자제품은 덜 팔렸다",
+  "bullets": [
+    "온라인 지출은 전년보다 10% 넘게 증가",
+    "메모리 원가 상승에 전자제품값 오르고 판매량은 감소",
+    "소비자용 MLCC 현물가 하락, 내년 1분기 계약가는 엇갈려"
+  ],
+  "caption": "美 블랙프라이데이, 지출 10% 늘었는데 전자제품은 덜 팔렸다\n\n시장조사업체 트렌드포스에 따르면 올해 미국 블랙프라이데이 기간 온라인 지출은 1년 전보다 10% 넘게 늘었지만, 소비자용 전자제품은 판매 대수가 오히려 줄었습니다. 메모리 가격이 올라 제품을 만드는 비용이 커졌고, 그만큼 판매 가격도 높아졌기 때문입니다. 그 영향은 다른 부품으로도 이어지고 있습니다. MLCC(적층세라믹커패시터)는 전기를 잠시 저장했다가 필요한 만큼 고르게 흘려보내는 아주 작은 부품으로, 스마트폰부터 가전, 서버, 자동차까지 대부분의 전자기기에 들어갑니다. 트렌드포스는 소비자용 MLCC의 현물 가격, 즉 시장에서 그때그때 거래되는 가격이 떨어지고 있어 하락 위험을 보여 준다고 분석했습니다. 기업끼리 미리 정하는 내년 1분기 계약 가격은 한 방향으로 움직이지 않고 엇갈릴 것으로 내다봤습니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261230-13378.html\n\n#반도체 #semiconductor #MLCC #전자부품 #블랙프라이데이 #메모리가격 #트렌드포스",
+  "photo_queries": [
+    "capacitors resistors circuit macro",
+    "electronics store television display",
+    "smartphone disassembled parts"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5431664",
+    "query": "capacitors resistors circuit macro",
+    "file": "6f8d3dc4be.photo.jpg",
+    "download_url": "https://pixabay.com/get/g1e49f0c41e00db3f8bdf212e1c43ccc1f019f8c29fd17bb7cd3230fbdcffba364708d66b91db9e893e9175a54b729a83b655d870eafe6d0373b1db4cf6f569b9_1280.jpg",
+    "page_url": "https://pixabay.com/photos/mother-board-electronic-electronics-5431664/",
+    "photographer": "nanoslavic",
+    "photographer_url": "https://pixabay.com/users/nanoslavic-17278421/",
+    "alt": "mother board, electronic, electronics, computer, board, components, chips, tech, technology, main board, digital, circuit, hardware, parts, processor, module, microelectronics, electrical, repair, engineering, printed circuit board, pcb, macro, pcb, pcb, pcb, pcb, pcb",
+    "width": 5760,
+    "height": 3840,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: nanoslavic / Pixabay"
+  }
+}
