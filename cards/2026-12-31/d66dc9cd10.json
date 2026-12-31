@@ -1,0 +1,35 @@
+{
+  "id": "d66dc9cd10",
+  "link": "https://www.etnews.com/20261231000108",
+  "source": "전자신문",
+  "category": "기업·실적",
+  "published_at": "2026-12-31T13:59+09:00",
+  "headline": "배관공 몸값 급등, 삼성 美공장 연봉 최대 1억2800만원",
+  "bullets": [
+    "삼성 오스틴 공장, 지난해 배관 기술자에 시급 31~46달러",
+    "대학 졸업장은 필수가 아니지만 통상 7년 이상 경력 요구",
+    "초순수·폐수 배관이 멈추면 반도체 생산라인도 멈춰"
+  ],
+  "caption": "배관공 몸값 급등, 삼성 美공장 연봉 최대 1억2800만원\n\nAI 산업이 커지면서 반도체 공장 건설이 늘자 배관공과 용접공, 전기 기술자 같은 숙련 기술자의 몸값이 뛰고 있습니다. 매일경제에 따르면 삼성전자의 미국 생산법인은 지난해 10~11월 텍사스주 오스틴 공장에서 일할 선임 배관 기술자를 뽑으면서, 연봉으로 환산하면 약 8600만~1억2800만원에 해당하는 급여를 제시했습니다. 이 채용은 이미 마감됐습니다. 반도체 공장에서 배관이 중요한 이유는 '초순수' 때문입니다. 초순수는 불순물을 거의 모두 없앤 물로, 반도체의 바탕이 되는 웨이퍼를 씻는 데 쓰입니다. 여기에 미세한 불순물만 섞여도 품질이 나빠질 수 있어, 배관을 고치고 특수 플라스틱 관을 용접하는 기술이 생산과 직결됩니다. 삼성은 텍사스 테일러 지역 교육구와 함께 기술자를 키우는 직업교육 과정도 시작했고, 여기에 150만달러를 투자하기로 했습니다. 첨단 산업이 클수록 현장 기술자의 역할도 커진다는 점을 보여 줍니다.\n\n출처: 전자신문\nhttps://www.etnews.com/20261231000108\n\n#반도체 #semiconductor #삼성전자 #오스틴 #반도체공장 #배관공 #초순수 #기술직",
+  "photo_queries": [
+    "industrial pipes factory",
+    "water treatment plant pipes",
+    "pipe welding sparks"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "10580865",
+    "query": "industrial pipes factory",
+    "file": "d66dc9cd10.photo.jpg",
+    "download_url": "https://pixabay.com/get/g5b3b2752ee12aead9984c06b7e5b0eda29cd5eaab1b1ea3ed47b9082e49993f5dccdebf298d1cdd6899dd30f7bc2220b89dbab65a3be99bb89274e835c5267e8_1280.jpg",
+    "page_url": "https://pixabay.com/photos/pipe-flange-stainless-steel-10580865/",
+    "photographer": "Maharanibegum",
+    "photographer_url": "https://pixabay.com/users/Maharanibegum-58738057/",
+    "alt": "pipe flange, stainless steel, industrial pipe, bolted flange, welded joint, pressure vessel, process piping, metal fabrication, fluid handling, pipe fitting, industrial equipment, manufacturing, engineering, steel pipe, weld seam, pipe connection, piping system, factory interior, mechanical engineering, industrial facility",
+    "width": 8256,
+    "height": 4608,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Maharanibegum / Pixabay"
+  }
+}

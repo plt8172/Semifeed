@@ -1,0 +1,35 @@
+{
+  "id": "706023958f",
+  "link": "https://www.trendforce.com/presscenter/news/20261231-13382.html",
+  "source": "TrendForce",
+  "category": "전자·부품",
+  "published_at": "2026-12-31T15:48+09:00",
+  "headline": "AI 데이터센터 잇는 광통신 부품 품귀, 가격도 오를 조짐",
+  "bullets": [
+    "레이저·신호처리 칩·기판 등 핵심 부품이 동시에 부족",
+    "초당 1.6테라비트급 광통신 모듈의 제조 원가 상승",
+    "트렌드포스, 차세대 제품의 가격 인상 가능성 제시"
+  ],
+  "caption": "AI 데이터센터 잇는 광통신 부품 품귀, 가격도 오를 조짐\n\nAI 데이터센터에서 서버와 서버를 빛으로 이어 주는 부품이 부족해지면서 만드는 비용이 오르고 있다고 시장조사업체 트렌드포스가 밝혔습니다. 이 부품은 '광트랜시버'라고 부르며, 전기 신호를 빛으로 바꿔 광섬유로 보내고 받은 빛을 다시 전기 신호로 되돌리는 역할을 합니다. AI는 수많은 칩이 데이터를 끊임없이 주고받으며 계산하기 때문에, 칩 성능만큼이나 칩 사이를 잇는 통신 속도가 중요합니다. 트렌드포스는 빛을 내는 레이저와 그 재료인 인화인듐 기판, 신호를 처리하는 DSP 칩, 미세한 회로를 새긴 고속 기판까지 여러 부품이 함께 부족하다고 분석했습니다. 이 때문에 1초에 1.6테라비트를 보내는 최신 제품의 원가가 올랐고, 다음 세대 제품의 가격이 오를 여건도 만들어지고 있다는 설명입니다. AI 투자로 생긴 공급 부족이 통신 부품에서도 나타나고 있다는 뜻입니다.\n\n출처: TrendForce\nhttps://www.trendforce.com/presscenter/news/20261231-13382.html\n\n#반도체 #semiconductor #광통신 #광트랜시버 #AI데이터센터 #트렌드포스 #공급망",
+  "photo_queries": [
+    "fiber optic cable connector",
+    "network switch ports",
+    "laser optics laboratory"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2633600",
+    "query": "fiber optic cable connector",
+    "file": "706023958f.photo.jpg",
+    "download_url": "https://pixabay.com/get/gdecfcf64775fd3399b33fef8c4f51cc3f54a96a86d471abc1ce397278427b48c4fb6a4329fe742e070c9d0aa83625701bd433057691fcd6f2e00c8a3d6860c19_1280.jpg",
+    "page_url": "https://pixabay.com/photos/networking-fiber-optics-2633600/",
+    "photographer": "PawinG",
+    "photographer_url": "https://pixabay.com/users/PawinG-2524720/",
+    "alt": "networking, fiber optics, communication, technology, network, cable, connection, optic, speed, fiber, line, wire, fiber optics, fiber optics, fiber optics, fiber optics, network, cable, cable, cable, cable, cable, fiber, fiber, fiber",
+    "width": 5760,
+    "height": 3840,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: PawinG / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "294f010078",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67632",
+  "source": "디일렉",
+  "category": "기업·실적",
+  "published_at": "2026-12-30T20:05+09:00",
+  "headline": "삼성SDI, 1조원 넘게 들여 美 배터리 합작공장 혼자 맡는다",
+  "bullets": [
+    "스텔란티스 지분 49%를 8억1193만달러에 인수한다고 공시",
+    "전기차 수요가 기대에 못 미쳐 전력저장용으로 라인 전환",
+    "GM에 이어 올해 미국 배터리 합작 두 건을 모두 정리"
+  ],
+  "caption": "삼성SDI, 1조원 넘게 들여 美 배터리 합작공장 혼자 맡는다\n\n삼성SDI가 자동차 회사 스텔란티스와 함께 세운 미국 인디애나주 배터리 회사 '스타플러스에너지'의 나머지 지분을 전액 현금으로 사들이기로 했습니다. 두 회사는 북미에서 만드는 전기차에 배터리를 넣으려고 2022년 이 회사를 세웠지만, 현지 전기차 수요가 예상만큼 늘지 않아 스텔란티스 물량만으로는 공장을 채우기 어려워졌습니다. 그래서 삼성SDI는 생산라인을 ESS(에너지저장장치)용으로 바꿔 왔습니다. ESS는 전기를 저장했다가 필요할 때 꺼내 쓰는 대형 배터리 설비로, 전력망이나 데이터센터 등에 쓰입니다. 1공장의 4개 라인 가운데 3개가 ESS용으로 배정됐고, 이 중 하나는 이미 양산에 들어갔습니다. 거래는 미국 에너지부 승인 등을 거쳐 내년 중 마무리될 예정이며, 합작이 끝난 뒤에도 스텔란티스에 전기차 배터리를 공급하는 일은 이어집니다. 삼성SDI는 단독 운영으로 현지 공장의 활용도를 높이고 북미 사업 경쟁력을 키우겠다고 밝혔습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67632\n\n#반도체 #semiconductor #삼성SDI #배터리 #ESS #스텔란티스 #전기차배터리",
+  "photo_queries": [
+    "battery energy storage container",
+    "lithium battery cells",
+    "electric car charging station"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4381728",
+    "query": "electric car charging station",
+    "file": "294f010078.photo.jpg",
+    "download_url": "https://pixabay.com/get/g4739f8afd7667851381f4fdad9cfae1bedfb74e97bb360a4e04b7001f78223a8d04cbf51dced70b635806c09650f28d49485fed777b66de412c9aeb5361f2194_1280.jpg",
+    "page_url": "https://pixabay.com/photos/electric-car-automobile-carsharing-4381728/",
+    "photographer": "andreas160578",
+    "photographer_url": "https://pixabay.com/users/andreas160578-2383079/",
+    "alt": "electric car, automobile, carsharing, smart, parking spot, rental car, park, load, charging station, electric car, electric car, electric car, electric car, electric car",
+    "width": 4500,
+    "height": 3000,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: andreas160578 / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "9bfedbca70",
+  "link": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+  "source": "The Register",
+  "category": "AI·설계",
+  "published_at": "2026-12-30T22:11+09:00",
+  "headline": "빛으로 잇는 새 통신장비, AI 서버 간 지연 10% 줄였다",
+  "bullets": [
+    "GPU 임대업체 람다, 엔비디아 새 광통신 스위치 도입",
+    "큰 규모에서 지연 10.1%, 작은 규모에선 3.8% 감소",
+    "엔비디아는 전력 효율이 기존보다 최대 3.5배라고 주장"
+  ],
+  "caption": "빛으로 잇는 새 통신장비, AI 서버 간 지연 10% 줄였다\n\nAI용 GPU를 빌려주는 미국 회사 람다가 엔비디아의 새 네트워크 스위치를 데이터센터에 들여 써 본 결과를 공개했습니다. 스위치는 수많은 서버 사이에서 데이터가 오갈 길을 정해 주는 장비입니다. 지금까지는 전기 신호를 빛으로 바꾸는 부품을 스위치 앞면에 따로 꽂아 썼는데, 새 장비는 이 기능을 칩 패키지 안에 합쳤습니다. 이 방식을 CPO(공동 패키징 광학)라고 합니다. 꽂아 쓰는 부품은 하나가 최대 30와트를 쓰기도 해서, 이를 없애면 아낀 전기를 AI 계산에 돌릴 수 있습니다. 람다는 설치할 부품이 줄어 데이터센터 구축도 빨라졌다고 설명했습니다. 다만 합쳐진 부품이 고장 나면 연결 통로 수십 개가 한꺼번에 멈출 수 있고, 여러 해 동안 써 본 장비가 아니어서 장기 신뢰성은 더 지켜봐야 합니다.\n\n출처: The Register\nhttps://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365\n\n#반도체 #semiconductor #CPO #엔비디아 #광통신 #데이터센터 #AI인프라",
+  "photo_queries": [
+    "ethernet switch network cables",
+    "optical fiber light strands",
+    "server cooling fans hardware"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "7204051",
+    "query": "optical fiber light strands",
+    "file": "9bfedbca70.photo.jpg",
+    "download_url": "https://pixabay.com/get/ge94790695599b610c807c2b6bf2e459a0dc82ce30825a19010cf4f415e201607fae546957f1b6804c67430e761ffce0c060e7a753e1b9ad2f4bb56346c239d03_1280.jpg",
+    "page_url": "https://pixabay.com/photos/luminous-lights-bokeh-night-lights-7204051/",
+    "photographer": "饿狐网www_ewhooo_com",
+    "photographer_url": "https://pixabay.com/users/饿狐网www_ewhooo_com-112701/",
+    "alt": "fiber optic, optical fiber, light, bokeh, glow, blue, abstract, dark, background, technology, communication, data transmission, cable, strand, illumination, luminous, defocused, close-up, ambient light, night",
+    "width": 3500,
+    "height": 2334,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 饿狐网www_ewhooo_com / Pixabay"
+  }
+}

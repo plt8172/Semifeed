@@ -1,0 +1,35 @@
+{
+  "id": "874020b072",
+  "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2026-12-31T02:45+09:00",
+  "headline": "中 데이터센터 회사, 금지된 AI 칩 4억달러어치 팔았나",
+  "bullets": [
+    "엔비디아 B200 서버 수백 대를 팔았다고 FT가 보도",
+    "해당 업체는 B200 칩을 판매한 적이 없다고 부인",
+    "합법 사업을 함께 하는 업체라 단속이 더 어렵다는 지적"
+  ],
+  "caption": "中 데이터센터 회사, 금지된 AI 칩 4억달러어치 팔았나\n\n중국의 데이터센터 회사 '게이트 오브 디 에라'가 미국이 중국 수출을 막은 엔비디아 AI 칩을 팔아 약 4억달러의 매출을 올린 것으로 추정된다고 파이낸셜타임스(FT)가 보도했습니다. 이 회사는 2024년 중국 우후시 지방정부와 6억7100만달러 규모의 데이터센터 운영 계약을 맺은, 겉으로는 정상적인 사업체입니다. 회사 측은 엔비디아 B200 칩을 판매한 적이 없다고 부인했습니다. B200은 AI를 학습시키고 돌리는 데 쓰는 고성능 칩으로, 미국은 중국의 AI 기술 발전을 늦추려고 이런 칩의 수출을 통제하고 있습니다. 문제는 중국 당국이 미국의 수출 통제를 자국에 적용되지 않는 과도한 규제로 본다는 점입니다. 전문가는 이런 업체가 중국 안에서는 법을 지키는 회사로 여겨질 수 있고, 그 덕분에 거액의 자금도 조달할 수 있다고 설명했습니다. 미국에서는 통제를 강화하는 법이 새해 첫날 발효될 전망이지만, 밀수를 얼마나 막을 수 있을지는 아직 알 수 없습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips\n\n#반도체 #semiconductor #엔비디아 #AI칩 #수출통제 #미중갈등 #데이터센터",
+  "photo_queries": [
+    "gpu server hardware",
+    "shipping containers port night",
+    "data center corridor"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "2476783",
+    "query": "data center corridor",
+    "file": "874020b072.photo.jpg",
+    "download_url": "https://pixabay.com/get/g1fb1f8e5ffce3f25fcd9551db27a66aa96532ec15dafb16e59e20309f48efeb0ba845fb9eca64516fb38eeeb48c06d50d411a34901d6345cff810488b28ddcd9_1280.jpg",
+    "page_url": "https://pixabay.com/photos/electrical-data-center-2476783/",
+    "photographer": "Akela999",
+    "photographer_url": "https://pixabay.com/users/Akela999-5825566/",
+    "alt": "data-center, server-room, electrical, switchgear, control-panel, cabinet, equipment, infrastructure, technology, network, power, industrial, facility, corridor, rack, distribution, engineering, maintenance, modern, interior",
+    "width": 4096,
+    "height": 2160,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Akela999 / Pixabay"
+  }
+}
