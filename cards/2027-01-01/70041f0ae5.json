@@ -1,0 +1,35 @@
+{
+  "id": "70041f0ae5",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67648",
+  "source": "디일렉",
+  "category": "메모리",
+  "published_at": "2027-01-01T15:44+09:00",
+  "headline": "8개월 오르던 PC 메모리값, 12월에 상승 멈췄다",
+  "bullets": [
+    "PC용 D램(DDR4 8Gb) 12월 고정가 28달러, 전월과 동일",
+    "DDR5 16Gb 칩은 51달러에서 46달러로 9.8% 하락",
+    "노트북 출하 부진에 PC 업체 재고 12~15주 치로 늘어"
+  ],
+  "caption": "8개월 오르던 PC 메모리값, 12월에 상승 멈췄다\n\n지난해 봄부터 쉬지 않고 오르던 PC용 메모리 가격이 12월에 제자리걸음을 했다는 시장조사 결과가 나왔습니다. D램은 컴퓨터가 작업 중인 데이터를 잠시 올려 두는 메모리 반도체이고, 고정거래가격은 제조사가 대량 구매 고객과 맺는 계약 가격이라 시장의 큰 흐름을 보여 줍니다. 구형 규격인 DDR4는 지난해 3월 13달러에서 두 배 넘게 오른 뒤 멈췄고, 신형인 DDR5 칩은 모듈 업체들의 구매가 줄면서 값이 내려갔습니다. 다만 PC 제조사가 사는 DDR5 모듈 가격은 그대로였습니다. 시장조사업체 트렌드포스는 올해 1분기 PC용 D램 계약 가격 상승률 전망을 3~8%에서 0~5%로 낮췄습니다. USB 메모리 등에 쓰이는 저장용 반도체 낸드의 가격도 두 달 연속 떨어졌습니다. 반면 서버용 D램은 1분기에도 오를 것으로 전망되지만, 그 폭은 줄고 하반기에는 보합세로 돌아설 것으로 트렌드포스는 내다봤습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67648\n\n#반도체 #semiconductor #메모리반도체 #D램 #DDR5 #낸드 #PC",
+  "photo_queries": [
+    "memory module motherboard slot",
+    "laptop disassembled repair",
+    "computer motherboard closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "5088602",
+    "query": "memory module motherboard slot",
+    "file": "70041f0ae5.photo.jpg",
+    "download_url": "https://pixabay.com/get/g3888c15bc274af4346ce7786dc0c6b15e12dd3203cf8422e52c1b55fe44cf42e1eaa955061dc9e24e1864ab6d94c44842d22a83cdca5380e841379b0d01ad317_1280.jpg",
+    "page_url": "https://pixabay.com/photos/computer-plate-page-electronics-5088602/",
+    "photographer": "krystianwin",
+    "photographer_url": "https://pixabay.com/users/krystianwin-8237000/",
+    "alt": "laptop motherboard, motherboard, computer, laptop, RAM, memory module, heat pipe, copper, processor, cooling system, circuit board, electronics, chipset, capacitor, connector, coin cell battery, data, technology, hardware, close-up",
+    "width": 4474,
+    "height": 2983,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: krystianwin / Pixabay"
+  }
+}

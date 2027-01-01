@@ -1,0 +1,38 @@
+{
+  "id": "8f4f904321-reel",
+  "type": "reel",
+  "card": "8f4f904321",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67642",
+  "source": "디일렉",
+  "category": "기업·실적",
+  "published_at": "2026-12-31T20:48+09:00",
+  "headline": "10조원 배터리 소재 계약, 1조5851억원으로 줄었다",
+  "bullets": [
+    "에코프로비엠, SK온 양극재 공급액을 84.3% 낮춰 공시",
+    "계약 종료를 앞두고 실제 판매금액을 반영한 결과",
+    "북미 전기차 성장 둔화로 배터리 소재 발주도 감소"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1458836",
+    "query": "electric vehicle battery pack",
+    "file": "8f4f904321.photo.jpg",
+    "download_url": "https://pixabay.com/get/gaa64945226a431e1c33e5431ff7d547abe5422c21f9cee0e5af8035b6d41ac3b917a36d40c3f025484c1f987db78c56002e88a70526cac9ebcee5442f13cc051_1280.jpg",
+    "page_url": "https://pixabay.com/photos/electric-car-car-electric-vehicle-1458836/",
+    "photographer": "VariousPhotography",
+    "photographer_url": "https://pixabay.com/users/VariousPhotography-1860391/",
+    "alt": "electric-car, charging, charger, plug, cable, battery, vehicle, automobile, transport, ev, electricity, recharge, energy, eco, green, clean, sustainable, white, blue, closeup",
+    "width": 4912,
+    "height": 2760,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: VariousPhotography / Pixabay"
+  },
+  "caption": "10조원 배터리 소재 계약, 1조5851억원으로 줄었다\n\n에코프로비엠이 SK온과 맺은 대형 공급계약의 금액을 크게 낮춰 다시 공시했습니다. 양극재는 배터리의 용량과 성능을 좌우하는 핵심 소재로, 이번 계약 품목은 니켈 비중을 높인 전기차용 제품입니다. 2021년 9월 계약 당시의 금액은 고객사의 중장기 생산계획을 바탕으로 한 예상치였고, 2026년 말 계약 종료를 앞두고 실제로 판 금액으로 바꾼 것입니다. 미국의 전기차 구매 세액공제가 2025년 9월 끝난 뒤 완성차 업체들이 투자와 생산계획을 조정하면서 배터리와 소재 주문이 함께 줄었고, 니켈·리튬 같은 원재료의 가격 변동도 영향을 줬습니다. 여파는 공장에도 미쳐, 캐나다 퀘벡에 짓던 양극재 합작공장은 포드가 빠진 뒤 공사가 멈춘 상태입니다. 회사는 새 파트너를 찾아 공사를 다시 시작하는 방안과 자산을 파는 방안을 함께 검토하고 있으며, 투자의 무게를 인도네시아와 유럽으로 옮기고 있습니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67642\n\n#반도체 #semiconductor #배터리 #양극재 #에코프로비엠 #SK온 #전기차",
+  "reel": {
+    "number": "84.3%",
+    "hook": "10조원이던 배터리 소재 계약이 이만큼 줄었다",
+    "ending": "전기차·배터리에 관심 있는 친구에게 보내 주세요",
+    "status": "확정"
+  }
+}

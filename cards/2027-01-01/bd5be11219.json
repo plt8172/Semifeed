@@ -1,0 +1,35 @@
+{
+  "id": "bd5be11219",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2027-01-01T03:10+09:00",
+  "headline": "美 법원, 430억달러 오라클 데이터센터 세금 감면 멈춰 세웠다",
+  "bullets": [
+    "미시간주 데이터센터의 12년 세금 감면, 시행 이틀 전 중단",
+    "부동산 소유자가 공청회 절차를 문제 삼아 이의 제기",
+    "감면 취소나 공사 중단은 아니며 1월 5일 심리 예정"
+  ],
+  "caption": "美 법원, 430억달러 오라클 데이터센터 세금 감면 멈춰 세웠다\n\n미국 미시간주 살린 타운십에 들어서는 오라클의 대형 데이터센터가 세금 감면을 받기 직전에 법원의 제동에 걸렸습니다. 데이터센터는 많은 서버를 모아 인공지능(AI)과 인터넷 서비스를 돌리는 시설로, 미국 지방정부는 투자를 끌어오려고 세금을 깎아 주는 경우가 많습니다. 이번에 문제가 된 것은 그 절차입니다. 지역의 한 부동산 소유자는 감면의 근거가 되는 산업개발지구를 정할 때 법이 요구하는 공청회가 열리지 않았다고 주장했고, 반면 전직 변호사 한 명은 공청회가 열렸다고 진술서를 내 양쪽 말이 엇갈립니다. 법원은 누가 맞는지 가릴 때까지 감면을 멈추기로 했을 뿐, 아직 결론을 내린 것은 아닙니다. 이 사업은 미시간주의 여러 지방자치단체가 데이터센터 건설을 일시 중단하는 계기가 되기도 했습니다. AI 시설을 짓는 데 돈과 장비뿐 아니라 지역 주민의 동의도 중요한 변수가 되고 있음을 보여 줍니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect\n\n#반도체 #semiconductor #데이터센터 #오라클 #AI인프라 #미국 #세금감면",
+  "photo_queries": [
+    "server cabinet lights",
+    "construction site cranes industrial",
+    "high voltage power lines"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "90389",
+    "query": "server cabinet lights",
+    "file": "bd5be11219.photo.jpg",
+    "download_url": "https://pixabay.com/get/gd5d2c179443a82bd16b83b6899cc0a0d0f5576d363213fe2e08851152882a28600c1cdb84f0e979a635255ce26d4b440_1280.jpg",
+    "page_url": "https://pixabay.com/photos/server-room-datacenter-network-90389/",
+    "photographer": "kewl",
+    "photographer_url": "https://pixabay.com/users/kewl-24755/",
+    "alt": "server, server-rack, data-center, datacenter, network, computer, technology, storage, database, hardware, infrastructure, cabinet, led, light, glow, cable, floor, reflection, dark, cybersecurity",
+    "width": 4818,
+    "height": 3212,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: kewl / Pixabay"
+  }
+}
