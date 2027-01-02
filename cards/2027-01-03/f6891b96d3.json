@@ -1,0 +1,35 @@
+{
+  "id": "f6891b96d3",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/southeast-asian-data-centers-being-sold-at-up-to-50-percent-discount-due-to-uncertainty-of-ai-chip-supply-analyst-claims-unusually-large-sell-off-of-nvidia-gpus-including-b300-class-chips",
+  "source": "Tom's Hardware",
+  "category": "정책·공급망",
+  "published_at": "2027-01-03T01:00+09:00",
+  "headline": "美 AI 칩 통제에 동남아 데이터센터, 반값 매물까지 나왔다",
+  "bullets": [
+    "美, 동남아 클라우드 업체에 AI 칩 수출 허가 의무화",
+    "태국 한 곳은 건설비 절반 값에 매물로 나왔다는 주장",
+    "취소된 엔비디아 B300 서버 주문도 시장에 쏟아져"
+  ],
+  "caption": "美 AI 칩 통제에 동남아 데이터센터, 반값 매물까지 나왔다\n\n미국이 AI 칩 수출 통제를 동남아시아까지 넓히자, 그 지역 데이터센터들이 매물로 나오고 있다는 보도입니다. 미국 상무부 산업안보국(BIS)은 2026년 11월 중국이 원격으로 미국산 AI 서버를 쓰지 못하게 막는 규칙을 내놨고, 동남아 클라우드 업체도 수출 허가를 받아야 하게 됐습니다. 대만 경제일보에 따르면 KPMG 대만의 전략 책임자는 동남아 곳곳에서 데이터센터가 매각 대상으로 나왔다고 밝혔고, 한 업계 분석가는 태국의 한 시설이 건설비의 절반 값에 투자자에게 제시됐다고 주장했습니다. 엔비디아가 이 지역으로 보내던 고성능 AI 칩 출하를 멈췄다는 보도도 있습니다. 데이터센터는 비싼 AI 칩이 들어가야 돈을 버는 시설이라, 칩이 막히면 건물과 전력 설비만 남게 됩니다. 한편 취소된 엔비디아 B300 서버 주문이 대량으로 재판매되고 있지만, 이것이 이번 규제 때문인지는 확실하지 않다고 기사는 덧붙였습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/data-centers/southeast-asian-data-centers-being-sold-at-up-to-50-percent-discount-due-to-uncertainty-of-ai-chip-supply-analyst-claims-unusually-large-sell-off-of-nvidia-gpus-including-b300-class-chips\n\n#반도체 #semiconductor #수출통제 #AI칩 #데이터센터 #엔비디아 #동남아",
+  "photo_queries": [
+    "empty warehouse building interior",
+    "construction site crane",
+    "server cabinet row"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "1758459",
+    "query": "construction site crane",
+    "file": "f6891b96d3.photo.jpg",
+    "download_url": "https://pixabay.com/get/g0dad15cf8d6b55d2dd1a4e52c36b0001e8f22013cef2e582caa92d8a938044fb25a64a3442de775e0b8e1eabeacfe4f71b2f1ca6aa11cf6fb5de8bcbac4fadfe_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cranes-building-to-build-1758459/",
+    "photographer": "652234",
+    "photographer_url": "https://pixabay.com/users/652234-652234/",
+    "alt": "crane, construction-crane, tower-crane, construction-site, construction, structure, jib, operator-cabin, lifting-equipment, heavy-load, machine, construction-machine, homebuilding, shell, industry, technology, sky, cloud, blue, infrastructure",
+    "width": 4608,
+    "height": 3072,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 652234 / Pixabay"
+  }
+}

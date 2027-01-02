@@ -1,0 +1,35 @@
+{
+  "id": "d239e8d99d",
+  "link": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+  "source": "The Register",
+  "category": "정책·공급망",
+  "published_at": "2027-01-01T02:17+09:00",
+  "headline": "美 NSA \"AI 발전에 위험해진 암호 4종, 서둘러 바꿔라\"",
+  "bullets": [
+    "NSA·NIST 등, AI 위협 받는 암호 4종류 처음 지목",
+    "널리 쓰이는 P-256 암호, 2027년 말 이후 사용 금지",
+    "한 보안업체 \"관련 디지털 인증서 100억 개 넘어\""
+  ],
+  "caption": "美 NSA \"AI 발전에 위험해진 암호 4종, 서둘러 바꿔라\"\n\n미국 국가안보국(NSA)과 국립표준기술연구소(NIST) 등 미국 정부 기관들이 AI 발전 때문에 위험해진 암호 방식을 구체적으로 지목했습니다. 12월 초에는 일부 암호가 위험하다고만 경고했는데, 12월 30일 발표에서 DSA 전자서명, 일부 구형 디피-헬만 키 교환, 페어링 기반 암호, 그리고 P-384·P-521을 뺀 타원곡선 암호 네 가지를 꼽았습니다. 이런 암호는 웹사이트 접속, 전자서명, 패스키처럼 우리가 매일 쓰는 보안 연결의 바탕입니다. NIST는 특히 널리 쓰이는 P-256 타원곡선 암호를 2027년 12월 31일 이후 원칙적으로 쓰지 못하게 하고, RSA 같은 다른 방식도 2028년 말부터 단계적으로 퇴출해 2032년 말 이후에는 양자컴퓨터에 취약한 공개키 암호를 전반적으로 금지할 계획입니다. 대신 양자컴퓨터로도 풀기 어렵게 설계된 양자내성암호(PQC)로 옮겨 가야 합니다. 한 보안업체 임원은 바꿔야 할 암호를 쓰는 디지털 인증서가 100억 개가 넘는다며, 일반 사용자는 기기를 믿을 수 있는 경로로 계속 업데이트하라고 조언했습니다.\n\n출처: The Register\nhttps://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764\n\n#반도체 #semiconductor #보안 #암호 #양자내성암호 #NSA #사이버보안",
+  "photo_queries": [
+    "padlock keyboard security",
+    "binary code screen",
+    "fingerprint sensor"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "510731",
+    "query": "padlock keyboard security",
+    "file": "d239e8d99d.photo.jpg",
+    "download_url": "https://pixabay.com/get/g11065debe5f3524e370ad4ef9c641bb5ce07ae8c6672382cd6dd1685a93140ace4a28cea10ad27a4553eb9541ed1a57f378fc72ea4a60276f9db779f72a9498f_1280.jpg",
+    "page_url": "https://pixabay.com/photos/privacy-policy-keyboard-security-510731/",
+    "photographer": "succo",
+    "photographer_url": "https://pixabay.com/users/succo-96729/",
+    "alt": "data-protection, keyboard, security, protection, lock, chain, padlock, computer, pc, password, cybersecurity, information-security, access-protection, access-control, internet-security, hardware, metal, barrier, privacy, technology",
+    "width": 3000,
+    "height": 2249,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: succo / Pixabay"
+  }
+}

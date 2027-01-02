@@ -1,0 +1,35 @@
+{
+  "id": "884e47683e",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval",
+  "source": "Tom's Hardware",
+  "category": "기업·실적",
+  "published_at": "2027-01-03T00:00+09:00",
+  "headline": "엔비디아 200억달러 거래, '주주 투표 없이 회사 팔았다' 소송",
+  "bullets": [
+    "엔비디아, AI 칩 회사 그록 기술에 170억달러+주식 30억달러",
+    "전 직원 2명 \"사실상 매각인데 주주 승인 안 받아\" 소송",
+    "그록 \"매각 아니다\" 기각 요청, 비슷한 거래의 선례 될 듯"
+  ],
+  "caption": "엔비디아 200억달러 거래, '주주 투표 없이 회사 팔았다' 소송\n\nAI 칩 스타트업 그록(Groq)이 엔비디아와 맺은 200억달러 규모 거래를 두고 법정 다툼이 벌어지고 있습니다. 엔비디아는 2025년 12월 그록의 AI 칩 기술 사용권에 170억달러를 내고, 회사로 옮겨 오는 그록 직원들에게 30억달러어치 자사 주식을 주기로 했습니다. 그록의 칩은 AI 모델을 빠르게 돌리는 데 특화된 LPU(언어 처리 장치)입니다. 서류상 그록은 기술을 그대로 갖고 있지만, 창업자 겸 CEO와 엔지니어 150~200명이 엔비디아로 옮겨 가 실제로 남은 것이 거의 없다는 게 소송의 주장입니다. 주식을 가진 전 직원 두 명은 회사 자산을 사실상 전부 판 것이니 미국 델라웨어주 법에 따라 주주 과반의 승인이 필요했다며 지난 9월 소송을 냈습니다. 그록은 이번에 공개된 신청서에서 이 거래는 매각이 아니라 따로 승인된 여러 거래였다며 소송 기각을 요청했습니다. 회사를 사지 않고 기술과 인재만 데려가는 거래가 늘고 있어, 법원 판단이 다른 거래의 기준이 될 수 있습니다.\n\n출처: Tom's Hardware\nhttps://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval\n\n#반도체 #semiconductor #엔비디아 #그록 #Groq #AI칩 #소송",
+  "photo_queries": [
+    "courthouse columns",
+    "gavel law books",
+    "processor chip closeup"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4012396",
+    "query": "courthouse columns",
+    "file": "884e47683e.photo.jpg",
+    "download_url": "https://pixabay.com/get/g7c67ee5ee99faf6ee0eb7f7591477bda2ac143826a89b4a0cfc6cbca5f39601701b7e716844398b4e47e752c2dde431f49a23ef6a9f8da3b6ea6d20ba5b5f637_1280.jpg",
+    "page_url": "https://pixabay.com/photos/architecture-columns-stone-enormous-4012396/",
+    "photographer": "Tama66",
+    "photographer_url": "https://pixabay.com/users/Tama66-1032521/",
+    "alt": "architecture, columns, stone, enormous, building, impressively, imposing, window, historical, columns, columns, columns, enormous, enormous, enormous, enormous, enormous",
+    "width": 5866,
+    "height": 3903,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: Tama66 / Pixabay"
+  }
+}
