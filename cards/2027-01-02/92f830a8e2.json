@@ -1,0 +1,35 @@
+{
+  "id": "92f830a8e2",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67652",
+  "source": "디일렉",
+  "category": "장비·소재",
+  "published_at": "2027-01-01T16:26+09:00",
+  "headline": "삼양홀딩스, 매출 88억 반도체 소재 회사 434억에 샀다",
+  "bullets": [
+    "반도체 연마용 패드 업체 지투엔 지분 100%를 434억원에 인수",
+    "지투엔 2025년 매출은 88억원, 인수 금액은 그 5배 수준",
+    "2021년 엔씨켐 인수 이어 반도체 소재 사업 영역 확대"
+  ],
+  "caption": "삼양홀딩스, 매출 88억 반도체 소재 회사 434억에 샀다\n\n삼양홀딩스가 반도체 표면을 갈아 내는 데 쓰는 패드를 만드는 지투엔을 사들이고, 지난달 31일 대금 지급까지 마쳤습니다. 반도체는 동그란 판인 웨이퍼 위에 회로를 여러 층 쌓아 만드는데, 층마다 표면을 평평하게 다듬어야 다음 층을 제대로 올릴 수 있습니다. 이 작업을 화학기계적연마(CMP)라고 하며, 회전판에 붙인 패드와 연마액으로 웨이퍼 표면의 불필요한 물질을 깎아 냅니다. 패드는 쓰면 닳아서 계속 바꿔야 하는 소모품이라 반도체 공장이 돌아가는 동안 꾸준히 필요합니다. 삼양홀딩스는 이 패드 시장이 지난해 46억5000만달러에서 2031년 66억8000만달러로 커질 것으로 보고 있습니다. 지투엔은 인수 뒤에도 독립적으로 운영되며, 기존 계열사와 묶기보다 신제품 개발과 매출 확대에 집중할 계획입니다.\n\n출처: 디일렉\nhttps://www.thelec.kr/news/articleView.html?idxno=67652\n\n#반도체 #semiconductor #반도체소재 #CMP #삼양홀딩스 #인수합병",
+  "photo_queries": [
+    "polishing machine disc industrial",
+    "silicon wafer semiconductor reflection",
+    "chemical laboratory industrial equipment"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "564784",
+    "query": "silicon wafer semiconductor reflection",
+    "file": "92f830a8e2.photo.jpg",
+    "download_url": "https://pixabay.com/get/gf4ab2682eb28bc656fcfe5ebfe4402cb46b30a0d664455272a68836b3a8cbf9894fd6ea924b12a3ed05dae446ad3e2a8cb5eab79ed53dc61d8d8f8ce5f20dcfb_1280.jpg",
+    "page_url": "https://pixabay.com/photos/cpu-processor-macro-pen-pin-564784/",
+    "photographer": "blickpixel",
+    "photographer_url": "https://pixabay.com/users/blickpixel-52945/",
+    "alt": "cpu, processor, microchip, chip, pin, connector, contact, circuit, electronics, hardware, computer, technology, macro, closeup, gold, socket, component, motherboard, silicon, semiconductor",
+    "width": 4608,
+    "height": 3072,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: blickpixel / Pixabay"
+  }
+}

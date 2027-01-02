@@ -1,0 +1,35 @@
+{
+  "id": "2c030d42b5",
+  "link": "https://spectrum.ieee.org/rd-spending",
+  "source": "IEEE Spectrum",
+  "category": "정책·공급망",
+  "published_at": "2027-01-01T23:00+09:00",
+  "headline": "1조달러 넘긴 美·中 연구개발비, 중국이 조금 더 썼다",
+  "bullets": [
+    "2024년 연구개발비 중국 1조300억, 미국 1조100억달러",
+    "GDP 대비 비중은 한국·대만·일본 등 5개국이 미국 앞서",
+    "한국·대만, 꾸준한 연구개발로 반도체 강국 도약"
+  ],
+  "caption": "1조달러 넘긴 美·中 연구개발비, 중국이 조금 더 썼다\n\n세계에서 연구개발에 돈을 가장 많이 쓰는 두 나라, 미국과 중국의 지출 규모가 거의 같아졌습니다. 전기전자공학 전문지 IEEE 스펙트럼이 경제협력개발기구(OECD) 자료를 바탕으로 정리한 결과로, 나라마다 다른 물가 수준을 감안한 구매력 기준입니다. 연구개발비는 당장 성과가 나지 않더라도 몇 년, 길게는 수십 년 뒤 그 나라의 생산성과 경제 규모에 영향을 줄 수 있어 여러 나라가 꾸준히 비교합니다. 경제 규모에 견준 비중으로 보면 순위가 달라져, 이스라엘과 한국, 대만, 일본, 스웨덴이 미국보다 높습니다. 기사는 한국과 대만이 1995년 이후 연구개발에 크게 기대어 세계 최상위 반도체 제조국으로 올라섰다고 짚었습니다. 다만 돈을 많이 쓴다고 곧바로 성장으로 이어지는 것은 아니며, 기초연구인지 제품 개발인지에 따라 효과가 다르다고 설명합니다.\n\n출처: IEEE Spectrum\nhttps://spectrum.ieee.org/rd-spending\n\n#반도체 #semiconductor #연구개발 #RnD #미중경쟁 #반도체산업",
+  "photo_queries": [
+    "microscope electronics laboratory",
+    "oscilloscope measurement probe",
+    "robot arm research lab"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "4323959",
+    "query": "oscilloscope measurement probe",
+    "file": "2c030d42b5.photo.jpg",
+    "download_url": "https://pixabay.com/get/g62080d9b3306a52fdad8989b7afef844a9cf8597ec9a15dda71cc5d80f09bc00ad3e3620906490b11f42b3d4c32e3b06f17ea07adbe81d8e83c0858572d5e0a8_1280.jpg",
+    "page_url": "https://pixabay.com/photos/oscilloscope-measurement-knob-4323959/",
+    "photographer": "www-erzetich-com",
+    "photographer_url": "https://pixabay.com/users/www-erzetich-com-6481638/",
+    "alt": "oscilloscope, measurement, knob, measure, equipment, button, panel, electronics, scientific, laboratory, electricity, oscillograph, component, lab, workshop, drawer, blue lab, blue laboratory, oscilloscope, oscilloscope, oscilloscope, oscilloscope, oscilloscope",
+    "width": 3000,
+    "height": 1993,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: www-erzetich-com / Pixabay"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "a079afa43e",
+  "link": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+  "source": "The Register",
+  "category": "전자·부품",
+  "published_at": "2027-01-02T19:15+09:00",
+  "headline": "AI 데이터센터 전기 손실 12%, 새 변압기로 1% 밑 노린다",
+  "bullets": [
+    "AI 서버 전력 급증에 데이터센터, 800V 직류 전환 추진",
+    "솔라엣지 \"전력 변환 5단계를 1단계로, 손실 1% 미만\"",
+    "2027년 첫 상업 프로젝트, 2028년부터 확산 전망"
+  ],
+  "caption": "AI 데이터센터 전기 손실 12%, 새 변압기로 1% 밑 노린다\n\nAI 서버가 먹는 전기가 급격히 늘면서 데이터센터가 전기를 나눠 주는 방식 자체를 바꾸려 하고 있습니다. 기존 서버 랙은 보통 10kW 이하로 돌아가지만, 일부 운영사는 그 100배인 1MW급 AI 랙을 준비하고 있습니다. 지금은 전력망에서 들어온 고압 전기를 여러 번 바꿔 가며 서버까지 보내는데, 에너지 기업 솔라엣지는 이 과정에서 최대 12%가 사라진다고 설명합니다. 대안으로 꼽히는 것이 반도체로 전기를 바꾸는 고체변압기(SST)입니다. 높은 전압을 견디며 빠르게 켜고 끌 수 있는 탄화규소(SiC) 전력반도체를 써서 변환 단계를 줄이고 설비 크기도 줄일 수 있습니다. 인피니언은 이 시장이 2030년 최대 10억달러가 될 수 있다고 봅니다. 다만 손실 수치는 제품을 개발하는 회사의 주장이고 실제 효과는 설계에 따라 달라지며, 800V 직류용 안전·보호 장비도 아직 갖춰 가는 단계입니다.\n\n출처: The Register\nhttps://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741\n\n#반도체 #semiconductor #전력반도체 #SiC #데이터센터 #변압기 #AI서버",
+  "photo_queries": [
+    "electrical substation transformer",
+    "high voltage insulators",
+    "power distribution cabinet switches"
+  ],
+  "photo": {
+    "provider": "pixabay",
+    "id": "547355",
+    "query": "electrical substation transformer",
+    "file": "a079afa43e.photo.jpg",
+    "download_url": "https://pixabay.com/get/g74d3ff436314f8e05354d8ca8d8fd623c4c7ef7cf69da9fdd38c5ee64915c7d729dd2560604674651a72671ee2457559959cdb82a895775f2302c06095c1c777_1280.jpg",
+    "page_url": "https://pixabay.com/photos/transformers-electricity-energy-547355/",
+    "photographer": "127071",
+    "photographer_url": "https://pixabay.com/users/127071-127071/",
+    "alt": "transformer, substation, electricity, power, energy, high-voltage, grid, insulator, equipment, infrastructure, utility, technology, industrial, cable, wire, connection, distribution, engineering, electrical, transmission",
+    "width": 5184,
+    "height": 3456,
+    "license": "Pixabay Content License",
+    "license_url": "https://pixabay.com/service/license-summary/",
+    "credit": "Photo: 127071 / Pixabay"
+  }
+}
